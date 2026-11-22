@@ -1308,4 +1308,184 @@ export const formalAndWritingSkillQuestions = [
       answer: 2,
       explanation: "The idiom 'rock the boat' means to do or say something that disrupts a stable situation or causes trouble."
     },
+    {
+      id: "nums-eng-2026-136",
+      question: "The antonym for the word clarity is:",
+      options: [
+        "Upright",
+        "Understanding",
+        "Vagueness",
+        "Clear"
+      ],
+      answer: 2,
+      explanation: "'Clarity' means clearness or lucidity of thought, expression, or perception; its direct antonym is 'vagueness' (lack of clarity or precision)."
+    },
+    {
+      id: "nums-eng-2026-137",
+      question: "Yasir Ameen could not pay the rent; accordingly, he was evicted. Meaning of the underlined word is:",
+      options: [
+        "Expelled from the house",
+        "Investigated",
+        "Threatened",
+        "Rewarded"
+      ],
+      answer: 0,
+      explanation: "To 'evict' means to legally expel or force a tenant out of a property or house, typically for failing to pay rent."
+    },
+    {
+      id: "nums-eng-2026-138",
+      question: "Fill in the blank with the correct verb. The baby ________ all morning.",
+      options: [
+        "Is crying",
+        "Has been crying",
+        "Cry",
+        "Have been crying"
+      ],
+      answer: 1,
+      explanation: "The time expression 'all morning' indicates an action that started in the past and continues up to the present, requiring the present perfect continuous tense with a singular subject: 'has been crying'."
+    },
+    {
+      id: "nums-eng-2026-139",
+      question: "By 2040, robots ________ many of the jobs that people do today.",
+      options: [
+        "Will be taking over",
+        "Will take over",
+        "Will have taken over",
+        "Has taken over"
+      ],
+      answer: 2,
+      explanation: "The phrase 'By + future time' ('By 2040') signals an action that will be completed before a specific point in the future, requiring the future perfect tense ('will have taken over')."
+    },
+    {
+      id: "nums-eng-2026-140",
+      question: "“Each time one of us touches the soil, we feel a sense of personal renewal”. The type of sentence is:",
+      options: [
+        "Compound",
+        "Complex",
+        "Compound Complex",
+        "Simple"
+      ],
+      answer: 1,
+      explanation: "The sentence contains one dependent adverbial clause ('Each time one of us touches the soil') joined to one independent main clause ('we feel a sense of personal renewal'), making it a complex sentence."
+    },
+    {
+      id: "nums-eng-2026-141",
+      question: "Identify the correctly punctuated sentence.",
+      options: [
+        "Milton the great English Poet, was blind",
+        "Milton, the great English poet, was blind",
+        "Milton the great English poet was, blind",
+        "Milton the great, English poet was blind"
+      ],
+      answer: 1,
+      explanation: "The non-restrictive appositive phrase 'the great English poet' adds extra descriptive information about 'Milton' and must be enclosed by a pair of commas."
+    },
+    {
+      id: "nums-eng-2026-142",
+      question: "Identify the correct sentence.",
+      options: [
+        "A Sindhi woman is going through a bazaar with bear feet.",
+        "A Sindhi women are going through a bazaar with bare feet.",
+        "A Sindhi woman is going through a bazaar with bare feet.",
+        "A Sindhi woman is going through a bazaar with bare foot."
+      ],
+      answer: 2,
+      explanation: "'A Sindhi woman' is singular (taking 'is going'), 'bare' (uncovered) is the correct homophone rather than 'bear', and 'feet' is the proper plural form."
+    },
+    {
+      id: "nums-eng-2026-143",
+      question: "Complete the sentence using correct preposition. The public are cautioned ________ pick pockets.",
+      options: [
+        "Against",
+        "Of",
+        "For",
+        "With"
+      ],
+      answer: 0,
+      explanation: "The verb 'cautioned' takes the preposition 'against' when warning people to beware of a danger or threat ('cautioned against pickpockets')."
+    },
+    {
+      id: "nums-eng-2026-144",
+      question: "Select the correct pair. Lack of sleep can _____ your health and have a bad _____ on your grades.",
+      options: [
+        "Affect / affect",
+        "Effect / effect",
+        "Effect / affect",
+        "Affect / effect"
+      ],
+      answer: 3,
+      explanation: "'Affect' is used as a verb meaning to influence ('can affect your health'), whereas 'effect' is used as a noun meaning a result or impact ('have a bad effect')."
+    },
+    {
+      id: "nums-eng-2026-145",
+      question: "Select the correct sentence in style.",
+      options: [
+        "Having finished his exercise, the books were put away.",
+        "Having finishing his exercise, the books were put away.",
+        "Having finishing his exercise, he put his books away.",
+        "Having finished his exercise, he put away his books."
+      ],
+      answer: 3,
+      explanation: "To avoid a dangling participle, the introductory participial phrase 'Having finished his exercise' must be immediately followed by the logical subject performing the action ('he')."
+    },
+    {
+      id: "nums-eng-2026-146",
+      question: "Select the statement that best describes the given sentence. “He is anything but a liar.”",
+      options: [
+        "He is a liar.",
+        "He can be anything but not a liar.",
+        "He is not a good character and liar as well.",
+        "He is good character but a liar to some extent."
+      ],
+      answer: 1,
+      explanation: "The idiomatic expression 'anything but' means 'definitely not' or 'not at all,' indicating that he is certainly not a liar."
+    },
+    {
+      id: "nums-eng-2026-147",
+      question: "Select the best option to describe the given sentence. “Unless you apologise I shall punish you.”",
+      options: [
+        "Without apology, you will be forgiven.",
+        "With apology, you will be punished.",
+        "There is no need of apology.",
+        "Without apology you will be punished."
+      ],
+      answer: 3,
+      explanation: "'Unless' means 'except if' or 'if not,' so the sentence translates directly to: if you do not apologize (without apology), you will be punished."
+    },
+    {
+      id: "nums-eng-2026-148",
+      question: "“From the attitude it is clear that he wants to pay off his old scores.” The sentence means that he wants to:",
+      options: [
+        "Improve his marks.",
+        "Pay off his debt.",
+        "Help needy people.",
+        "Have his revenge."
+      ],
+      answer: 3,
+      explanation: "The idiom 'pay off old scores' (or settle an old score) means to take revenge or retaliate against someone for a past wrong or grievance."
+    },
+    {
+      id: "nums-eng-2026-149",
+      question: "A person needs to reflect profoundly on his/her life. The underlined word means:",
+      options: [
+        "Deeply",
+        "Superficially",
+        "Shallow",
+        "Mirroring"
+      ],
+      answer: 0,
+      explanation: "'Profoundly' means deeply, intensely, or thoughtfully—the opposite of 'superficially' or 'shallowly'."
+    },
+    {
+      id: "nums-eng-2026-150",
+      question: "Due to his non-serious attitude, Ali took the advice with a pinch of salt. It means:",
+      options: [
+        "Took it seriously.",
+        "Did not take it seriously.",
+        "Accept it candidly.",
+        "Implemented it happily."
+      ],
+      answer: 1,
+      explanation: "The idiom 'take something with a pinch (or grain) of salt' means to view something with skepticism and not take it completely seriously or literally."
+    }
   ];

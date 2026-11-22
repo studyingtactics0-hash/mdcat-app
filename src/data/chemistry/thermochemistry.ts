@@ -401,5 +401,29 @@ export type Question = {
       ],
       answer: 2,
       explanation: "Standard enthalpy of neutralization is the enthalpy change when one mole of H⁺ ions from an acid reacts with one mole of OH⁻ ions from a base to form one mole of liquid water under standard conditions, which is approximately -57.4 kJ/mol for strong acids and strong bases."
+    },
+    {
+      id: "nums-chem-2026-069",
+      question: "Which expression is according to the Hess’s law?",
+      options: [
+        "ΣΔH (cycle) = 0",
+        "ΣΔH = 2",
+        "ΣΔH (cycle) = 3",
+        "ΣΔH (cycle) = −1"
+      ],
+      answer: 0,
+      explanation: "Hess's law states that enthalpy is a state function, so the total enthalpy change is independent of the pathway taken. Consequently, the sum of enthalpy changes around any closed thermochemical cycle is zero: ΣΔH (cycle) = 0."
+    },
+    {
+      id: "nums-chem-2026-070",
+      question: "Which of the following represents the expression of internal energy?",
+      options: [
+        "ΔE = q + t",
+        "ΔE = q + w",
+        "ΔE = q + v",
+        "ΔE = q + p"
+      ],
+      answer: 1,
+      explanation: "According to the First Law of Thermodynamics, the change in internal energy (ΔE) of a system equals the heat supplied to the system (q) plus the work done on the system (w): ΔE = q + w."
     }
   ];

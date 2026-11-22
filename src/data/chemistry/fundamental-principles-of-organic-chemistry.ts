@@ -843,5 +843,29 @@ export type Question = {
         ],
         answer: 2,
         explanation: "The methyl group (–CH₃) attached to the benzene ring in toluene is an electron-donating group via hyperconjugation and the inductive effect (+I). This increases the electron density of the aromatic ring, activating it toward electrophilic aromatic substitution so nitration occurs at a much faster rate than in benzene."
+      },
+      {
+        id: "nums-chem-2026-080",
+        question: "Which one of the following is heteroatom?",
+        options: [
+          "Pyrrole",
+          "Naphthalene",
+          "Anthracene",
+          "Cyclohexene"
+        ],
+        answer: 0,
+        explanation: "Pyrrole (C₄H₅N) is a five-membered heterocyclic aromatic compound containing a nitrogen heteroatom in the ring, whereas naphthalene, anthracene, and cyclohexene are homocyclic hydrocarbons containing only carbon atoms in their rings."
+      },
+      {
+        id: "nums-chem-2026-081",
+        question: "The function group of acid amide is:",
+        options: [
+          "OH – C(=O) – N",
+          "OH – C(=O) – NH",
+          "O = C – NH₂",
+          "OH – C(=O) – NH₂"
+        ],
+        answer: 2,
+        explanation: "An acid amide functional group consists of a carbonyl group (C=O) directly bonded to an amino group (−NH₂), represented as −CONH₂ (or O=C−NH₂)."
       }
   ];

@@ -1119,5 +1119,29 @@ export type Question = {
         ],
         answer: 0,
         explanation: "In Bohr's atomic model, electrons revolve in fixed circular orbits (shells) whose energy and radius are determined by a single quantum number—the principal quantum number (n)."
+      },
+      {
+        id: "nums-chem-2026-057",
+        question: "The e/m value for positive rays depends upon nature of gas used because:",
+        options: [
+          "Number of electrons",
+          "Number of neutrons",
+          "Number of protons",
+          "Number of electrons and protons"
+        ],
+        answer: 2,
+        explanation: "Positive rays consist of cations formed by the ionization of gas molecules inside the discharge tube. Because different gases have different atomic masses (determined primarily by the number of protons and nucleons in their nuclei), the charge-to-mass (e/m) ratio of positive rays varies with the number of protons/mass of the gas used."
+      },
+      {
+        id: "nums-chem-2026-058",
+        question: "Select the correct increasing energy order of orbitals?",
+        options: [
+          "4s < 3d < 4p < 5s",
+          "3d > 4s < 4p < 5s",
+          "3d < 4s < 5s > 4p",
+          "4s > 3d > 4p > 5s"
+        ],
+        answer: 0,
+        explanation: "According to the (n + l) Aufbau rule: 4s (4 + 0 = 4) < 3d (3 + 2 = 5) < 4p (4 + 1 = 5, higher n than 3d) < 5s (5 + 0 = 5, higher n than 4p). Thus, the increasing order of energy is 4s < 3d < 4p < 5s."
       }
   ];

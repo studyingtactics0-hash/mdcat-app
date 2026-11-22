@@ -1538,5 +1538,41 @@ export type Question = {
           ],
           answer: 2,
           explanation: "According to the Zeroth Law of Thermodynamics, heat flows spontaneously from a hotter body to a colder body until both reach thermal equilibrium—meaning their temperatures become equal and the temperature difference becomes zero."
+        },
+        {
+          id: "nums-phys-2026-114",
+          question: "Which of the following is an example of first law of thermodynamics?",
+          options: [
+            "Thunderstorm",
+            "Metabolism",
+            "Rusting",
+            "Earthquake"
+          ],
+          answer: 1,
+          explanation: "Human metabolism is a classic textbook example of the First Law of Thermodynamics (ΔU = Q − W): chemical energy obtained from food intake (Q) increases internal energy (ΔU) and is converted into mechanical work (W) and heat."
+        },
+        {
+          id: "nums-phys-2026-115",
+          question: "Thermos flask containing tea as a system is shaken vigorously then there will be:",
+          options: [
+            "Increase in temperature only",
+            "Increase in kinetic energy only",
+            "Increase in temperature & kinetic energy",
+            "No change in temperature & kinetic energy"
+          ],
+          answer: 2,
+          explanation: "Because a thermos flask is thermally insulated (Q = 0), shaking it vigorously performs mechanical work on the tea (ΔU = +W). This increases the internal kinetic energy of the molecules and consequently raises the temperature of the tea."
+        },
+        {
+          id: "nums-phys-2026-116",
+          question: "Difference between molar specific heat at constant pressure and molar specific heat at constant volume is equal to:",
+          options: [
+            "Boltzmann constant",
+            "Universal gas constant",
+            "Plank’s constant",
+            "Rydberg constant"
+          ],
+          answer: 1,
+          explanation: "According to Mayer's relation for an ideal gas, Cₚ − Cᵥ = R, where R is the universal gas constant (8.314 J mol⁻¹ K⁻¹)."
         }
   ];

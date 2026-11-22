@@ -1024,5 +1024,65 @@ export type Question = {
         ],
         answer: 1,
         explanation: "Tangential acceleration is given by the relation a_t = rα, where r is the radius and α is the angular acceleration. Therefore, a_t is directly proportional to angular acceleration (α) and increases when angular acceleration increases."
+      },
+      {
+        id: "nums-phys-2026-105",
+        question: "A car moving on a more steeply banked curves will require:",
+        options: [
+          "Large speed and large radii",
+          "Large speed and small radii",
+          "Small speed and large radii",
+          "Small speed and small radii"
+        ],
+        answer: 1,
+        explanation: "The ideal banking angle formula for a frictionless banked curve is tanθ = v² / (rg). A steeper banking angle (larger tanθ) corresponds to a larger speed (v) and/or a smaller radius of curvature (r)."
+      },
+      {
+        id: "nums-phys-2026-106",
+        question: "In a body angular acceleration is produced by:",
+        options: [
+          "Net force",
+          "Power",
+          "Pressure",
+          "Net torque"
+        ],
+        answer: 3,
+        explanation: "According to Newton's second law for rotation (τ = Iα), a net external torque acting on a rigid body produces angular acceleration inversely proportional to its moment of inertia."
+      },
+      {
+        id: "nums-phys-2026-107",
+        question: "The analogue of force in circular / angular motion is:",
+        options: [
+          "Momentum",
+          "Torque",
+          "Angular acceleration",
+          "Angular velocity"
+        ],
+        answer: 1,
+        explanation: "In rotational dynamics, torque (τ = r × F) plays the same role in causing changes in rotational motion (angular acceleration) that linear force (F) plays in linear motion."
+      },
+      {
+        id: "nums-phys-2026-108",
+        question: "1° is equals to:",
+        options: [
+          "π/90 radians",
+          "π/180 radians",
+          "π radians",
+          "2π radians"
+        ],
+        answer: 1,
+        explanation: "A full circle has 360° = 2π radians, so 180° = π radians, which means 1° = π/180 radians."
+      },
+      {
+        id: "nums-phys-2026-109",
+        question: "In uniform circular motion, the angle between centripetal acceleration and linear velocity of a particle is:",
+        options: [
+          "π/2",
+          "π",
+          "2π",
+          "Zero"
+        ],
+        answer: 0,
+        explanation: "In uniform circular motion, linear velocity is always tangent to the circular path while centripetal acceleration is directed radially inward toward the center, making them perpendicular (90° or π/2 radians) to each other."
       }
   ];

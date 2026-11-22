@@ -1442,5 +1442,53 @@ export type Question = {
           ],
           answer: 3,
           explanation: "The first overtone on a stretched string corresponds to the second harmonic (n = 2). Using fₙ = nv / (2L) with n = 2, v = 350 m/s, and L = 0.50 m: f₂ = (2 × 350) / (2 × 0.50) = 700 / 1.0 = 700 Hz."
+        },
+        {
+          id: "nums-phys-2026-110",
+          question: "The distance between two consecutive nodes are:",
+          options: [
+            "λ",
+            "λ/2",
+            "2λ",
+            "λ/4"
+          ],
+          answer: 1,
+          explanation: "In a stationary (standing) wave, the distance between two consecutive nodes (or two consecutive antinodes) is equal to half the wavelength (λ/2)."
+        },
+        {
+          id: "nums-phys-2026-111",
+          question: "If a sound waves moves from air to water, there is NO change in:",
+          options: [
+            "Velocity",
+            "Frequency",
+            "Wavelength",
+            "Temperature"
+          ],
+          answer: 1,
+          explanation: "When a wave passes from one medium to another, its speed and wavelength change proportionally (v = fλ), whereas its frequency depends solely on the oscillating source and remains unchanged."
+        },
+        {
+          id: "nums-phys-2026-112",
+          question: "The star moving closer to earth will experience:",
+          options: [
+            "Blue shift",
+            "Red shift",
+            "Orange shift",
+            "Yellow shift"
+          ],
+          answer: 0,
+          explanation: "By the Doppler effect for light, when a star moves toward Earth, the observed wavelength decreases (shifts toward the shorter-wavelength blue end of the visible spectrum), which is called a blue shift."
+        },
+        {
+          id: "nums-phys-2026-113",
+          question: "If the amplitude of a wave is doubled, its intensity is:",
+          options: [
+            "Doubled",
+            "Halved",
+            "Quadrupled",
+            "One quarter"
+          ],
+          answer: 2,
+          explanation: "The intensity (I) of a wave is directly proportional to the square of its amplitude (I ∝ A²). Doubling the amplitude increases the intensity by a factor of 2² = 4 (quadrupled)."
         }
   ];

@@ -1172,5 +1172,29 @@ export type Question = {
         ],
         answer: 3,
         explanation: "Ethene (C₂H₄) contains four C–H single (σ) bonds and one C=C double bond (consisting of one σ bond and one π bond), giving a total of 5 sigma (σ) bonds and 1 pi (π) bond."
+      },
+      {
+        id: "nums-chem-2026-073",
+        question: "When atoms approaches each other for chemical bond formation, it leads to:",
+        options: [
+          "Decrease in energy",
+          "Increase in energy",
+          "Energy remains same",
+          "Increase in bond length"
+        ],
+        answer: 0,
+        explanation: "When two atoms approach each other to form a chemical bond, attractive forces between the nuclei and valence electrons dominate over repulsive forces up to the equilibrium bond distance, releasing energy and lowering the potential energy of the system to achieve greater stability."
+      },
+      {
+        id: "nums-chem-2026-074",
+        question: "The number of bonds in oxygen molecules are:",
+        options: [
+          "Two σ bond",
+          "Two σ one π bond",
+          "One σ one π bond",
+          "Two π one σ"
+        ],
+        answer: 2,
+        explanation: "An oxygen molecule (O₂) has a double covalent bond (O=O) between the two oxygen atoms, consisting of one sigma (σ) bond formed by head-on orbital overlap and one pi (π) bond formed by sideways overlap."
       }
   ];

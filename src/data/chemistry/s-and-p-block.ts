@@ -896,5 +896,65 @@ export type Question = {
         ],
         answer: 2,
         explanation: "Across a period from left to right, effective nuclear charge increases while electrons are added to the same principal shell (and isoelectronic cations have the same number of electrons). The stronger electrostatic attraction pulls the electron cloud closer to the nucleus, causing the cation radius to decrease."
+      },
+      {
+        id: "nums-chem-2026-075",
+        question: "The decreasing order of ionization energy is:",
+        options: [
+          "O < S < N",
+          "F > Cl > Br",
+          "Br < Cl < F",
+          "C < N < B"
+        ],
+        answer: 1,
+        explanation: "Down Group VIIA (halogens), atomic radius and shielding effect increase from Fluorine to Bromine, reducing nuclear attraction on valence electrons. Therefore, first ionization energy decreases down the group: F > Cl > Br."
+      },
+      {
+        id: "nums-chem-2026-076",
+        question: "The size of Ar is larger than Cl due to:",
+        options: [
+          "Stearic hindrance",
+          "Inter-electronic repulsion",
+          "High ionization energy",
+          "High shielding effect"
+        ],
+        answer: 1,
+        explanation: "Argon has a completely filled valence shell (3s² 3p⁶) with paired electrons in all orbitals, leading to greater inter-electronic repulsion and measurement of its larger van der Waals radius compared to Chlorine's covalent radius."
+      },
+      {
+        id: "nums-chem-2026-077",
+        question: "Which element is lighter than water?",
+        options: [
+          "Cs",
+          "Rb",
+          "Fe",
+          "K"
+        ],
+        answer: 3,
+        explanation: "Alkali metals Li, Na, and K have densities lower than 1.0 g/cm³ (Potassium has a density of ~0.86 g/cm³), making Potassium lighter than water so it floats on its surface."
+      },
+      {
+        id: "nums-chem-2026-078",
+        question: "Which of the following decreases as we move from top to bottom in Group IA or IIA?",
+        options: [
+          "Metallic bond strength",
+          "Electro-positivity",
+          "Reactivity",
+          "Ionic radii"
+        ],
+        answer: 0,
+        explanation: "Moving down Group IA or IIA increases atomic size while the number of valence electrons stays constant, weakening the electrostatic attraction between metal cations and delocalized electrons—thereby decreasing metallic bond strength."
+      },
+      {
+        id: "nums-chem-2026-079",
+        question: "Which one of the following is the correct order of electronegativity of group IIA elements?",
+        options: [
+          "Be < Mg < Ca < Sr < Ba",
+          "Be < Ca < Mg < Ba < Sr",
+          "Ba < Sr < Ca < Mg < Be",
+          "Be < Sr > Mg < Ca < Ba"
+        ],
+        answer: 2,
+        explanation: "Electronegativity decreases down Group IIA as atomic radius and electron shielding increase. Thus, Beryllium is the most electronegative and Barium is the least: Ba < Sr < Ca < Mg < Be."
       }
   ];

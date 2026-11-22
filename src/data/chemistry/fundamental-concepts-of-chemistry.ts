@@ -1025,5 +1025,17 @@ export type Question = {
         ],
         answer: 2,
         explanation: "The actual yield obtained experimentally is always less than the theoretical yield due to factors such as incomplete/reversible reactions, competing side reactions, and mechanical losses during filtration, distillation, or transfer."
+      },
+      {
+        id: "nums-chem-2026-056",
+        question: "Which of the following is equal to 1 mole of Na⁺?",
+        options: [
+          "6.02 × 10²³ atoms",
+          "6.02 × 10²³ ions",
+          "6.02 × 10⁻²³ atoms",
+          "6.02 × 10⁻²³ ions"
+        ],
+        answer: 1,
+        explanation: "One mole of any chemical species contains Avogadro's number (6.02 × 10²³) of representative particles. Since Na⁺ is a cation (charged particle), 1 mole of Na⁺ equals 6.02 × 10²³ ions."
       }
   ];

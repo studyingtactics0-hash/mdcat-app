@@ -1446,5 +1446,53 @@ export type Question = {
         ],
         answer: 1,
         explanation: "An explosion is driven purely by internal forces with no external net force acting on the system. By the law of conservation of linear momentum, the total momentum of the system before and after the explosion remains conserved (zero in the center-of-mass frame), while kinetic energy increases due to chemical energy conversion."
+      },
+      {
+        id: "nums-phys-2026-096",
+        question: "The vertical height and horizontal range of projectiles are equal at angle:",
+        options: [
+          "30°",
+          "45°",
+          "76°",
+          "90°"
+        ],
+        answer: 2,
+        explanation: "Equating maximum height H = (vᵢ² sin²θ)/(2g) and horizontal range R = (vᵢ² sin2θ)/g gives sin²θ / 2 = 2 sinθ cosθ, which simplifies to tanθ = 4, giving θ = tan⁻¹(4) ≈ 76°."
+      },
+      {
+        id: "nums-phys-2026-097",
+        question: "Range of projectile is maximum at:",
+        options: [
+          "30°",
+          "45°",
+          "60°",
+          "90°"
+        ],
+        answer: 1,
+        explanation: "Horizontal range R = (vᵢ² sin2θ)/g is maximum when sin2θ = 1, which occurs when 2θ = 90°, i.e., θ = 45°."
+      },
+      {
+        id: "nums-phys-2026-098",
+        question: "A ball is thrown vertically upward, the ball descends towards earth after achieving a certain height because:",
+        options: [
+          "Earth is exerting more gravitational force than ball",
+          "The ball is exerting more gravitational force than earth",
+          "The earth possesses more inertia",
+          "The ball possesses more inertia"
+        ],
+        answer: 2,
+        explanation: "By Newton's third law, the Earth and the ball exert equal and opposite gravitational forces on each other. However, because the Earth has vastly greater mass (and therefore vastly more inertia), its upward acceleration (a = F/m) is negligible while the ball accelerates downward toward the Earth."
+      },
+      {
+        id: "nums-phys-2026-099",
+        question: "A bomb is exploded into two fragments A and B moving in opposite direction. They conserve:",
+        options: [
+          "Kinetic Energy",
+          "Potential Energy",
+          "Momentum",
+          "Both kinetic energy and potential energy"
+        ],
+        answer: 2,
+        explanation: "An explosion is driven by internal forces with no net external force acting on the system, so total linear momentum is conserved (m₁v₁ + m₂v₂ = 0), while chemical potential energy converts into additional kinetic energy."
       }
   ];

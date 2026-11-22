@@ -836,5 +836,41 @@ export type Question = {
         ],
         answer: 2,
         explanation: "The time taken by a charged particle to complete a semi-circular path in a magnetic field is t = πm / (qB). Since t is inversely proportional to the magnetic field B, doubling B halves the time taken to t / 2."
+      },
+      {
+        id: "nums-phys-2026-124",
+        question: "The number of magnetic field lines passing through unit area is called:",
+        options: [
+          "Magnetic field",
+          "Magnetic flux",
+          "Magnetic flux density",
+          "Magnetization"
+        ],
+        answer: 2,
+        explanation: "Magnetic flux (Φ_B) is the total number of magnetic field lines passing through a given area, whereas magnetic flux density (B = Φ_B / A) is the magnetic flux per unit area held perpendicular to the field."
+      },
+      {
+        id: "nums-phys-2026-125",
+        question: "The magnetic force of a charged particle moving in a uniform magnetic fields depends on:",
+        options: [
+          "Velocity, area & magnetic field",
+          "Charge, current & velocity",
+          "Magnetic field, voltage & charge",
+          "Velocity, magnetic field & charge"
+        ],
+        answer: 3,
+        explanation: "The magnetic force on a moving charge is given by F = q(v × B) = qvB sinθ, which depends directly on the magnitude of charge (q), its velocity (v), and the magnetic field strength (B)."
+      },
+      {
+        id: "nums-phys-2026-126",
+        question: "The magnetic force acting on a charged particle is maximum when the angle between v and B is:",
+        options: [
+          "0°",
+          "45°",
+          "90°",
+          "180°"
+        ],
+        answer: 2,
+        explanation: "Since F = qvB sinθ, the magnetic force reaches its maximum value (F_max = qvB) when sinθ = 1, which occurs when the velocity vector v is perpendicular (θ = 90°) to the magnetic field B."
       }
   ];

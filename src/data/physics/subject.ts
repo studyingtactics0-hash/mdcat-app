@@ -14639,5 +14639,485 @@ export type Question = {
         ],
         answer: 2,
         explanation: "Gamma (γ) rays are high-energy electromagnetic photons with zero net electric charge. Because an electric field exerts force only on charged particles (F = qE), γ rays pass through an electric field undeflected, whereas positively charged α particles and negatively charged β particles are deflected in opposite directions."
+      },
+      {
+        id: "nums-phys-2026-096",
+        question: "The vertical height and horizontal range of projectiles are equal at angle:",
+        options: [
+          "30°",
+          "45°",
+          "76°",
+          "90°"
+        ],
+        answer: 2,
+        explanation: "Equating maximum height H = (vᵢ² sin²θ)/(2g) and horizontal range R = (vᵢ² sin2θ)/g gives sin²θ / 2 = 2 sinθ cosθ, which simplifies to tanθ = 4, giving θ = tan⁻¹(4) ≈ 76°."
+      },
+      {
+        id: "nums-phys-2026-097",
+        question: "Range of projectile is maximum at:",
+        options: [
+          "30°",
+          "45°",
+          "60°",
+          "90°"
+        ],
+        answer: 1,
+        explanation: "Horizontal range R = (vᵢ² sin2θ)/g is maximum when sin2θ = 1, which occurs when 2θ = 90°, i.e., θ = 45°."
+      },
+      {
+        id: "nums-phys-2026-098",
+        question: "A ball is thrown vertically upward, the ball descends towards earth after achieving a certain height because:",
+        options: [
+          "Earth is exerting more gravitational force than ball",
+          "The ball is exerting more gravitational force than earth",
+          "The earth possesses more inertia",
+          "The ball possesses more inertia"
+        ],
+        answer: 2,
+        explanation: "By Newton's third law, the Earth and the ball exert equal and opposite gravitational forces on each other. However, because the Earth has vastly greater mass (and therefore vastly more inertia), its upward acceleration (a = F/m) is negligible while the ball accelerates downward toward the Earth."
+      },
+      {
+        id: "nums-phys-2026-099",
+        question: "A bomb is exploded into two fragments A and B moving in opposite direction. They conserve:",
+        options: [
+          "Kinetic Energy",
+          "Potential Energy",
+          "Momentum",
+          "Both kinetic energy and potential energy"
+        ],
+        answer: 2,
+        explanation: "An explosion is driven by internal forces with no net external force acting on the system, so total linear momentum is conserved (m₁v₁ + m₂v₂ = 0), while chemical potential energy converts into additional kinetic energy."
+      },
+      {
+        id: "nums-phys-2026-100",
+        question: "Work done is negative, when the angle between F and S is:",
+        options: [
+          "0°",
+          "60°",
+          "90°",
+          "180°"
+        ],
+        answer: 3,
+        explanation: "Work is given by W = F·S cosθ. When θ = 180° (force acts opposite to displacement), cos(180°) = −1, resulting in negative work (W = −FS)."
+      },
+      {
+        id: "nums-phys-2026-101",
+        question: "When the speed of the car is doubled, what will be its kinetic energy?",
+        options: [
+          "Remains same",
+          "Doubled",
+          "Three times",
+          "Four times"
+        ],
+        answer: 3,
+        explanation: "Kinetic energy is proportional to the square of speed (K.E. = ½mv²). Doubling the speed (2v) increases kinetic energy by a factor of (2)² = 4 times."
+      },
+      {
+        id: "nums-phys-2026-102",
+        question: "The work efficiency of a dry cell battery is:",
+        options: [
+          "30%",
+          "40%",
+          "50%",
+          "90%"
+        ],
+        answer: 3,
+        explanation: "According to the PTB FSc Physics table of practical device efficiencies, a dry cell battery converts chemical energy into electrical energy with an efficiency of 90%."
+      },
+      {
+        id: "nums-phys-2026-103",
+        question: "When distance r increases than gravitational P.E becomes:",
+        options: [
+          "Less positive",
+          "More negative",
+          "Less negative",
+          "More positive"
+        ],
+        answer: 2,
+        explanation: "Absolute gravitational potential energy is U = −GMm/r. As distance r increases, the magnitude GMm/r decreases, moving U closer to zero—so it becomes less negative (increases)."
+      },
+      {
+        id: "nums-phys-2026-104",
+        question: "How many Joules are there in 3KWh?",
+        options: [
+          "108 MJ",
+          "10.8 MJ",
+          "1.08 MJ",
+          "0.108 MJ"
+        ],
+        answer: 1,
+        explanation: "Since 1 kWh = 3.6 × 10⁶ J = 3.6 MJ, 3 kWh = 3 × 3.6 MJ = 10.8 MJ."
+      },
+      {
+        id: "nums-phys-2026-105",
+        question: "A car moving on a more steeply banked curves will require:",
+        options: [
+          "Large speed and large radii",
+          "Large speed and small radii",
+          "Small speed and large radii",
+          "Small speed and small radii"
+        ],
+        answer: 1,
+        explanation: "The ideal banking angle formula for a frictionless banked curve is tanθ = v² / (rg). A steeper banking angle (larger tanθ) corresponds to a larger speed (v) and/or a smaller radius of curvature (r)."
+      },
+      {
+        id: "nums-phys-2026-106",
+        question: "In a body angular acceleration is produced by:",
+        options: [
+          "Net force",
+          "Power",
+          "Pressure",
+          "Net torque"
+        ],
+        answer: 3,
+        explanation: "According to Newton's second law for rotation (τ = Iα), a net external torque acting on a rigid body produces angular acceleration inversely proportional to its moment of inertia."
+      },
+      {
+        id: "nums-phys-2026-107",
+        question: "The analogue of force in circular / angular motion is:",
+        options: [
+          "Momentum",
+          "Torque",
+          "Angular acceleration",
+          "Angular velocity"
+        ],
+        answer: 1,
+        explanation: "In rotational dynamics, torque (τ = r × F) plays the same role in causing changes in rotational motion (angular acceleration) that linear force (F) plays in linear motion."
+      },
+      {
+        id: "nums-phys-2026-108",
+        question: "1° is equals to:",
+        options: [
+          "π/90 radians",
+          "π/180 radians",
+          "π radians",
+          "2π radians"
+        ],
+        answer: 1,
+        explanation: "A full circle has 360° = 2π radians, so 180° = π radians, which means 1° = π/180 radians."
+      },
+      {
+        id: "nums-phys-2026-109",
+        question: "In uniform circular motion, the angle between centripetal acceleration and linear velocity of a particle is:",
+        options: [
+          "π/2",
+          "π",
+          "2π",
+          "Zero"
+        ],
+        answer: 0,
+        explanation: "In uniform circular motion, linear velocity is always tangent to the circular path while centripetal acceleration is directed radially inward toward the center, making them perpendicular (90° or π/2 radians) to each other."
+      },
+      {
+        id: "nums-phys-2026-110",
+        question: "The distance between two consecutive nodes are:",
+        options: [
+          "λ",
+          "λ/2",
+          "2λ",
+          "λ/4"
+        ],
+        answer: 1,
+        explanation: "In a stationary (standing) wave, the distance between two consecutive nodes (or two consecutive antinodes) is equal to half the wavelength (λ/2)."
+      },
+      {
+        id: "nums-phys-2026-111",
+        question: "If a sound waves moves from air to water, there is NO change in:",
+        options: [
+          "Velocity",
+          "Frequency",
+          "Wavelength",
+          "Temperature"
+        ],
+        answer: 1,
+        explanation: "When a wave passes from one medium to another, its speed and wavelength change proportionally (v = fλ), whereas its frequency depends solely on the oscillating source and remains unchanged."
+      },
+      {
+        id: "nums-phys-2026-112",
+        question: "The star moving closer to earth will experience:",
+        options: [
+          "Blue shift",
+          "Red shift",
+          "Orange shift",
+          "Yellow shift"
+        ],
+        answer: 0,
+        explanation: "By the Doppler effect for light, when a star moves toward Earth, the observed wavelength decreases (shifts toward the shorter-wavelength blue end of the visible spectrum), which is called a blue shift."
+      },
+      {
+        id: "nums-phys-2026-113",
+        question: "If the amplitude of a wave is doubled, its intensity is:",
+        options: [
+          "Doubled",
+          "Halved",
+          "Quadrupled",
+          "One quarter"
+        ],
+        answer: 2,
+        explanation: "The intensity (I) of a wave is directly proportional to the square of its amplitude (I ∝ A²). Doubling the amplitude increases the intensity by a factor of 2² = 4 (quadrupled)."
+      },
+      {
+        id: "nums-phys-2026-114",
+        question: "Which of the following is an example of first law of thermodynamics?",
+        options: [
+          "Thunderstorm",
+          "Metabolism",
+          "Rusting",
+          "Earthquake"
+        ],
+        answer: 1,
+        explanation: "Human metabolism is a classic textbook example of the First Law of Thermodynamics (ΔU = Q − W): chemical energy obtained from food intake (Q) increases internal energy (ΔU) and is converted into mechanical work (W) and heat."
+      },
+      {
+        id: "nums-phys-2026-115",
+        question: "Thermos flask containing tea as a system is shaken vigorously then there will be:",
+        options: [
+          "Increase in temperature only",
+          "Increase in kinetic energy only",
+          "Increase in temperature & kinetic energy",
+          "No change in temperature & kinetic energy"
+        ],
+        answer: 2,
+        explanation: "Because a thermos flask is thermally insulated (Q = 0), shaking it vigorously performs mechanical work on the tea (ΔU = +W). This increases the internal kinetic energy of the molecules and consequently raises the temperature of the tea."
+      },
+      {
+        id: "nums-phys-2026-116",
+        question: "Difference between molar specific heat at constant pressure and molar specific heat at constant volume is equal to:",
+        options: [
+          "Boltzmann constant",
+          "Universal gas constant",
+          "Plank’s constant",
+          "Rydberg constant"
+        ],
+        answer: 1,
+        explanation: "According to Mayer's relation for an ideal gas, Cₚ − Cᵥ = R, where R is the universal gas constant (8.314 J mol⁻¹ K⁻¹)."
+      },
+      {
+        id: "nums-phys-2026-117",
+        question: "Coulomb’s law of electrostatic induction is valid for:",
+        options: [
+          "Point charges",
+          "Stationary charges",
+          "Stationary & point charges",
+          "Accelerated point charges"
+        ],
+        answer: 2,
+        explanation: "Coulomb's law applies strictly to stationary point charges (charges whose dimensions are negligible compared to the separation distance and which are at rest so magnetic effects do not arise)."
+      },
+      {
+        id: "nums-phys-2026-118",
+        question: "If the positive charge is placed in a uniform electric field, the charge will move in the:",
+        options: [
+          "Opposite direction of electric field",
+          "Direction of electric field",
+          "Perpendicular to the direction of electric field",
+          "Remains at rest"
+        ],
+        answer: 1,
+        explanation: "By definition, the direction of an electric field (E = F/q) is the direction of the electrostatic force experienced by a positive test charge, so a free positive charge accelerates in the direction of the electric field."
+      },
+      {
+        id: "nums-phys-2026-120",
+        question: "The unit of RC is:",
+        options: [
+          "Ohm",
+          "Farad",
+          "Second",
+          "Ohm/Farad"
+        ],
+        answer: 2,
+        explanation: "The product of resistance (R) and capacitance (C) is the capacitive time constant (τ = RC). Since Ω × F = (V/A) × (C/V) = C/A = (A·s)/A = s, its SI unit is second."
+      },
+      {
+        id: "nums-phys-2026-121",
+        question: "The fractional change in resistance per kelvin is known as the temperature coefficient of:",
+        options: [
+          "Conductance",
+          "Resistance",
+          "Inductance",
+          "Conductivity"
+        ],
+        answer: 1,
+        explanation: "The temperature coefficient of resistance (α) is defined as α = (Rₜ − R₀) / (R₀ ΔT), representing the fractional change in resistance per unit kelvin (or degree Celsius) rise in temperature."
+      },
+      {
+        id: "nums-phys-2026-122",
+        question: "Which of the following is an example of Ohmic in nature?",
+        options: [
+          "Thermistor",
+          "Filament lamp",
+          "Semiconductor",
+          "Conductor"
+        ],
+        answer: 3,
+        explanation: "Metallic conductors at constant temperature obey Ohm's law (I ∝ V), showing a linear V–I graph, whereas thermistors, filament lamps (due to heating), and semiconductors are non-Ohmic devices."
+      },
+      {
+        id: "nums-phys-2026-123",
+        question: "The material whose resistance decreases with increase in temperature have:",
+        options: [
+          "Positive temperature coefficient",
+          "Negative temperature coefficient",
+          "Thermal coefficient",
+          "Coefficient of friction"
+        ],
+        answer: 1,
+        explanation: "Materials such as semiconductors (e.g., silicon, germanium) and carbon exhibit a decrease in electrical resistance as temperature rises because more charge carriers become available, giving them a negative temperature coefficient of resistance."
+      },
+      {
+        id: "nums-phys-2026-124",
+        question: "The number of magnetic field lines passing through unit area is called:",
+        options: [
+          "Magnetic field",
+          "Magnetic flux",
+          "Magnetic flux density",
+          "Magnetization"
+        ],
+        answer: 2,
+        explanation: "Magnetic flux (Φ_B) is the total number of magnetic field lines passing through a given area, whereas magnetic flux density (B = Φ_B / A) is the magnetic flux per unit area held perpendicular to the field."
+      },
+      {
+        id: "nums-phys-2026-125",
+        question: "The magnetic force of a charged particle moving in a uniform magnetic fields depends on:",
+        options: [
+          "Velocity, area & magnetic field",
+          "Charge, current & velocity",
+          "Magnetic field, voltage & charge",
+          "Velocity, magnetic field & charge"
+        ],
+        answer: 3,
+        explanation: "The magnetic force on a moving charge is given by F = q(v × B) = qvB sinθ, which depends directly on the magnitude of charge (q), its velocity (v), and the magnetic field strength (B)."
+      },
+      {
+        id: "nums-phys-2026-126",
+        question: "The magnetic force acting on a charged particle is maximum when the angle between v and B is:",
+        options: [
+          "0°",
+          "45°",
+          "90°",
+          "180°"
+        ],
+        answer: 2,
+        explanation: "Since F = qvB sinθ, the magnetic force reaches its maximum value (F_max = qvB) when sinθ = 1, which occurs when the velocity vector v is perpendicular (θ = 90°) to the magnetic field B."
+      },
+      {
+        id: "nums-phys-2026-127",
+        question: "Generator effect is practical application of:",
+        options: [
+          "Static e.m.f",
+          "Dynamic e.m.f",
+          "Mutual induction",
+          "Back emf"
+        ],
+        answer: 1,
+        explanation: "In an electric generator, a coil rotates mechanically within a magnetic field, cutting magnetic flux lines due to relative motion between the conductor and the magnetic field, which induces a dynamically induced e.m.f. (motional e.m.f.)."
+      },
+      {
+        id: "nums-phys-2026-128",
+        question: "If number of turns of coil becomes double, the induced emf will be:",
+        options: [
+          "Double",
+          "Reduced to half",
+          "Remain same",
+          "Quadruple"
+        ],
+        answer: 0,
+        explanation: "According to Faraday's law of electromagnetic induction, ε = −N (ΔΦ/Δt). Since induced e.m.f. is directly proportional to the number of turns (N) in the coil, doubling N doubles the induced e.m.f."
+      },
+      {
+        id: "nums-phys-2026-129",
+        question: "Electromagnetic sensor in seismograph converts ground movement into:",
+        options: [
+          "Magnetic signals",
+          "Electric signals",
+          "Audio signals",
+          "Vibratory signals"
+        ],
+        answer: 1,
+        explanation: "An electromagnetic seismometer/geophone uses a coil moving relative to a magnet during seismic vibrations; by electromagnetic induction, this mechanical ground motion generates proportional electric voltage/current signals for recording."
+      },
+      {
+        id: "nums-phys-2026-130",
+        question: "A full wave bridge rectifier consists of:",
+        options: [
+          "No diode",
+          "Four diodes",
+          "Two diodes",
+          "One diode"
+        ],
+        answer: 1,
+        explanation: "A full-wave bridge rectifier circuit uses four semiconductor p-n junction diodes arranged in a closed bridge configuration so that two diodes conduct during the positive half-cycle and the other two conduct during the negative half-cycle, converting both halves of the AC input into unidirectional DC."
+      },
+      {
+        id: "nums-phys-2026-131",
+        question: "An electrical component used to convert AC into DC is:",
+        options: [
+          "Transistor",
+          "Capacitor",
+          "Diode",
+          "Resistor"
+        ],
+        answer: 2,
+        explanation: "A semiconductor diode allows electric current to flow easily in only one direction (when forward-biased) while blocking it in the reverse direction, enabling rectification—the conversion of alternating current (AC) into direct current (DC)."
+      },
+      {
+        id: "nums-phys-2026-132",
+        question: "A photon has:",
+        options: [
+          "Zero mass, zero momentum",
+          "Finite mass, finite momentum",
+          "Zero mass, finite momentum",
+          "Finite mass, zero momentum"
+        ],
+        answer: 2,
+        explanation: "A photon has zero rest mass ($m_0 = 0$) because it always travels at the speed of light $c$, yet it carries energy $E = hf$ and finite linear momentum $p = E/c = h/\\lambda$."
+      },
+      {
+        id: "nums-phys-2026-133",
+        question: "Photo-conductive devices like photo cells and solar cells are application of:",
+        options: [
+          "Photo electric effect",
+          "Compton’s effect",
+          "Pair production",
+          "Interference of light"
+        ],
+        answer: 0,
+        explanation: "Photocells and photovoltaic solar cells operate on the principle of the photoelectric effect, where incident photons with energy above the material's threshold energy eject electrons to generate an electric current."
+      },
+      {
+        id: "nums-phys-2026-134",
+        question: "Which of the following particle has smaller De Broglie wave length?",
+        options: [
+          "Gamma particle",
+          "Beta particle",
+          "Proton",
+          "Alpha particle"
+        ],
+        answer: 3,
+        explanation: "According to the de Broglie relation $\\lambda = h/(mv)$, wavelength is inversely proportional to mass when particles move at comparable speeds (or are accelerated through the same potential, where $\\lambda = h/\\sqrt{2mqV}$). Because an alpha particle ($^4_2\\text{He}$ nucleus) has the largest mass among the given options, it possesses the shortest de Broglie wavelength."
+      },
+      {
+        id: "nums-phys-2026-135",
+        question: "In the spectrum of hydrogen atom which of the following series has smallest wavelength?",
+        options: [
+          "Paschen series",
+          "Balmer series",
+          "Lyman series",
+          "Brackett series"
+        ],
+        answer: 2,
+        explanation: "Electronic transitions ending at the ground state ($n = 1$) release the greatest amount of energy ($\\Delta E = hc/\\lambda$). Because wavelength is inversely proportional to energy, the Lyman series lies in the ultraviolet region and possesses the shortest wavelengths in the hydrogen emission spectrum."
+      },
+      {
+        id: "nums-phys-2026-119",
+        question: "For each element, value of half-life is:",
+        options: [
+          "Variable",
+          "Constant",
+          "Decrease",
+          "Increase"
+        ],
+        answer: 1,
+        explanation: "Radioactive decay is a spontaneous nuclear process unaffected by external physical or chemical conditions (such as temperature, pressure, or chemical combination). Therefore, the half-life ($T_{1/2} = \\ln 2 / \\lambda$) of a given radioactive nuclide/element is always a characteristic constant."
       }
 ];

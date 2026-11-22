@@ -664,5 +664,29 @@ export type Question = {
         ],
         answer: 3,
         explanation: "On heating, proteins undergo denaturation in which weak secondary and tertiary interactions (such as hydrogen bonds and hydrophobic interactions) are disrupted, causing unfolded polypeptide chains to clump together (coagulate or agglomerate) into an insoluble mass."
+      },
+      {
+        id: "nums-chem-2026-094",
+        question: "Which protein helps in muscles contractions and relaxation in our body?",
+        options: [
+          "Myosin",
+          "Albumin",
+          "Globulin",
+          "Collagen"
+        ],
+        answer: 0,
+        explanation: "Myosin (alongside actin) is a contractile motor protein in muscle fibers that converts chemical energy from ATP into mechanical force, driving muscle contraction and relaxation."
+      },
+      {
+        id: "nums-chem-2026-095",
+        question: "Various polypeptide chains in haemoglobin remain intact due to:",
+        options: [
+          "Chemical bonds",
+          "London dispersion forces",
+          "Salt bridges",
+          "Peptide bonds"
+        ],
+        answer: 2,
+        explanation: "Haemoglobin has a quaternary structure consisting of four polypeptide subunits (two α and two β chains) held together by non-covalent interactions, prominently ionic interactions known as salt bridges, alongside hydrogen bonds and hydrophobic interactions."
       }
   ];

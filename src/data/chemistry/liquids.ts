@@ -470,5 +470,29 @@ export type Question = {
         ],
         answer: 2,
         explanation: "Water (H₂O) has an exceptionally high molar heat of vaporization (about 40.7 kJ/mol) because each H₂O molecule forms an extensive three-dimensional network of up to four strong intermolecular hydrogen bonds, requiring a large amount of energy to break during vaporization."
+      },
+      {
+        id: "nums-chem-2026-061",
+        question: "An egg takes 5 minutes to boil at sea level while 10 minutes at Murree hills because of:",
+        options: [
+          "Low vapour pressure",
+          "High vapour pressure",
+          "High external pressure",
+          "Low external pressure"
+        ],
+        answer: 3,
+        explanation: "At higher altitudes like Murree hills, atmospheric (external) pressure is lower than at sea level. Consequently, water boils at a temperature below 100°C (around 92–93°C), providing less thermal energy and requiring more time to cook the egg."
+      },
+      {
+        id: "nums-chem-2026-062",
+        question: "Fluorine is a gas and Iodine is a solid at room temperature due to:",
+        options: [
+          "High electronegativity",
+          "Low electronegativity",
+          "High polarizability",
+          "Low polarizability"
+        ],
+        answer: 2,
+        explanation: "Iodine (I₂) has a much larger atomic size and electron cloud than Fluorine (F₂), giving it high polarizability. This creates stronger London dispersion forces between I₂ molecules, making it a solid at room temperature while F₂ remains a gas."
       }
   ];

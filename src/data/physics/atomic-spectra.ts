@@ -554,5 +554,17 @@ export type Question = {
         ],
         answer: 1,
         explanation: "In the hydrogen emission spectrum, transitions ending at the n = 2 energy level produce the Balmer series, whose wavelengths lie in the visible region of the electromagnetic spectrum (approximately 400 nm to 700 nm)."
+      },
+      {
+        id: "nums-phys-2026-135",
+        question: "In the spectrum of hydrogen atom which of the following series has smallest wavelength?",
+        options: [
+          "Paschen series",
+          "Balmer series",
+          "Lyman series",
+          "Brackett series"
+        ],
+        answer: 2,
+        explanation: "Electronic transitions ending at the ground state ($n = 1$) release the greatest amount of energy ($\\Delta E = hc/\\lambda$). Because wavelength is inversely proportional to energy, the Lyman series lies in the ultraviolet region and possesses the shortest wavelengths in the hydrogen emission spectrum."
       }
   ];

@@ -1276,5 +1276,29 @@ export type Question = {
         ],
         answer: 2,
         explanation: "When a dielectric slab is inserted between the plates of an isolated charged capacitor, the potential difference drops by a factor equal to the dielectric constant (V' = V / εᵣ). Since V' = V / 8, the dielectric constant εᵣ = 8."
+      },
+      {
+        id: "nums-phys-2026-117",
+        question: "Coulomb’s law of electrostatic induction is valid for:",
+        options: [
+          "Point charges",
+          "Stationary charges",
+          "Stationary & point charges",
+          "Accelerated point charges"
+        ],
+        answer: 2,
+        explanation: "Coulomb's law applies strictly to stationary point charges (charges whose dimensions are negligible compared to the separation distance and which are at rest so magnetic effects do not arise)."
+      },
+      {
+        id: "nums-phys-2026-118",
+        question: "If the positive charge is placed in a uniform electric field, the charge will move in the:",
+        options: [
+          "Opposite direction of electric field",
+          "Direction of electric field",
+          "Perpendicular to the direction of electric field",
+          "Remains at rest"
+        ],
+        answer: 1,
+        explanation: "By definition, the direction of an electric field (E = F/q) is the direction of the electrostatic force experienced by a positive test charge, so a free positive charge accelerates in the direction of the electric field."
       }
   ];

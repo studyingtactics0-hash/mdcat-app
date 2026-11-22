@@ -1125,5 +1125,65 @@ export type Question = {
         ],
         answer: 3,
         explanation: "Work done against gravity is given by W = mgh. Taking g ≈ 10 m/s², W = 2 kg × 10 m/s² × 1.5 m = 30 J."
+      },
+      {
+        id: "nums-phys-2026-100",
+        question: "Work done is negative, when the angle between F and S is:",
+        options: [
+          "0°",
+          "60°",
+          "90°",
+          "180°"
+        ],
+        answer: 3,
+        explanation: "Work is given by W = F·S cosθ. When θ = 180° (force acts opposite to displacement), cos(180°) = −1, resulting in negative work (W = −FS)."
+      },
+      {
+        id: "nums-phys-2026-101",
+        question: "When the speed of the car is doubled, what will be its kinetic energy?",
+        options: [
+          "Remains same",
+          "Doubled",
+          "Three times",
+          "Four times"
+        ],
+        answer: 3,
+        explanation: "Kinetic energy is proportional to the square of speed (K.E. = ½mv²). Doubling the speed (2v) increases kinetic energy by a factor of (2)² = 4 times."
+      },
+      {
+        id: "nums-phys-2026-102",
+        question: "The work efficiency of a dry cell battery is:",
+        options: [
+          "30%",
+          "40%",
+          "50%",
+          "90%"
+        ],
+        answer: 3,
+        explanation: "According to the PTB FSc Physics table of practical device efficiencies, a dry cell battery converts chemical energy into electrical energy with an efficiency of 90%."
+      },
+      {
+        id: "nums-phys-2026-103",
+        question: "When distance r increases than gravitational P.E becomes:",
+        options: [
+          "Less positive",
+          "More negative",
+          "Less negative",
+          "More positive"
+        ],
+        answer: 2,
+        explanation: "Absolute gravitational potential energy is U = −GMm/r. As distance r increases, the magnitude GMm/r decreases, moving U closer to zero—so it becomes less negative (increases)."
+      },
+      {
+        id: "nums-phys-2026-104",
+        question: "How many Joules are there in 3KWh?",
+        options: [
+          "108 MJ",
+          "10.8 MJ",
+          "1.08 MJ",
+          "0.108 MJ"
+        ],
+        answer: 1,
+        explanation: "Since 1 kWh = 3.6 × 10⁶ J = 3.6 MJ, 3 kWh = 3 × 3.6 MJ = 10.8 MJ."
       }
   ];

@@ -1060,5 +1060,29 @@ export type Question = {
         ],
         answer: 1,
         explanation: "The equilibrium constant Kc is the ratio of the forward rate constant (Kf) to the reverse rate constant (Kr): Kc = Kf / Kr. Therefore, Kf = Kc × Kr = 8 × 0.25 = 2."
+      },
+      {
+        id: "nums-chem-2026-065",
+        question: "Kc = Kp when Δn is equal to:",
+        options: [
+          "Zero",
+          "+1",
+          "−1",
+          "−2"
+        ],
+        answer: 0,
+        explanation: "The relationship between Kp and Kc is given by Kp = Kc(RT)^Δn. When the change in the number of moles of gaseous products and reactants (Δn) is zero, (RT)⁰ = 1, making Kp = Kc."
+      },
+      {
+        id: "nums-chem-2026-066",
+        question: "The pH of human blood is maintained at:",
+        options: [
+          "5.37",
+          "5.73",
+          "7.53",
+          "7.35"
+        ],
+        answer: 3,
+        explanation: "Human blood is slightly alkaline and is tightly buffered (primarily by the carbonic acid–bicarbonate buffer system) within the narrow physiological range of 7.35 to 7.45."
       }
   ];

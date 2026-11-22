@@ -722,5 +722,41 @@ export type Question = {
         ],
         answer: 0,
         explanation: "In Fischer esterification, acetic acid (CH₃COOH) reacts with ethanol (C₂H₅OH) in the presence of concentrated H₂SO₄ as an acid catalyst and dehydrating agent to form the fruity-smelling ester ethyl acetate (CH₃COOC₂H₅) and water."
+      },
+      {
+        id: "nums-chem-2026-091",
+        question: "What is the common name of following compound? Benzene ring with two –COOH groups (ortho)",
+        options: [
+          "Benzoic acid",
+          "Malonic acid",
+          "Phthalic acid",
+          "Picric acid"
+        ],
+        answer: 2,
+        explanation: "Benzene-1,2-dicarboxylic acid, which has two carboxyl (–COOH) groups positioned ortho to each other on a benzene ring, is commonly known as phthalic acid."
+      },
+      {
+        id: "nums-chem-2026-092",
+        question: "Acetic anhydride can be prepared when two molecules of carboxylic acids are dehydrated on heating strongly in the presence of:",
+        options: [
+          "V₂O₅",
+          "P₂O₅",
+          "H₂SO₄",
+          "HgSO₄"
+        ],
+        answer: 1,
+        explanation: "Heating two molecules of acetic acid strongly in the presence of phosphorus pentoxide (P₂O₅), a powerful dehydrating agent, removes one molecule of water to form acetic anhydride ((CH₃CO)₂O)."
+      },
+      {
+        id: "nums-chem-2026-093",
+        question: "Carboxylic acid react with metals to form salt with the evolution of which gas?",
+        options: [
+          "CO₂",
+          "CO",
+          "H₂",
+          "CH₄"
+        ],
+        answer: 2,
+        explanation: "Active metals such as sodium, potassium, calcium, and magnesium react with carboxylic acids to form carboxylate salts while liberating hydrogen gas (2RCOOH + 2Na → 2RCOONa + H₂↑)."
       }
   ];

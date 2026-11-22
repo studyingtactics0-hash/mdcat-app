@@ -1145,5 +1145,53 @@ export type Question = {
         ],
         answer: 3,
         explanation: "The temperature coefficient of resistance is defined as α = ΔR / (R₀ ΔT). If a change in temperature (ΔT ≠ 0) produces no change in resistance (ΔR = 0), then α = 0."
+      },
+      {
+        id: "nums-phys-2026-120",
+        question: "The unit of RC is:",
+        options: [
+          "Ohm",
+          "Farad",
+          "Second",
+          "Ohm/Farad"
+        ],
+        answer: 2,
+        explanation: "The product of resistance (R) and capacitance (C) is the capacitive time constant (τ = RC). Since Ω × F = (V/A) × (C/V) = C/A = (A·s)/A = s, its SI unit is second."
+      },
+      {
+        id: "nums-phys-2026-121",
+        question: "The fractional change in resistance per kelvin is known as the temperature coefficient of:",
+        options: [
+          "Conductance",
+          "Resistance",
+          "Inductance",
+          "Conductivity"
+        ],
+        answer: 1,
+        explanation: "The temperature coefficient of resistance (α) is defined as α = (Rₜ − R₀) / (R₀ ΔT), representing the fractional change in resistance per unit kelvin (or degree Celsius) rise in temperature."
+      },
+      {
+        id: "nums-phys-2026-122",
+        question: "Which of the following is an example of Ohmic in nature?",
+        options: [
+          "Thermistor",
+          "Filament lamp",
+          "Semiconductor",
+          "Conductor"
+        ],
+        answer: 3,
+        explanation: "Metallic conductors at constant temperature obey Ohm's law (I ∝ V), showing a linear V–I graph, whereas thermistors, filament lamps (due to heating), and semiconductors are non-Ohmic devices."
+      },
+      {
+        id: "nums-phys-2026-123",
+        question: "The material whose resistance decreases with increase in temperature have:",
+        options: [
+          "Positive temperature coefficient",
+          "Negative temperature coefficient",
+          "Thermal coefficient",
+          "Coefficient of friction"
+        ],
+        answer: 1,
+        explanation: "Materials such as semiconductors (e.g., silicon, germanium) and carbon exhibit a decrease in electrical resistance as temperature rises because more charge carriers become available, giving them a negative temperature coefficient of resistance."
       }
   ];

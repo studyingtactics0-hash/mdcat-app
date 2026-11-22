@@ -16257,5 +16257,485 @@ export type Question = {
             ],
             answer: 3,
             explanation: "On heating, proteins undergo denaturation in which weak secondary and tertiary interactions (such as hydrogen bonds and hydrophobic interactions) are disrupted, causing unfolded polypeptide chains to clump together (coagulate or agglomerate) into an insoluble mass."
+          },
+          {
+            id: "nums-chem-2026-056",
+            question: "Which of the following is equal to 1 mole of Na⁺?",
+            options: [
+              "6.02 × 10²³ atoms",
+              "6.02 × 10²³ ions",
+              "6.02 × 10⁻²³ atoms",
+              "6.02 × 10⁻²³ ions"
+            ],
+            answer: 1,
+            explanation: "One mole of any chemical species contains Avogadro's number (6.02 × 10²³) of representative particles. Since Na⁺ is a cation (charged particle), 1 mole of Na⁺ equals 6.02 × 10²³ ions."
+          },
+          {
+            id: "nums-chem-2026-057",
+            question: "The e/m value for positive rays depends upon nature of gas used because:",
+            options: [
+              "Number of electrons",
+              "Number of neutrons",
+              "Number of protons",
+              "Number of electrons and protons"
+            ],
+            answer: 2,
+            explanation: "Positive rays consist of cations formed by the ionization of gas molecules inside the discharge tube. Because different gases have different atomic masses (determined primarily by the number of protons and nucleons in their nuclei), the charge-to-mass (e/m) ratio of positive rays varies with the number of protons/mass of the gas used."
+          },
+          {
+            id: "nums-chem-2026-058",
+            question: "Select the correct increasing energy order of orbitals?",
+            options: [
+              "4s < 3d < 4p < 5s",
+              "3d > 4s < 4p < 5s",
+              "3d < 4s < 5s > 4p",
+              "4s > 3d > 4p > 5s"
+            ],
+            answer: 0,
+            explanation: "According to the (n + l) Aufbau rule: 4s (4 + 0 = 4) < 3d (3 + 2 = 5) < 4p (4 + 1 = 5, higher n than 3d) < 5s (5 + 0 = 5, higher n than 4p). Thus, the increasing order of energy is 4s < 3d < 4p < 5s."
+          },
+          {
+            id: "nums-chem-2026-059",
+            question: "Which of the following expressions represent Boyle’s law?",
+            options: [
+              "P₁/V₁ = P₂/V₂",
+              "P₁/V₁ ≠ P₂/V₂",
+              "P₁V₁ ≠ P₂V₂",
+              "P₁V₁ = P₂V₂"
+            ],
+            answer: 3,
+            explanation: "Boyle's law states that at constant temperature and number of moles, the pressure of a fixed mass of gas is inversely proportional to its volume (PV = k), meaning P₁V₁ = P₂V₂."
+          },
+          {
+            id: "nums-chem-2026-060",
+            question: "Which Celsius temperature represents zero kelvin or absolute zero?",
+            options: [
+              "0°C",
+              "+273.16°C",
+              "−273.16°C",
+              "25°C"
+            ],
+            answer: 2,
+            explanation: "Since K = °C + 273.16, setting K = 0 gives a Celsius temperature of −273.16°C, which is the theoretical temperature at which an ideal gas has zero volume and minimal molecular motion."
+          },
+          {
+            id: "nums-chem-2026-061",
+            question: "An egg takes 5 minutes to boil at sea level while 10 minutes at Murree hills because of:",
+            options: [
+              "Low vapour pressure",
+              "High vapour pressure",
+              "High external pressure",
+              "Low external pressure"
+            ],
+            answer: 3,
+            explanation: "At higher altitudes like Murree hills, atmospheric (external) pressure is lower than at sea level. Consequently, water boils at a temperature below 100°C (around 92–93°C), providing less thermal energy and requiring more time to cook the egg."
+          },
+          {
+            id: "nums-chem-2026-062",
+            question: "Fluorine is a gas and Iodine is a solid at room temperature due to:",
+            options: [
+              "High electronegativity",
+              "Low electronegativity",
+              "High polarizability",
+              "Low polarizability"
+            ],
+            answer: 2,
+            explanation: "Iodine (I₂) has a much larger atomic size and electron cloud than Fluorine (F₂), giving it high polarizability. This creates stronger London dispersion forces between I₂ molecules, making it a solid at room temperature while F₂ remains a gas."
+          },
+          {
+            id: "nums-chem-2026-063",
+            question: "Ionic solids are bad conductors of heat and electricity because:",
+            options: [
+              "They have strong covalent bonds",
+              "They have strong intermolecular forces",
+              "Ions can only vibrate about their fixed position",
+              "Ions are free to move"
+            ],
+            answer: 2,
+            explanation: "In the solid state, oppositely charged ions are held rigidly in a crystal lattice by strong electrostatic forces. Because the ions cannot move freely and can only vibrate about their fixed positions, ionic solids do not conduct electricity (though they conduct when molten or dissolved in water)."
+          },
+          {
+            id: "nums-chem-2026-064",
+            question: "If 10% urea is present in aqueous solution of sodium chloride. What will be the shape of crystals obtained?",
+            options: [
+              "Octahedral",
+              "Triclinic",
+              "Cubic",
+              "Hexagonal"
+            ],
+            answer: 0,
+            explanation: "Pure sodium chloride normally crystallizes in a cubic shape. However, adding 10% urea as an impurity alters the crystal habit by selectively adsorbing onto specific crystal faces, resulting in octahedral crystals."
+          },
+          {
+            id: "nums-chem-2026-065",
+            question: "Kc = Kp when Δn is equal to:",
+            options: [
+              "Zero",
+              "+1",
+              "−1",
+              "−2"
+            ],
+            answer: 0,
+            explanation: "The relationship between Kp and Kc is given by Kp = Kc(RT)^Δn. When the change in the number of moles of gaseous products and reactants (Δn) is zero, (RT)⁰ = 1, making Kp = Kc."
+          },
+          {
+            id: "nums-chem-2026-066",
+            question: "The pH of human blood is maintained at:",
+            options: [
+              "5.37",
+              "5.73",
+              "7.53",
+              "7.35"
+            ],
+            answer: 3,
+            explanation: "Human blood is slightly alkaline and is tightly buffered (primarily by the carbonic acid–bicarbonate buffer system) within the narrow physiological range of 7.35 to 7.45."
+          },
+          {
+            id: "nums-chem-2026-067",
+            question: "The unit of rate constant is same as the rate of reaction in:",
+            options: [
+              "Third order reaction",
+              "Second order reaction",
+              "First order reaction",
+              "Zero order reaction"
+            ],
+            answer: 3,
+            explanation: "For a zero-order reaction, Rate = k[A]⁰ = k. Therefore, the rate constant k has the exact same units as the rate of reaction (mol dm⁻³ s⁻¹)."
+          },
+          {
+            id: "nums-chem-2026-068",
+            question: "Which of the following represents Arrhenius constant expression?",
+            options: [
+              "K = Ae^(Ea/T)",
+              "K = Ae^(−Ea/RT)",
+              "K = Ae^(RT/Ea)",
+              "K = e^(−Ea/RT)"
+            ],
+            answer: 1,
+            explanation: "The Arrhenius equation relating the rate constant (k) to temperature (T) and activation energy (Ea) is k = A e^(−Ea/RT), where A is the pre-exponential (frequency) factor and R is the universal gas constant."
+          },
+          {
+            id: "nums-chem-2026-069",
+            question: "Which expression is according to the Hess’s law?",
+            options: [
+              "ΣΔH (cycle) = 0",
+              "ΣΔH = 2",
+              "ΣΔH (cycle) = 3",
+              "ΣΔH (cycle) = −1"
+            ],
+            answer: 0,
+            explanation: "Hess's law states that enthalpy is a state function, so the total enthalpy change is independent of the pathway taken. Consequently, the sum of enthalpy changes around any closed thermochemical cycle is zero: ΣΔH (cycle) = 0."
+          },
+          {
+            id: "nums-chem-2026-070",
+            question: "Which of the following represents the expression of internal energy?",
+            options: [
+              "ΔE = q + t",
+              "ΔE = q + w",
+              "ΔE = q + v",
+              "ΔE = q + p"
+            ],
+            answer: 1,
+            explanation: "According to the First Law of Thermodynamics, the change in internal energy (ΔE) of a system equals the heat supplied to the system (q) plus the work done on the system (w): ΔE = q + w."
+          },
+          {
+            id: "nums-chem-2026-071",
+            question: "Which is added in the product side to balance equation? H₂SO₃ + H₂O → HSO₄⁻",
+            options: [
+              "1e⁻, H⁺",
+              "2e⁻, 3H⁺",
+              "5e⁻",
+              "3e⁻"
+            ],
+            answer: 1,
+            explanation: "Balancing atoms in H₂SO₃ + H₂O → HSO₄⁻ gives 4 hydrogen atoms on the left and 1 on the right, requiring 3H⁺ on the product side. Balancing charge (0 on the left vs. −1 + 3 = +2 on the right) requires adding 2e⁻ to the product side: H₂SO₃ + H₂O → HSO₄⁻ + 3H⁺ + 2e⁻."
+          },
+          {
+            id: "nums-chem-2026-072",
+            question: "The oxidation state of Mn in KMnO₄ is:",
+            options: [
+              "+6",
+              "+3",
+              "+7",
+              "+4"
+            ],
+            answer: 2,
+            explanation: "In KMnO₄, potassium (K) has an oxidation state of +1 and each oxygen (O) has −2. Setting the sum to zero: (+1) + Mn + 4(−2) = 0 → Mn − 7 = 0 → Mn = +7."
+          },
+          {
+            id: "nums-chem-2026-073",
+            question: "When atoms approaches each other for chemical bond formation, it leads to:",
+            options: [
+              "Decrease in energy",
+              "Increase in energy",
+              "Energy remains same",
+              "Increase in bond length"
+            ],
+            answer: 0,
+            explanation: "When two atoms approach each other to form a chemical bond, attractive forces between the nuclei and valence electrons dominate over repulsive forces up to the equilibrium bond distance, releasing energy and lowering the potential energy of the system to achieve greater stability."
+          },
+          {
+            id: "nums-chem-2026-074",
+            question: "The number of bonds in oxygen molecules are:",
+            options: [
+              "Two σ bond",
+              "Two σ one π bond",
+              "One σ one π bond",
+              "Two π one σ"
+            ],
+            answer: 2,
+            explanation: "An oxygen molecule (O₂) has a double covalent bond (O=O) between the two oxygen atoms, consisting of one sigma (σ) bond formed by head-on orbital overlap and one pi (π) bond formed by sideways overlap."
+          },
+          {
+            id: "nums-chem-2026-075",
+            question: "The decreasing order of ionization energy is:",
+            options: [
+              "O < S < N",
+              "F > Cl > Br",
+              "Br < Cl < F",
+              "C < N < B"
+            ],
+            answer: 1,
+            explanation: "Down Group VIIA (halogens), atomic radius and shielding effect increase from Fluorine to Bromine, reducing nuclear attraction on valence electrons. Therefore, first ionization energy decreases down the group: F > Cl > Br."
+          },
+          {
+            id: "nums-chem-2026-076",
+            question: "The size of Ar is larger than Cl due to:",
+            options: [
+              "Stearic hindrance",
+              "Inter-electronic repulsion",
+              "High ionization energy",
+              "High shielding effect"
+            ],
+            answer: 1,
+            explanation: "Argon has a completely filled valence shell (3s² 3p⁶) with paired electrons in all orbitals, leading to greater inter-electronic repulsion and measurement of its larger van der Waals radius compared to Chlorine's covalent radius."
+          },
+          {
+            id: "nums-chem-2026-077",
+            question: "Which element is lighter than water?",
+            options: [
+              "Cs",
+              "Rb",
+              "Fe",
+              "K"
+            ],
+            answer: 3,
+            explanation: "Alkali metals Li, Na, and K have densities lower than 1.0 g/cm³ (Potassium has a density of ~0.86 g/cm³), making Potassium lighter than water so it floats on its surface."
+          },
+          {
+            id: "nums-chem-2026-078",
+            question: "Which of the following decreases as we move from top to bottom in Group IA or IIA?",
+            options: [
+              "Metallic bond strength",
+              "Electro-positivity",
+              "Reactivity",
+              "Ionic radii"
+            ],
+            answer: 0,
+            explanation: "Moving down Group IA or IIA increases atomic size while the number of valence electrons stays constant, weakening the electrostatic attraction between metal cations and delocalized electrons—thereby decreasing metallic bond strength."
+          },
+          {
+            id: "nums-chem-2026-079",
+            question: "Which one of the following is the correct order of electronegativity of group IIA elements?",
+            options: [
+              "Be < Mg < Ca < Sr < Ba",
+              "Be < Ca < Mg < Ba < Sr",
+              "Ba < Sr < Ca < Mg < Be",
+              "Be < Sr > Mg < Ca < Ba"
+            ],
+            answer: 2,
+            explanation: "Electronegativity decreases down Group IIA as atomic radius and electron shielding increase. Thus, Beryllium is the most electronegative and Barium is the least: Ba < Sr < Ca < Mg < Be."
+          },
+          {
+            id: "nums-chem-2026-080",
+            question: "Which one of the following is heteroatom?",
+            options: [
+              "Pyrrole",
+              "Naphthalene",
+              "Anthracene",
+              "Cyclohexene"
+            ],
+            answer: 0,
+            explanation: "Pyrrole (C₄H₅N) is a five-membered heterocyclic aromatic compound containing a nitrogen heteroatom in the ring, whereas naphthalene, anthracene, and cyclohexene are homocyclic hydrocarbons containing only carbon atoms in their rings."
+          },
+          {
+            id: "nums-chem-2026-081",
+            question: "The function group of acid amide is:",
+            options: [
+              "OH – C(=O) – N",
+              "OH – C(=O) – NH",
+              "O = C – NH₂",
+              "OH – C(=O) – NH₂"
+            ],
+            answer: 2,
+            explanation: "An acid amide functional group consists of a carbonyl group (C=O) directly bonded to an amino group (−NH₂), represented as −CONH₂ (or O=C−NH₂)."
+          },
+          {
+            id: "nums-chem-2026-082",
+            question: "When an alcohol is heated at 170°C in the presence of sulphuric acid, a water molecule is eliminated resulting in the formation of:",
+            options: [
+              "Alkyl halide",
+              "Alkane",
+              "Alkene",
+              "Alkyne"
+            ],
+            answer: 2,
+            explanation: "Heating an alcohol with excess concentrated H₂SO₄ at 170°C causes intramolecular dehydration (β-elimination of a water molecule), producing an alkene (whereas lower temperatures around 140°C favor ether formation)."
+          },
+          {
+            id: "nums-chem-2026-083",
+            question: "The IUPAC name of following compound is: CH₃ – CH = CH – (CH₂)₂ – CH₃",
+            options: [
+              "Hex-2-ene",
+              "Hept-2-ene",
+              "Hex-4-ene",
+              "Hept-4-ene"
+            ],
+            answer: 0,
+            explanation: "The longest continuous carbon chain has 6 carbons (hex-). Numbering from the end closest to the double bond places the C=C bond starting at carbon 2, giving the IUPAC name hex-2-ene."
+          },
+          {
+            id: "nums-chem-2026-084",
+            question: "Most of the reactions shown by alkenes are:",
+            options: [
+              "Nucleophilic substitution",
+              "Nucleophilic addition",
+              "Electrophilic substitution",
+              "Addition reactions"
+            ],
+            answer: 3,
+            explanation: "Alkenes contain an electron-rich carbon–carbon double bond (one σ and one weaker π bond), making them readily undergo electrophilic addition reactions across the double bond."
+          },
+          {
+            id: "nums-chem-2026-085",
+            question: "What are the conditions required for polymerization of ethene to polyethene?",
+            options: [
+              "400°C and 1000 atm",
+              "100°C and 400 atm",
+              "450°C and 1000 atm",
+              "450°C and 200 atm"
+            ],
+            answer: 0,
+            explanation: "In the standard free-radical high-pressure process (per PTB FSc Chemistry), ethene is polymerized into polyethene at 400°C and 1000 atm pressure in the presence of trace oxygen (0.1%)."
+          },
+          {
+            id: "nums-chem-2026-086",
+            question: "The reactivity order of alkyl halide is:",
+            options: [
+              "R–F > R–Cl > R–Br > R–I",
+              "R–Cl > R–Br > R–I > R–F",
+              "R–Br > R–I > R–F > R–Cl",
+              "R–I > R–Br > R–Cl > R–F"
+            ],
+            answer: 3,
+            explanation: "The reactivity of alkyl halides in nucleophilic substitution and elimination reactions is governed primarily by the C–X bond dissociation energy. Because bond strength decreases down the halogen group as atomic size increases (C–F > C–Cl > C–Br > C–I), the weaker C–I bond breaks most easily, making R–I > R–Br > R–Cl > R–F."
+          },
+          {
+            id: "nums-chem-2026-087",
+            question: "(CH₃)₃C–OH is an example of:",
+            options: [
+              "Primary alcohol",
+              "Secondary alcohol",
+              "Tertiary alcohol",
+              "Iso butyl alcohol"
+            ],
+            answer: 2,
+            explanation: "In (CH₃)₃C–OH (tert-butyl alcohol / 2-methylpropan-2-ol), the hydroxyl (–OH) group is attached to a carbon atom bonded directly to three other methyl carbon atoms and zero hydrogen atoms, making it a tertiary alcohol."
+          },
+          {
+            id: "nums-chem-2026-088",
+            question: "Which one of the following is used in the manufacturing of plastics?",
+            options: [
+              "Methanol",
+              "Ethanol",
+              "Propanol",
+              "Phenol"
+            ],
+            answer: 3,
+            explanation: "Phenol is condensed with formaldehyde in the presence of an acid or base catalyst to manufacture Bakelite (phenol-formaldehyde resin), one of the most widely used thermosetting plastics."
+          },
+          {
+            id: "nums-chem-2026-089",
+            question: "Which of the following will give formic acid as one of the product of oxidation?",
+            options: [
+              "Butanone",
+              "Propanone",
+              "Pentanone",
+              "Hexanone"
+            ],
+            answer: 1,
+            explanation: "According to Popoff's rule, oxidation of unsymmetrical ketones cleaves the C–CO bond leaving the carbonyl group with the smaller alkyl group, whereas symmetrical propanone (CH₃–CO–CH₃) oxidizes to form acetic acid (CH₃COOH) and formic acid (HCOOH)."
+          },
+          {
+            id: "nums-chem-2026-090",
+            question: "What will be the IUPAC name of the given compound? CH₃–CH₂–CH(CH₃)–CH(C₂H₅)–CHO",
+            options: [
+              "1-Ethyl-2-methyl pentanal",
+              "2-Ethyl-3-methyl pentanal",
+              "3-Methyl-4-ethyl pentanal",
+              "3-Methyl pentanal"
+            ],
+            answer: 1,
+            explanation: "Numbering starts from the aldehyde carbonyl carbon (–CHO) as C-1: C-1 (–CHO), C-2 (–CH(C₂H₅)–), C-3 (–CH(CH₃)–), C-4 (–CH₂–), C-5 (–CH₃). Listing substituents alphabetically gives 2-ethyl-3-methylpentanal."
+          },
+          {
+            id: "nums-chem-2026-091",
+            question: "What is the common name of following compound? Benzene ring with two –COOH groups (ortho)",
+            options: [
+              "Benzoic acid",
+              "Malonic acid",
+              "Phthalic acid",
+              "Picric acid"
+            ],
+            answer: 2,
+            explanation: "Benzene-1,2-dicarboxylic acid, which has two carboxyl (–COOH) groups positioned ortho to each other on a benzene ring, is commonly known as phthalic acid."
+          },
+          {
+            id: "nums-chem-2026-092",
+            question: "Acetic anhydride can be prepared when two molecules of carboxylic acids are dehydrated on heating strongly in the presence of:",
+            options: [
+              "V₂O₅",
+              "P₂O₅",
+              "H₂SO₄",
+              "HgSO₄"
+            ],
+            answer: 1,
+            explanation: "Heating two molecules of acetic acid strongly in the presence of phosphorus pentoxide (P₂O₅), a powerful dehydrating agent, removes one molecule of water to form acetic anhydride ((CH₃CO)₂O)."
+          },
+          {
+            id: "nums-chem-2026-093",
+            question: "Carboxylic acid react with metals to form salt with the evolution of which gas?",
+            options: [
+              "CO₂",
+              "CO",
+              "H₂",
+              "CH₄"
+            ],
+            answer: 2,
+            explanation: "Active metals such as sodium, potassium, calcium, and magnesium react with carboxylic acids to form carboxylate salts while liberating hydrogen gas (2RCOOH + 2Na → 2RCOONa + H₂↑)."
+          },
+          {
+            id: "nums-chem-2026-094",
+            question: "Which protein helps in muscles contractions and relaxation in our body?",
+            options: [
+              "Myosin",
+              "Albumin",
+              "Globulin",
+              "Collagen"
+            ],
+            answer: 0,
+            explanation: "Myosin (alongside actin) is a contractile motor protein in muscle fibers that converts chemical energy from ATP into mechanical force, driving muscle contraction and relaxation."
+          },
+          {
+            id: "nums-chem-2026-095",
+            question: "Various polypeptide chains in haemoglobin remain intact due to:",
+            options: [
+              "Chemical bonds",
+              "London dispersion forces",
+              "Salt bridges",
+              "Peptide bonds"
+            ],
+            answer: 2,
+            explanation: "Haemoglobin has a quaternary structure consisting of four polypeptide subunits (two α and two β chains) held together by non-covalent interactions, prominently ionic interactions known as salt bridges, alongside hydrogen bonds and hydrophobic interactions."
           }
 ];

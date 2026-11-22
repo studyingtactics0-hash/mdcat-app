@@ -793,5 +793,29 @@ export type Question = {
         ],
         answer: 1,
         explanation: "Liquefaction requires intermolecular attractive forces to pull gas molecules together into the liquid state. Because ideal gases are assumed to have zero intermolecular forces, an ideal gas can never be liquefied."
+      },
+      {
+        id: "nums-chem-2026-059",
+        question: "Which of the following expressions represent Boyle’s law?",
+        options: [
+          "P₁/V₁ = P₂/V₂",
+          "P₁/V₁ ≠ P₂/V₂",
+          "P₁V₁ ≠ P₂V₂",
+          "P₁V₁ = P₂V₂"
+        ],
+        answer: 3,
+        explanation: "Boyle's law states that at constant temperature and number of moles, the pressure of a fixed mass of gas is inversely proportional to its volume (PV = k), meaning P₁V₁ = P₂V₂."
+      },
+      {
+        id: "nums-chem-2026-060",
+        question: "Which Celsius temperature represents zero kelvin or absolute zero?",
+        options: [
+          "0°C",
+          "+273.16°C",
+          "−273.16°C",
+          "25°C"
+        ],
+        answer: 2,
+        explanation: "Since K = °C + 273.16, setting K = 0 gives a Celsius temperature of −273.16°C, which is the theoretical temperature at which an ideal gas has zero volume and minimal molecular motion."
       }
   ];

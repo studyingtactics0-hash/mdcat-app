@@ -906,5 +906,29 @@ export type Question = {
         ],
         answer: 3,
         explanation: "Alcohols undergo dehydration to alkenes or ethers using dehydrating agents such as concentrated sulphuric acid (H₂SO₄), phosphoric acid (H₃PO₄), or heated alumina (Al₂O₃). Carbon monoxide (CO) is not a dehydrating agent for alcohols."
+      },
+      {
+        id: "nums-chem-2026-087",
+        question: "(CH₃)₃C–OH is an example of:",
+        options: [
+          "Primary alcohol",
+          "Secondary alcohol",
+          "Tertiary alcohol",
+          "Iso butyl alcohol"
+        ],
+        answer: 2,
+        explanation: "In (CH₃)₃C–OH (tert-butyl alcohol / 2-methylpropan-2-ol), the hydroxyl (–OH) group is attached to a carbon atom bonded directly to three other methyl carbon atoms and zero hydrogen atoms, making it a tertiary alcohol."
+      },
+      {
+        id: "nums-chem-2026-088",
+        question: "Which one of the following is used in the manufacturing of plastics?",
+        options: [
+          "Methanol",
+          "Ethanol",
+          "Propanol",
+          "Phenol"
+        ],
+        answer: 3,
+        explanation: "Phenol is condensed with formaldehyde in the presence of an acid or base catalyst to manufacture Bakelite (phenol-formaldehyde resin), one of the most widely used thermosetting plastics."
       }
   ];

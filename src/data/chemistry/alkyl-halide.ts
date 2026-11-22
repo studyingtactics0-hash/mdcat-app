@@ -809,5 +809,17 @@ export type Question = {
         ],
         answer: 3,
         explanation: "Nucleophiles are electron-rich species with lone pairs or negative charges (such as H₂O, SCN⁻, and NH₃) that donate an electron pair to an electrophile. A neutral/cationic alkyl group (R or R⁺) lacks a lone pair of electrons and does not act as a nucleophile."
+      },
+      {
+        id: "nums-chem-2026-086",
+        question: "The reactivity order of alkyl halide is:",
+        options: [
+          "R–F > R–Cl > R–Br > R–I",
+          "R–Cl > R–Br > R–I > R–F",
+          "R–Br > R–I > R–F > R–Cl",
+          "R–I > R–Br > R–Cl > R–F"
+        ],
+        answer: 3,
+        explanation: "The reactivity of alkyl halides in nucleophilic substitution and elimination reactions is governed primarily by the C–X bond dissociation energy. Because bond strength decreases down the halogen group as atomic size increases (C–F > C–Cl > C–Br > C–I), the weaker C–I bond breaks most easily, making R–I > R–Br > R–Cl > R–F."
       }
   ];

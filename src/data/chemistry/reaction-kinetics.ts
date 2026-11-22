@@ -1009,5 +1009,29 @@ export type Question = {
         ],
         answer: 3,
         explanation: "According to collision theory and the Arrhenius equation (k = A·e^(-Ea/RT)), the rate constant 'k' reflects the frequency of effective collisions—specifically the fraction of collisions with proper orientation and sufficient activation energy resulting in product formation."
+      },
+      {
+        id: "nums-chem-2026-067",
+        question: "The unit of rate constant is same as the rate of reaction in:",
+        options: [
+          "Third order reaction",
+          "Second order reaction",
+          "First order reaction",
+          "Zero order reaction"
+        ],
+        answer: 3,
+        explanation: "For a zero-order reaction, Rate = k[A]⁰ = k. Therefore, the rate constant k has the exact same units as the rate of reaction (mol dm⁻³ s⁻¹)."
+      },
+      {
+        id: "nums-chem-2026-068",
+        question: "Which of the following represents Arrhenius constant expression?",
+        options: [
+          "K = Ae^(Ea/T)",
+          "K = Ae^(−Ea/RT)",
+          "K = Ae^(RT/Ea)",
+          "K = e^(−Ea/RT)"
+        ],
+        answer: 1,
+        explanation: "The Arrhenius equation relating the rate constant (k) to temperature (T) and activation energy (Ea) is k = A e^(−Ea/RT), where A is the pre-exponential (frequency) factor and R is the universal gas constant."
       }
   ];

@@ -680,5 +680,29 @@ export type Question = {
         ],
         answer: 2,
         explanation: "Silicon has four valence electrons. When doped with a pentavalent impurity (such as phosphorus, arsenic, or antimony) that has five valence electrons, four electrons form covalent bonds with neighboring silicon atoms while the fifth electron remains loosely bound as a free charge carrier, creating an n-type semiconductor."
+      },
+      {
+        id: "nums-phys-2026-130",
+        question: "A full wave bridge rectifier consists of:",
+        options: [
+          "No diode",
+          "Four diodes",
+          "Two diodes",
+          "One diode"
+        ],
+        answer: 1,
+        explanation: "A full-wave bridge rectifier circuit uses four semiconductor p-n junction diodes arranged in a closed bridge configuration so that two diodes conduct during the positive half-cycle and the other two conduct during the negative half-cycle, converting both halves of the AC input into unidirectional DC."
+      },
+      {
+        id: "nums-phys-2026-131",
+        question: "An electrical component used to convert AC into DC is:",
+        options: [
+          "Transistor",
+          "Capacitor",
+          "Diode",
+          "Resistor"
+        ],
+        answer: 2,
+        explanation: "A semiconductor diode allows electric current to flow easily in only one direction (when forward-biased) while blocking it in the reverse direction, enabling rectification—the conversion of alternating current (AC) into direct current (DC)."
       }
   ];

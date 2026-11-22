@@ -903,5 +903,41 @@ export type Question = {
         ],
         answer: 1,
         explanation: "According to Planck's quantum theory, the energy of a photon is given by E = hf = hc / λ, where h is Planck's constant, c is the speed of light, f is frequency, and λ is wavelength. Therefore, a photon's energy is inversely proportional to its wavelength (λ)."
+      },
+      {
+        id: "nums-phys-2026-132",
+        question: "A photon has:",
+        options: [
+          "Zero mass, zero momentum",
+          "Finite mass, finite momentum",
+          "Zero mass, finite momentum",
+          "Finite mass, zero momentum"
+        ],
+        answer: 2,
+        explanation: "A photon has zero rest mass ($m_0 = 0$) because it always travels at the speed of light $c$, yet it carries energy $E = hf$ and finite linear momentum $p = E/c = h/\\lambda$."
+      },
+      {
+        id: "nums-phys-2026-133",
+        question: "Photo-conductive devices like photo cells and solar cells are application of:",
+        options: [
+          "Photo electric effect",
+          "Compton’s effect",
+          "Pair production",
+          "Interference of light"
+        ],
+        answer: 0,
+        explanation: "Photocells and photovoltaic solar cells operate on the principle of the photoelectric effect, where incident photons with energy above the material's threshold energy eject electrons to generate an electric current."
+      },
+      {
+        id: "nums-phys-2026-134",
+        question: "Which of the following particle has smaller De Broglie wave length?",
+        options: [
+          "Gamma particle",
+          "Beta particle",
+          "Proton",
+          "Alpha particle"
+        ],
+        answer: 3,
+        explanation: "According to the de Broglie relation $\\lambda = h/(mv)$, wavelength is inversely proportional to mass when particles move at comparable speeds (or are accelerated through the same potential, where $\\lambda = h/\\sqrt{2mqV}$). Because an alpha particle ($^4_2\\text{He}$ nucleus) has the largest mass among the given options, it possesses the shortest de Broglie wavelength."
       }
   ];

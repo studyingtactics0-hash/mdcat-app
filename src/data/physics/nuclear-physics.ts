@@ -1002,5 +1002,17 @@ export type Question = {
         ],
         answer: 2,
         explanation: "Gamma (γ) rays are high-energy electromagnetic photons with zero net electric charge. Because an electric field exerts force only on charged particles (F = qE), γ rays pass through an electric field undeflected, whereas positively charged α particles and negatively charged β particles are deflected in opposite directions."
+      },
+      {
+        id: "nums-phys-2026-119",
+        question: "For each element, value of half-life is:",
+        options: [
+          "Variable",
+          "Constant",
+          "Decrease",
+          "Increase"
+        ],
+        answer: 1,
+        explanation: "Radioactive decay is a spontaneous nuclear process unaffected by external physical or chemical conditions (such as temperature, pressure, or chemical combination). Therefore, the half-life ($T_{1/2} = \\ln 2 / \\lambda$) of a given radioactive nuclide/element is always a characteristic constant."
       }
   ];

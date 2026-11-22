@@ -539,5 +539,29 @@ export type Question = {
         ],
         answer: 1,
         explanation: "The radius ratio of an ionic crystal is defined as the ratio of the radius of the cation (r⁺) to the radius of the anion (r⁻): r⁺ / r⁻ = 18 pm / 36 pm = 0.5."
+      },
+      {
+        id: "nums-chem-2026-063",
+        question: "Ionic solids are bad conductors of heat and electricity because:",
+        options: [
+          "They have strong covalent bonds",
+          "They have strong intermolecular forces",
+          "Ions can only vibrate about their fixed position",
+          "Ions are free to move"
+        ],
+        answer: 2,
+        explanation: "In the solid state, oppositely charged ions are held rigidly in a crystal lattice by strong electrostatic forces. Because the ions cannot move freely and can only vibrate about their fixed positions, ionic solids do not conduct electricity (though they conduct when molten or dissolved in water)."
+      },
+      {
+        id: "nums-chem-2026-064",
+        question: "If 10% urea is present in aqueous solution of sodium chloride. What will be the shape of crystals obtained?",
+        options: [
+          "Octahedral",
+          "Triclinic",
+          "Cubic",
+          "Hexagonal"
+        ],
+        answer: 0,
+        explanation: "Pure sodium chloride normally crystallizes in a cubic shape. However, adding 10% urea as an impurity alters the crystal habit by selectively adsorbing onto specific crystal faces, resulting in octahedral crystals."
       }
   ];

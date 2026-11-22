@@ -1199,5 +1199,53 @@ export type Question = {
         ],
         answer: 2,
         explanation: "Expanding the ethyl group gives CH₃–CH(CH₃)–CH₂–CH(CH₃)–CH₂–CH₃. The longest continuous carbon chain contains 6 carbons (hexane). Numbering from the end closest to the first substituent places methyl groups at C-2 and C-4, giving 2,4-dimethylhexane."
+      },
+      {
+        id: "nums-chem-2026-082",
+        question: "When an alcohol is heated at 170°C in the presence of sulphuric acid, a water molecule is eliminated resulting in the formation of:",
+        options: [
+          "Alkyl halide",
+          "Alkane",
+          "Alkene",
+          "Alkyne"
+        ],
+        answer: 2,
+        explanation: "Heating an alcohol with excess concentrated H₂SO₄ at 170°C causes intramolecular dehydration (β-elimination of a water molecule), producing an alkene (whereas lower temperatures around 140°C favor ether formation)."
+      },
+      {
+        id: "nums-chem-2026-083",
+        question: "The IUPAC name of following compound is: CH₃ – CH = CH – (CH₂)₂ – CH₃",
+        options: [
+          "Hex-2-ene",
+          "Hept-2-ene",
+          "Hex-4-ene",
+          "Hept-4-ene"
+        ],
+        answer: 0,
+        explanation: "The longest continuous carbon chain has 6 carbons (hex-). Numbering from the end closest to the double bond places the C=C bond starting at carbon 2, giving the IUPAC name hex-2-ene."
+      },
+      {
+        id: "nums-chem-2026-084",
+        question: "Most of the reactions shown by alkenes are:",
+        options: [
+          "Nucleophilic substitution",
+          "Nucleophilic addition",
+          "Electrophilic substitution",
+          "Addition reactions"
+        ],
+        answer: 3,
+        explanation: "Alkenes contain an electron-rich carbon–carbon double bond (one σ and one weaker π bond), making them readily undergo electrophilic addition reactions across the double bond."
+      },
+      {
+        id: "nums-chem-2026-085",
+        question: "What are the conditions required for polymerization of ethene to polyethene?",
+        options: [
+          "400°C and 1000 atm",
+          "100°C and 400 atm",
+          "450°C and 1000 atm",
+          "450°C and 200 atm"
+        ],
+        answer: 0,
+        explanation: "In the standard free-radical high-pressure process (per PTB FSc Chemistry), ethene is polymerized into polyethene at 400°C and 1000 atm pressure in the presence of trace oxygen (0.1%)."
       }
   ];

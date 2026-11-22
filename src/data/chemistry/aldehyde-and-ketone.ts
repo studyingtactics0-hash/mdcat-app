@@ -1033,5 +1033,29 @@ export type Question = {
         ],
         answer: 3,
         explanation: "Aldehydes and ketones react with ammonia (NH₃) or primary amines via nucleophilic addition followed by elimination of water (condensation) to form an imine (containing a C=N bond)."
+      },
+      {
+        id: "nums-chem-2026-089",
+        question: "Which of the following will give formic acid as one of the product of oxidation?",
+        options: [
+          "Butanone",
+          "Propanone",
+          "Pentanone",
+          "Hexanone"
+        ],
+        answer: 1,
+        explanation: "According to Popoff's rule, oxidation of unsymmetrical ketones cleaves the C–CO bond leaving the carbonyl group with the smaller alkyl group, whereas symmetrical propanone (CH₃–CO–CH₃) oxidizes to form acetic acid (CH₃COOH) and formic acid (HCOOH)."
+      },
+      {
+        id: "nums-chem-2026-090",
+        question: "What will be the IUPAC name of the given compound? CH₃–CH₂–CH(CH₃)–CH(C₂H₅)–CHO",
+        options: [
+          "1-Ethyl-2-methyl pentanal",
+          "2-Ethyl-3-methyl pentanal",
+          "3-Methyl-4-ethyl pentanal",
+          "3-Methyl pentanal"
+        ],
+        answer: 1,
+        explanation: "Numbering starts from the aldehyde carbonyl carbon (–CHO) as C-1: C-1 (–CHO), C-2 (–CH(C₂H₅)–), C-3 (–CH(CH₃)–), C-4 (–CH₂–), C-5 (–CH₃). Listing substituents alphabetically gives 2-ethyl-3-methylpentanal."
       }
   ];

@@ -1011,5 +1011,41 @@ export type Question = {
         ],
         answer: 1,
         explanation: "According to Faraday's law of electromagnetic induction, the magnitude of induced emf is directly proportional to the rate of change of magnetic flux through the coil (ε = -N ΔΦ / Δt). Therefore, the induced emf is largest when the rate of change of magnetic flux is maximum."
+      },
+      {
+        id: "nums-phys-2026-127",
+        question: "Generator effect is practical application of:",
+        options: [
+          "Static e.m.f",
+          "Dynamic e.m.f",
+          "Mutual induction",
+          "Back emf"
+        ],
+        answer: 1,
+        explanation: "In an electric generator, a coil rotates mechanically within a magnetic field, cutting magnetic flux lines due to relative motion between the conductor and the magnetic field, which induces a dynamically induced e.m.f. (motional e.m.f.)."
+      },
+      {
+        id: "nums-phys-2026-128",
+        question: "If number of turns of coil becomes double, the induced emf will be:",
+        options: [
+          "Double",
+          "Reduced to half",
+          "Remain same",
+          "Quadruple"
+        ],
+        answer: 0,
+        explanation: "According to Faraday's law of electromagnetic induction, ε = −N (ΔΦ/Δt). Since induced e.m.f. is directly proportional to the number of turns (N) in the coil, doubling N doubles the induced e.m.f."
+      },
+      {
+        id: "nums-phys-2026-129",
+        question: "Electromagnetic sensor in seismograph converts ground movement into:",
+        options: [
+          "Magnetic signals",
+          "Electric signals",
+          "Audio signals",
+          "Vibratory signals"
+        ],
+        answer: 1,
+        explanation: "An electromagnetic seismometer/geophone uses a coil moving relative to a magnet during seismic vibrations; by electromagnetic induction, this mechanical ground motion generates proportional electric voltage/current signals for recording."
       }
   ];

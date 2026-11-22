@@ -938,5 +938,29 @@ export type Question = {
         ],
         answer: 0,
         explanation: "In a galvanic (voltaic) cell, spontaneous redox reactions occur where oxidation (loss of electrons) takes place at the anode, releasing electrons and making it the negative terminal."
+      },
+      {
+        id: "nums-chem-2026-071",
+        question: "Which is added in the product side to balance equation? H₂SO₃ + H₂O → HSO₄⁻",
+        options: [
+          "1e⁻, H⁺",
+          "2e⁻, 3H⁺",
+          "5e⁻",
+          "3e⁻"
+        ],
+        answer: 1,
+        explanation: "Balancing atoms in H₂SO₃ + H₂O → HSO₄⁻ gives 4 hydrogen atoms on the left and 1 on the right, requiring 3H⁺ on the product side. Balancing charge (0 on the left vs. −1 + 3 = +2 on the right) requires adding 2e⁻ to the product side: H₂SO₃ + H₂O → HSO₄⁻ + 3H⁺ + 2e⁻."
+      },
+      {
+        id: "nums-chem-2026-072",
+        question: "The oxidation state of Mn in KMnO₄ is:",
+        options: [
+          "+6",
+          "+3",
+          "+7",
+          "+4"
+        ],
+        answer: 2,
+        explanation: "In KMnO₄, potassium (K) has an oxidation state of +1 and each oxygen (O) has −2. Setting the sum to zero: (+1) + Mn + 4(−2) = 0 → Mn − 7 = 0 → Mn = +7."
       }
   ];
