@@ -937,7 +937,7 @@ export const chemistryQuestions: Question[] = [
     },
     {
       id: "fund-concept-35",
-      question: "10 moles of hydrogen are allowed to react with 6 moles of oxygen how much water will be obtained from reaction on complete conception of one gas",
+      question: "10 moles of hydrogen gas are allowed to react with 6 moles of oxygen how much water will be obtained from reaction on complete conception of one gas",
       options: [
         "10 moles",
         "6 moles",

@@ -925,7 +925,7 @@ export const chemistryQuestions: Question[] = [
       question: "Stoichiometric calculations are not possible when",
       options: [
         "All the reactance are completely converted into product",
-        "Reversible reaction occurs",
+        "Negligible Reversible reaction occurs",
         "In calculations law of conservation of mass and law of Definite proportions are obeyed",
         "Side reactions occurs"
       ],

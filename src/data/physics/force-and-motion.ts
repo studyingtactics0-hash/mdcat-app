@@ -830,7 +830,7 @@ export type Question = {
           "25N",
           "60N"
         ],
-        answer: 0
+        answer: 1
       },
       {
         id: "testmoz-phys-15",
