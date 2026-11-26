@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
-import type { User } from "@supabase/supabase-js";
+import { FunctionsHttpError, type User } from "@supabase/supabase-js";
 
 export default function Header() {
   const router = useRouter();
@@ -13,6 +13,10 @@ export default function Header() {
   const [testsOpen, setTestsOpen] = useState(false);
   const [lecturesOpen, setLecturesOpen] = useState(false);
   const [user, setUser] = useState<User | null>(null);
+  const [deleteModalOpen, setDeleteModalOpen] = useState(false);
+const [deleteConfirmation, setDeleteConfirmation] = useState("");
+const [deleting, setDeleting] = useState(false);
+const [deleteError, setDeleteError] = useState("");
 
   useEffect(() => {
     const client = createClient();
@@ -43,6 +47,80 @@ export default function Header() {
     setUser(null);
     setMenuOpen(false);
     router.refresh();
+  }
+  async function handleDeleteAccount() {
+    if (deleteConfirmation !== "DELETE" || deleting) return;
+  
+    setDeleting(true);
+    setDeleteError("");
+  
+    try {
+      // Get the current authenticated session
+      const {
+        data: { session },
+        error: sessionError,
+      } = await supabase.auth.getSession();
+  
+      if (sessionError || !session) {
+        throw new Error("Your session has expired. Please log in again.");
+      }
+  
+      // Call the Supabase Edge Function
+      const { data, error } = await supabase.functions.invoke(
+        "delete-account",
+        {
+          body: {},
+          headers: {
+            Authorization: `Bearer ${session.access_token}`,
+          },
+        }
+      );
+  
+      if (error) {
+        console.error("Account deletion failed:", error);
+      
+        if (error instanceof FunctionsHttpError) {
+          const response = error.context;
+      
+          const errorBody = await response.text();
+      
+          console.error("HTTP Status:", response.status);
+          console.error("Server response:", errorBody);
+      
+          throw new Error(
+            `Server error (${response.status}): ${errorBody}`
+          );
+        }
+      
+        throw new Error(error.message || "Account deletion failed.");
+      }
+  
+      if (!data?.success) {
+        throw new Error(data?.error || "Account deletion failed.");
+      }
+  
+      // Clear the local authentication session
+      await supabase.auth.signOut({ scope: "local" });
+  
+      setUser(null);
+      setDeleteModalOpen(false);
+      setMenuOpen(false);
+  
+      // Redirect to homepage
+      router.replace("/");
+      router.refresh();
+  
+    } catch (error) {
+      console.error("Account deletion error:", error);
+  
+      setDeleteError(
+        error instanceof Error
+          ? error.message
+          : "Something went wrong. Please try again."
+      );
+    } finally {
+      setDeleting(false);
+    }
   }
 
   function handleLogin() {
@@ -326,12 +404,25 @@ export default function Header() {
                 </span>
               </span>
 
-              <button
-                onClick={handleLogout}
-                className="bg-[#ff9800] hover:bg-[#e38000] text-[#0b1e39] transition-colors font-semibold px-5 py-2 rounded-full shadow"
-              >
-                Logout
-              </button>
+              <div className="flex items-center gap-2">
+  <button
+    onClick={handleLogout}
+    className="bg-[#ff9800] hover:bg-[#e38000] text-[#0b1e39] transition-colors font-semibold px-5 py-2 rounded-full shadow"
+  >
+    Logout
+  </button>
+
+  <button
+    onClick={() => {
+      setDeleteConfirmation("");
+      setDeleteError("");
+      setDeleteModalOpen(true);
+    }}
+    className="bg-red-600 hover:bg-red-700 text-white transition-colors font-semibold px-4 py-2 rounded-full shadow"
+  >
+    Delete Account
+  </button>
+</div>
             </div>
           ) : (
             <button
@@ -639,12 +730,25 @@ export default function Header() {
                   </span>
                 </p>
 
-                <button
-                  onClick={handleLogout}
-                  className="w-full bg-[#ff9800] hover:bg-[#e38000] text-[#0b1e39] font-semibold py-3 rounded-xl shadow"
-                >
-                  Logout
-                </button>
+                <div className="flex gap-2">
+  <button
+    onClick={handleLogout}
+    className="flex-1 bg-[#ff9800] hover:bg-[#e38000] text-[#0b1e39] font-semibold py-3 rounded-xl shadow"
+  >
+    Logout
+  </button>
+
+  <button
+    onClick={() => {
+      setDeleteConfirmation("");
+      setDeleteError("");
+      setDeleteModalOpen(true);
+    }}
+    className="flex-1 bg-red-600 hover:bg-red-700 text-white font-semibold py-3 rounded-xl shadow"
+  >
+    Delete Account
+  </button>
+</div>
               </div>
             ) : (
               <button
@@ -656,7 +760,96 @@ export default function Header() {
             )}
           </div>
         </div>
-      )}
-    </header>
-  );
-}
+            )}
+
+            {/* DELETE ACCOUNT CONFIRMATION MODAL */}
+            {deleteModalOpen && (
+              <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/70 px-4">
+                <div className="w-full max-w-md bg-white text-[#0b1e39] rounded-2xl shadow-2xl p-6">
+      
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-12 h-12 bg-red-100 text-red-600 rounded-full flex items-center justify-center text-2xl">
+                      ⚠️
+                    </div>
+      
+                    <div>
+                      <h2 className="text-xl font-black">
+                        Delete Account
+                      </h2>
+                      <p className="text-sm text-red-600 font-semibold">
+                        Permanent action
+                      </p>
+                    </div>
+                  </div>
+      
+                  <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                    Are you sure you want to permanently delete your
+                    Studying Tactics account?
+                  </p>
+      
+                  <div className="bg-red-50 border border-red-200 rounded-xl p-4 mb-4">
+                    <p className="text-sm text-red-800 font-semibold mb-2">
+                      The following data will be deleted:
+                    </p>
+      
+                    <ul className="text-sm text-red-700 list-disc pl-5 space-y-1">
+                      <li>Your student profile</li>
+                      <li>Your test results and attempts</li>
+                      <li>Your daily question history</li>
+                      <li>Your question reports</li>
+                      <li>Your login account</li>
+                    </ul>
+      
+                    <p className="text-xs text-red-700 mt-3 font-semibold">
+                      This action cannot be undone.
+                    </p>
+                  </div>
+      
+                  <label className="block text-sm font-bold mb-2">
+                    Type DELETE to confirm:
+                  </label>
+      
+                  <input
+                    type="text"
+                    value={deleteConfirmation}
+                    onChange={(e) => setDeleteConfirmation(e.target.value)}
+                    placeholder="Type DELETE"
+                    disabled={deleting}
+                    className="w-full border border-gray-300 rounded-xl px-4 py-3 outline-none focus:border-red-500 mb-3"
+                  />
+      
+                  {deleteError && (
+                    <p className="text-sm text-red-600 mb-3">
+                      {deleteError}
+                    </p>
+                  )}
+      
+                  <div className="flex gap-3 mt-4">
+                    <button
+                      onClick={() => {
+                        setDeleteModalOpen(false);
+                        setDeleteConfirmation("");
+                        setDeleteError("");
+                      }}
+                      disabled={deleting}
+                      className="flex-1 bg-gray-200 hover:bg-gray-300 text-gray-800 font-bold py-3 rounded-xl disabled:opacity-50"
+                    >
+                      Cancel
+                    </button>
+      
+                    <button
+                      onClick={handleDeleteAccount}
+                      disabled={deleteConfirmation !== "DELETE" || deleting}
+                      className="flex-1 bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-xl disabled:opacity-40 disabled:cursor-not-allowed"
+                    >
+                      {deleting ? "Deleting..." : "Delete Account"}
+                    </button>
+                  </div>
+      
+                </div>
+              </div>
+            )}
+      
+          </header>
+        );
+      }

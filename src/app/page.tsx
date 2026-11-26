@@ -589,13 +589,14 @@ export default function Home() {
 
 
       if (error) {
-
-        console.error("Error fetching top students:", error);
-
+        console.error("Top students error:", {
+          message: error.message,
+          details: error.details,
+          hint: error.hint,
+          code: error.code,
+        });
+      
         setTopScorers([]);
-
-        return;
-
       }
 
 
