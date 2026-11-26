@@ -874,25 +874,23 @@ export type Question = {
         question: "The unit of power in British engineering system is",
         options: [
           "Watt",
-          "Choice 3",
-          "Choice 4"
+          "foot.pound.sec",
+          "foot.pound/sec",
+          "foot/pound.sec",
         ],
         answer: 1
       },
       {
         id: "testmoz-phys-41",
-        question: "Identify the examples of kinetic energy",
+        question: "Identify the examples of kinetic energy, 1. A moving ball can break a glass window 2. A striking hammer can drive a nail 3. A stone thrown can upward can lift itself against the force of gravity",
         options: [
-          "A moving ball can break a glass window",
-          "A striking hammer can drive a nail",
-          "A stone thrown can upward can lift itself against the force of gravity",
           "1 only",
           "2 only",
           "3 only",
           "2 and 3 only",
           "1, 2 and 3 only"
         ],
-        answer: 7
+        answer: 4
       },
       {
         id: "testmoz-phys-42",
