@@ -8,8 +8,8 @@ export default function Page() {
       title="Digestion Test 4"
       subject="Biology"
       chapter="digestion"
-      timeLimit={5}
-      questionCount={5}
+      timeLimit={50}
+      questionCount={50}
     />
   );
 }
