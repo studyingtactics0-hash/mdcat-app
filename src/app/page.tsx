@@ -162,16 +162,12 @@ export default function Home() {
 
 
   const [topScorers, setTopScorers] = useState<
-
-    {
-
-      student_name: string;
-
-      score_percentage: number;
-
-    }[]
-
-  >([]);
+  {
+    student_name: string;
+    score_percentage: number;
+    student_rank: number;
+  }[]
+>([]);
 
 
 
@@ -194,546 +190,346 @@ export default function Home() {
     useState<Record<string, SubjectStats>>(defaultSubjectStats);
 
   const [weeklyActivity, setWeeklyActivity] = useState<WeeklyActivityDay[]>([]);
-
-
-
-  useEffect(() => {
-
-    async function getStatistics(userId: string) {
-
-      const { data, error } = await supabase
-
-        .from("test_results")
-
-        .select(
-
-          "total_questions, correct_answers, score_percentage, completed_at, subject"
-
-        )
-
-        .eq("user_id", userId)
-
-        .order("completed_at", { ascending: false });
-
-
-
-      if (error) {
-
-        console.error("Error fetching statistics:", error);
-
-        return;
-
-      }
-
-
-
-      if (!data || data.length === 0) {
-
-        setStats({
-
-          testsAttempted: 0,
-
-          averageScore: 0,
-
-          questionsSolved: 0,
-
-          currentStreak: 0,
-
-        });
-
-
-
-        setSubjectStats(defaultSubjectStats);
-        setWeeklyActivity([]);
-
-        return;
-
-      }
-
-
-
-      // --------------------------------
-
-      // OVERALL STATISTICS
-
-      // --------------------------------
-
-
-
-      // --------------------------------
-      // WEEKLY ACTIVITY (MONDAY-SUNDAY)
-      // --------------------------------
-
-      const weekStart = new Date();
-      weekStart.setHours(0, 0, 0, 0);
-      weekStart.setDate(weekStart.getDate() - ((weekStart.getDay() + 6) % 7));
-
-      const getLocalDateKey = (date: Date) => {
-        const year = date.getFullYear();
-        const month = String(date.getMonth() + 1).padStart(2, "0");
-        const day = String(date.getDate()).padStart(2, "0");
-        return `${year}-${month}-${day}`;
-      };
-
-      const weeklyActivityData: WeeklyActivityDay[] = Array.from(
-        { length: 7 },
-        (_, index) => {
-          const date = new Date(weekStart);
-          date.setDate(weekStart.getDate() + index);
-
-          return {
-            date: getLocalDateKey(date),
-            label: date.toLocaleDateString("en-US", { weekday: "short" }),
-            dayNumber: date.getDate(),
-            Biology: 0,
-            Chemistry: 0,
-            Physics: 0,
-            English: 0,
-            "Logical Reasoning": 0,
-          };
-        }
-      );
-
-      data.forEach((test) => {
-        if (!test.completed_at || !test.subject) return;
-
-        const completedDate = new Date(test.completed_at);
-        if (Number.isNaN(completedDate.getTime())) return;
-
-        const dateKey = getLocalDateKey(completedDate);
-        const day = weeklyActivityData.find((item) => item.date === dateKey);
-        if (!day) return;
-
-        const totalQuestions = Number(test.total_questions || 0);
-
-        switch (test.subject) {
-          case "Biology":
-            day.Biology += totalQuestions;
-            break;
-          case "Chemistry":
-            day.Chemistry += totalQuestions;
-            break;
-          case "Physics":
-            day.Physics += totalQuestions;
-            break;
-          case "English":
-            day.English += totalQuestions;
-            break;
-          case "Logical Reasoning":
-            day["Logical Reasoning"] += totalQuestions;
-            break;
-        }
-      });
-
-      setWeeklyActivity(weeklyActivityData);
-
-      const testsAttempted = data.length;
-
-
-
-      const questionsSolved = data.reduce(
-
-        (total, test) => total + (test.total_questions || 0),
-
-        0
-
-      );
-
-
-
-      const averageScore =
-
-        data.reduce(
-
-          (total, test) =>
-
-            total + Number(test.score_percentage || 0),
-
-          0
-
-        ) / testsAttempted;
-
-
-
-      // --------------------------------
-
-      // CURRENT STREAK
-
-      // --------------------------------
-
-
-
-      const dates = Array.from(
-
-        new Set(
-
-          data
-
-            .filter((test) => test.completed_at)
-
-            .map(
-
-              (test) =>
-
-                new Date(test.completed_at).toISOString().split("T")[0]
-
-            )
-
-        )
-
-      );
-
-
-
-      let currentStreak = 0;
-
-
-
-      const today = new Date();
-
-      today.setHours(0, 0, 0, 0);
-
-
-
-      for (let i = 0; i < dates.length; i++) {
-
-        const expectedDate = new Date(today);
-
-
-
-        expectedDate.setDate(today.getDate() - i);
-
-
-
-        const expectedDateString = expectedDate
-
-          .toISOString()
-
-          .split("T")[0];
-
-
-
-        if (dates.includes(expectedDateString)) {
-
-          currentStreak++;
-
-        } else {
-
-          break;
-
-        }
-
-      }
-
-
-
+  type LeaderboardStats = {
+    student_name: string | null;
+    average_score: number;
+    student_rank: number;
+    tests_attempted: number;
+  };
+  
+  const [myLeaderboard, setMyLeaderboard] =
+    useState<LeaderboardStats | null>(null);
+
+
+  
+useEffect(() => {
+  async function getStatistics(userId: string) {
+    const { data, error } = await supabase
+      .from("test_results")
+      .select(
+        "total_questions, correct_answers, score_percentage, completed_at, subject"
+      )
+      .eq("user_id", userId)
+      .order("completed_at", { ascending: false });
+
+    if (error) {
+      console.error("Error fetching statistics:", error);
+      return;
+    }
+
+    if (!data || data.length === 0) {
       setStats({
-
-        testsAttempted,
-
-        averageScore: Math.round(averageScore),
-
-        questionsSolved,
-
-        currentStreak,
-
+        testsAttempted: 0,
+        averageScore: 0,
+        questionsSolved: 0,
+        currentStreak: 0,
       });
 
-
-
-      // --------------------------------
-
-      // SUBJECT-WISE STATISTICS
-
-      // --------------------------------
-
-
-
-      const calculatedSubjectStats: Record<string, SubjectStats> = {
-
-        Biology: {
-
-          ...defaultSubjectStats.Biology,
-
-        },
-
-        Chemistry: {
-
-          ...defaultSubjectStats.Chemistry,
-
-        },
-
-        Physics: {
-
-          ...defaultSubjectStats.Physics,
-
-        },
-
-        English: {
-
-          ...defaultSubjectStats.English,
-
-        },
-
-        "Logical Reasoning": {
-
-          ...defaultSubjectStats["Logical Reasoning"],
-
-        },
-
-      };
-      data.forEach((test) => {
-
-        const subject = test.subject;
-
-
-
-        if (!subject || !calculatedSubjectStats[subject]) {
-
-          return;
-
-        }
-
-
-
-        const totalQuestions = Number(test.total_questions || 0);
-
-        const correctAnswers = Number(test.correct_answers || 0);
-
-        const score = Number(test.score_percentage || 0);
-
-
-
-        calculatedSubjectStats[subject].tests += 1;
-
-        calculatedSubjectStats[subject].questions += totalQuestions;
-
-        calculatedSubjectStats[subject].correct += correctAnswers;
-
-
-
-        calculatedSubjectStats[subject].incorrect += Math.max(
-
-          totalQuestions - correctAnswers,
-
-          0
-
-        );
-
-
-
-        calculatedSubjectStats[subject].averageScore += score;
-
-      });
-
-
-
-      Object.keys(calculatedSubjectStats).forEach((subject) => {
-
-        const subjectData = calculatedSubjectStats[subject];
-
-
-
-        if (subjectData.tests > 0) {
-
-          subjectData.averageScore = Math.round(
-
-            subjectData.averageScore / subjectData.tests
-
-          );
-
-        } else {
-
-          subjectData.averageScore = 0;
-
-        }
-
-
-
-        if (subjectData.questions > 0) {
-
-          subjectData.accuracy = Math.round(
-
-            (subjectData.correct / subjectData.questions) * 100
-
-          );
-
-        } else {
-
-          subjectData.accuracy = 0;
-
-        }
-
-      });
-
-
-
-      setSubjectStats(calculatedSubjectStats);
-
+      setSubjectStats(defaultSubjectStats);
+      setWeeklyActivity([]);
+      return;
     }
 
-
-
-    // --------------------------------
-
-    // TOP 5 SCORERS
-
-    // --------------------------------
-
-
-
-    async function getTopScorers() {
-
-      const { data, error } = await supabase.rpc("get_top_students");
-
-
-
-      if (error) {
-        console.error("Top students error:", {
-          message: error.message,
-          details: error.details,
-          hint: error.hint,
-          code: error.code,
-        });
-      
-        setTopScorers([]);
-      }
-
-
-
-      if (data && data.length > 0) {
-
-        setTopScorers(
-
-          data.slice(0, 5).map((student: any) => ({
-
-            student_name: student.student_name || "Student",
-
-            score_percentage: Number(student.average_score || 0),
-
-          }))
-
-        );
-
-      } else {
-
-        setTopScorers([]);
-
-      }
-
-    }
-
-
-
-    // --------------------------------
-
-    // GET USER
-
-    // --------------------------------
-
-
-
-    async function getUser() {
-
-      const {
-
-        data: { user },
-
-      } = await supabase.auth.getUser();
-
-
-
-      setUser(user);
-
-
-
-      if (user) {
-
-        getStatistics(user.id);
-
-      } else {
-
-        router.push("/login");
-
-
-
-        setStats({
-
-          testsAttempted: 0,
-
-          averageScore: 0,
-
-          questionsSolved: 0,
-
-          currentStreak: 0,
-
-        });
-
-
-
-        setSubjectStats(defaultSubjectStats);
-
-        setWeeklyActivity([]);
-
-      }
-
-    }
-
-
-
-    getUser();
-
-    getTopScorers();
-
-
-
-    const {
-
-      data: { subscription },
-
-    } = supabase.auth.onAuthStateChange((_event, session) => {
-
-      setUser(session?.user ?? null);
-
-
-
-      if (session?.user) {
-
-        getStatistics(session.user.id);
-
-      } else {
-
-        setStats({
-
-          testsAttempted: 0,
-
-          averageScore: 0,
-
-          questionsSolved: 0,
-
-          currentStreak: 0,
-
-        });
-
-
-
-        setSubjectStats(defaultSubjectStats);
-
-        setWeeklyActivity([]);
-
-      }
-
-    });
-
-
-
-    return () => {
-
-      subscription.unsubscribe();
-
+    // WEEKLY ACTIVITY (MONDAY-SUNDAY)
+
+    const weekStart = new Date();
+    weekStart.setHours(0, 0, 0, 0);
+    weekStart.setDate(
+      weekStart.getDate() - ((weekStart.getDay() + 6) % 7)
+    );
+
+    const getLocalDateKey = (date: Date) => {
+      const year = date.getFullYear();
+      const month = String(date.getMonth() + 1).padStart(2, "0");
+      const day = String(date.getDate()).padStart(2, "0");
+      return `${year}-${month}-${day}`;
     };
 
-  }, []);
+    const weeklyActivityData: WeeklyActivityDay[] = Array.from(
+      { length: 7 },
+      (_, index) => {
+        const date = new Date(weekStart);
+        date.setDate(weekStart.getDate() + index);
+
+        return {
+          date: getLocalDateKey(date),
+          label: date.toLocaleDateString("en-US", {
+            weekday: "short",
+          }),
+          dayNumber: date.getDate(),
+          Biology: 0,
+          Chemistry: 0,
+          Physics: 0,
+          English: 0,
+          "Logical Reasoning": 0,
+        };
+      }
+    );
+
+    data.forEach((test) => {
+      if (!test.completed_at || !test.subject) return;
+
+      const completedDate = new Date(test.completed_at);
+      if (Number.isNaN(completedDate.getTime())) return;
+
+      const dateKey = getLocalDateKey(completedDate);
+      const day = weeklyActivityData.find(
+        (item) => item.date === dateKey
+      );
+
+      if (!day) return;
+
+      const totalQuestions = Number(test.total_questions || 0);
+
+      switch (test.subject) {
+        case "Biology":
+          day.Biology += totalQuestions;
+          break;
+        case "Chemistry":
+          day.Chemistry += totalQuestions;
+          break;
+        case "Physics":
+          day.Physics += totalQuestions;
+          break;
+        case "English":
+          day.English += totalQuestions;
+          break;
+        case "Logical Reasoning":
+          day["Logical Reasoning"] += totalQuestions;
+          break;
+      }
+    });
+
+    setWeeklyActivity(weeklyActivityData);
+
+    // OVERALL STATISTICS
+
+    const testsAttempted = data.length;
+
+    const questionsSolved = data.reduce(
+      (total, test) =>
+        total + Number(test.total_questions || 0),
+      0
+    );
+
+    const averageScore =
+      data.reduce(
+        (total, test) =>
+          total + Number(test.score_percentage || 0),
+        0
+      ) / testsAttempted;
+
+    // CURRENT STREAK
+
+    const dates = Array.from(
+      new Set(
+        data
+          .filter((test) => test.completed_at)
+          .map((test) => {
+            const date = new Date(test.completed_at);
+            return getLocalDateKey(date);
+          })
+      )
+    );
+
+    let currentStreak = 0;
+
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    for (let i = 0; i < dates.length; i++) {
+      const expectedDate = new Date(today);
+      expectedDate.setDate(today.getDate() - i);
+
+      const expectedDateString =
+        getLocalDateKey(expectedDate);
+
+      if (dates.includes(expectedDateString)) {
+        currentStreak++;
+      } else {
+        break;
+      }
+    }
+
+    setStats({
+      testsAttempted,
+      averageScore: Math.round(averageScore),
+      questionsSolved,
+      currentStreak,
+    });
+
+    // SUBJECT-WISE STATISTICS
+
+    const calculatedSubjectStats: Record<string, SubjectStats> = {
+      Biology: { ...defaultSubjectStats.Biology },
+      Chemistry: { ...defaultSubjectStats.Chemistry },
+      Physics: { ...defaultSubjectStats.Physics },
+      English: { ...defaultSubjectStats.English },
+      "Logical Reasoning": {
+        ...defaultSubjectStats["Logical Reasoning"],
+      },
+    };
+
+    data.forEach((test) => {
+      const subject = test.subject;
+
+      if (!subject || !calculatedSubjectStats[subject]) {
+        return;
+      }
+
+      const totalQuestions = Number(test.total_questions || 0);
+      const correctAnswers = Number(test.correct_answers || 0);
+      const score = Number(test.score_percentage || 0);
+
+      calculatedSubjectStats[subject].tests += 1;
+      calculatedSubjectStats[subject].questions += totalQuestions;
+      calculatedSubjectStats[subject].correct += correctAnswers;
+
+      calculatedSubjectStats[subject].incorrect += Math.max(
+        totalQuestions - correctAnswers,
+        0
+      );
+
+      calculatedSubjectStats[subject].averageScore += score;
+    });
+
+    Object.keys(calculatedSubjectStats).forEach((subject) => {
+      const subjectData = calculatedSubjectStats[subject];
+
+      if (subjectData.tests > 0) {
+        subjectData.averageScore = Math.round(
+          subjectData.averageScore / subjectData.tests
+        );
+      } else {
+        subjectData.averageScore = 0;
+      }
+
+      if (subjectData.questions > 0) {
+        subjectData.accuracy = Math.round(
+          (subjectData.correct / subjectData.questions) * 100
+        );
+      } else {
+        subjectData.accuracy = 0;
+      }
+    });
+
+    setSubjectStats(calculatedSubjectStats);
+  }
+
+  // LEADERBOARD DATA
+
+  async function getLeaderboardData(userId: string) {
+    const [topResult, personalResult] = await Promise.all([
+      supabase
+        .from("student_leaderboard")
+        .select("student_name, average_score, student_rank")
+        .order("student_rank", { ascending: true })
+        .limit(5),
+
+      supabase
+        .from("student_leaderboard")
+        .select(
+          "student_name, average_score, student_rank, tests_attempted"
+        )
+        .eq("user_id", userId)
+        .maybeSingle(),
+    ]);
+
+    if (topResult.error) {
+      console.error("Leaderboard error:", topResult.error);
+      setTopScorers([]);
+    } else {
+      setTopScorers(
+        (topResult.data || []).map((student) => ({
+          student_name: student.student_name || "Student",
+          score_percentage: Number(student.average_score || 0),
+          student_rank: Number(student.student_rank),
+        }))
+      );
+    }
+
+    if (personalResult.error) {
+      console.error(
+        "Personal leaderboard error:",
+        personalResult.error
+      );
+      setMyLeaderboard(null);
+    } else if (personalResult.data) {
+      setMyLeaderboard({
+        student_name: personalResult.data.student_name,
+        average_score: Number(personalResult.data.average_score),
+        student_rank: Number(personalResult.data.student_rank),
+        tests_attempted: Number(
+          personalResult.data.tests_attempted
+        ),
+      });
+    } else {
+      setMyLeaderboard(null);
+    }
+  }
+
+  // RESET USER DATA
+
+  function resetUserData() {
+    setStats({
+      testsAttempted: 0,
+      averageScore: 0,
+      questionsSolved: 0,
+      currentStreak: 0,
+    });
+
+    setSubjectStats(defaultSubjectStats);
+    setWeeklyActivity([]);
+    setMyLeaderboard(null);
+    setTopScorers([]);
+  }
+
+  // GET CURRENT USER
+
+  async function getUser() {
+    const {
+      data: { user },
+      error,
+    } = await supabase.auth.getUser();
+
+    if (error) {
+      console.error("Error getting user:", error);
+      return;
+    }
+
+    setUser(user);
+
+    if (user) {
+      getStatistics(user.id);
+      getLeaderboardData(user.id);
+    } else {
+      resetUserData();
+      router.push("/login");
+    }
+  }
+
+  getUser();
+
+  // AUTHENTICATION LISTENER
+
+  const {
+    data: { subscription },
+  } = supabase.auth.onAuthStateChange((_event, session) => {
+    if (session?.user) {
+      setUser(session.user);
+      getStatistics(session.user.id);
+      getLeaderboardData(session.user.id);
+    } else {
+      setUser(null);
+      resetUserData();
+    }
+  });
+
+  return () => {
+    subscription.unsubscribe();
+  };
+}, []);
+
 
 
 
@@ -1395,6 +1191,91 @@ export default function Home() {
 
         </section>
 
+{/* PERSONAL LEADERBOARD PERFORMANCE */}
+
+<section className="container mx-auto px-4 pb-10 md:pb-14">
+
+  <div className="max-w-4xl mx-auto bg-white rounded-2xl shadow-xl p-6 md:p-8 border-t-4 border-[#ff9800]">
+
+    <div className="flex items-center gap-3 mb-6">
+
+      <div className="w-12 h-12 rounded-full bg-[#fff3e0] flex items-center justify-center text-2xl">
+        🏆
+      </div>
+
+      <div>
+        <h2 className="text-xl md:text-2xl font-black text-[#0b1e39]">
+          Your Leaderboard Position
+        </h2>
+
+        <p className="text-sm text-[#576a89]">
+          Your overall standing among Studying Tactics students
+        </p>
+      </div>
+
+    </div>
+
+    {myLeaderboard ? (
+
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+
+        <div className="bg-[#f4f6f9] rounded-xl p-5 text-center">
+
+          <p className="text-sm text-[#576a89] mb-2">
+            Average Score
+          </p>
+
+          <p className="text-3xl font-black text-[#0b1e39]">
+            {myLeaderboard.average_score.toFixed(2)}%
+          </p>
+
+        </div>
+
+        <div className="bg-[#fff3e0] rounded-xl p-5 text-center">
+
+          <p className="text-sm text-[#576a89] mb-2">
+            Leaderboard Position
+          </p>
+
+          <p className="text-3xl font-black text-[#ff9800]">
+            #{myLeaderboard.student_rank}
+          </p>
+
+        </div>
+
+        <div className="bg-[#f4f6f9] rounded-xl p-5 text-center">
+
+          <p className="text-sm text-[#576a89] mb-2">
+            Tests Attempted
+          </p>
+
+          <p className="text-3xl font-black text-[#0b1e39]">
+            {myLeaderboard.tests_attempted}
+          </p>
+
+        </div>
+
+      </div>
+
+    ) : (
+
+      <div className="bg-[#f4f6f9] rounded-xl p-6 text-center">
+
+        <p className="font-semibold text-[#0b1e39]">
+          You haven't been ranked yet.
+        </p>
+
+        <p className="text-sm text-[#576a89] mt-2">
+          Complete a test to appear on the leaderboard.
+        </p>
+
+      </div>
+
+    )}
+
+  </div>
+
+</section>
 
 
         <section className="container mx-auto px-4 pb-10 md:pb-14">
@@ -2028,19 +1909,13 @@ export default function Home() {
 
                       <div className="w-10 text-center text-xl font-black text-[#0b1e39]">
 
-                          {index === 0
-
-                            ? "🥇"
-
-                            : index === 1
-
-                            ? "🥈"
-
-                            : index === 2
-
-                            ? "🥉"
-
-                            : `#${index + 1}`}
+                      {student.student_rank === 1
+  ? "🥇"
+  : student.student_rank === 2
+  ? "🥈"
+  : student.student_rank === 3
+  ? "🥉"
+  : `#${student.student_rank}`}
 
                         </div>
 

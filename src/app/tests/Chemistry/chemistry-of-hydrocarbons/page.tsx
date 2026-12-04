@@ -30,8 +30,8 @@ export default function ChemistryOfHydrocarbonsPage() {
       },
       {
         title: "Chemistry of Hydrocarbons — Test 5",
-        questions: 88,
-        time: 88,
+        questions: 111,
+        time: 111,
         difficulty: "UNLIMITED BACK TO BACK MCQs!",
         link: "/tests/Chemistry/chemistry-of-hydrocarbons/test-5",
       },
