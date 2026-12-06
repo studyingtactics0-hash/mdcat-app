@@ -372,6 +372,13 @@ const [deleteError, setDeleteError] = useState("");
           </div>
 
           <a
+            href="/analytics"
+            className="font-semibold text-[#cdd6e6] hover:text-[#ff9800] transition"
+          >
+            Analytics
+          </a>
+
+          <a
             href="/#score-predictor"
             className="font-semibold text-[#cdd6e6] hover:text-[#ff9800] transition"
           >
@@ -695,6 +702,14 @@ const [deleteError, setDeleteError] = useState("");
             </div>
 
             {/* OTHER MOBILE NAV ITEMS */}
+            <a
+              href="/analytics"
+              onClick={() => setMenuOpen(false)}
+              className="block bg-[#173355] px-4 py-3 rounded-xl font-semibold hover:bg-[#214466] transition"
+            >
+              📈 Analytics
+            </a>
+
             <a
               href="/#score-predictor"
               onClick={() => setMenuOpen(false)}
