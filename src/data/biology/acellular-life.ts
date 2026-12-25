@@ -6,18 +6,21 @@ export type Question = {
   explanation?: string;
 };
 
-export const acellularLifeQuestions = [
+export const acellularLifeQuestions: Question[] = [
   {
+    id: "undefined-1",
     question: "The conversion of lysogenic cycle to lytic cycle is called:",
     options: ["Conduction", "Production", "Induction", "None of these"],
     answer: 2,
   },
   {
+    id: "undefined-2",
     question: "Viruses can be classified on the basis of:",
     options: ["Shape", "Nucleic acid", "Envelope", "All of these"],
     answer: 3,
   },
   {
+    id: "undefined-3",
     question: "Symptoms of Hepatitis are:",
     options: [
       "Loss of immunity",
@@ -28,6 +31,7 @@ export const acellularLifeQuestions = [
     answer: 3,
   },
   {
+    id: "undefined-4",
     question: "Poliomyelitis mostly occurs in:",
     options: [
       "Childhood",
@@ -38,6 +42,7 @@ export const acellularLifeQuestions = [
     answer: 0,
   },
   {
+    id: "undefined-5",
     question: "The less common cause of HIV mode of transmission is:",
     options: [
       "Blood transfusion",
@@ -48,6 +53,7 @@ export const acellularLifeQuestions = [
     answer: 2,
   },
   {
+    id: "undefined-6",
     question:
       "Which of the following methods is used to prevent HIV transmission during blood transfusion?",
     options: [
@@ -59,6 +65,7 @@ export const acellularLifeQuestions = [
     answer: 3,
   },
   {
+    id: "undefined-7",
     question:
       "Example of viruses having a polyhedral capsid with 252 capsomeres is:",
     options: [
@@ -70,11 +77,13 @@ export const acellularLifeQuestions = [
     answer: 0,
   },
   {
+    id: "undefined-8",
     question: "The complete, mature and infectious particle of a virus is known as:",
     options: ["Viroid", "Genome", "Capsomere", "Virion"],
     answer: 3,
   },
   {
+    id: "undefined-9",
     question: "The causative organism of measles is:",
     options: [
       "Poxivirus",
@@ -85,12 +94,14 @@ export const acellularLifeQuestions = [
     answer: 3,
   },
   {
+    id: "undefined-10",
     question:
       "In the life cycle of a bacteriophage, lysozymes are required in which step of the infection process?",
     options: ["Genome injection", "Penetration", "Replication", "Adsorption"],
     answer: 1,
   },
   {
+    id: "undefined-11",
     question:
       "_____ is transmitted through infected blood and hypodermic syringes.",
     options: [
@@ -102,12 +113,14 @@ export const acellularLifeQuestions = [
     answer: 0,
   },
   {
+    id: "undefined-12",
     question:
       "The bacterium Treponema pallidum is responsible for which sexually transmitted disease?",
     options: ["Syphilis", "Chlamydia", "Gonorrhea", "Genital herpes"],
     answer: 0,
   },
   {
+    id: "undefined-13",
     question:
       "Why are retroviruses placed in a separate class of RNA viruses?",
     options: [
@@ -119,6 +132,7 @@ export const acellularLifeQuestions = [
     answer: 3,
   },
   {
+    id: "undefined-14",
     question:
       "When a person is exposed to HIV, becomes ill but survives, the immunity developed against the disease is called:",
     options: [
@@ -130,6 +144,7 @@ export const acellularLifeQuestions = [
     answer: 2,
   },
   {
+    id: "undefined-15",
     question: "Who purified filterable agents for the first time?",
     options: [
       "Charles Chamberland",
@@ -140,17 +155,20 @@ export const acellularLifeQuestions = [
     answer: 3,
   },
   {
+    id: "undefined-16",
     question:
       "The side of sheath attached to the head region in bacteriophage is termed as:",
     options: ["Capsid", "Collar", "Core", "End plate"],
     answer: 1,
   },
   {
+    id: "undefined-17",
     question: "During which stage of bacteriophage replication is lysozyme involved?",
     options: ["Adsorption", "Attachment", "Multiplication", "Penetration"],
     answer: 3,
   },
   {
+    id: "undefined-18",
     question: "The envelope in a virus is derived from:",
     options: [
       "Host cell ribosomes",
@@ -161,6 +179,7 @@ export const acellularLifeQuestions = [
     answer: 1,
   },
   {
+    id: "undefined-19",
     question: "The shape of Adenovirus is:",
     options: [
       "Helical shape",
@@ -171,6 +190,7 @@ export const acellularLifeQuestions = [
     answer: 2,
   },
   {
+    id: "undefined-20",
     question: "HIV belongs to which class of virus with respect to genome type?",
     options: [
       "Single stranded DNA viruses",
@@ -181,6 +201,7 @@ export const acellularLifeQuestions = [
     answer: 2,
   },
   {
+    id: "undefined-21",
     question:
       "A modified virus that infects birds only belongs to which category?",
     options: [
@@ -192,6 +213,7 @@ export const acellularLifeQuestions = [
     answer: 2,
   },
   {
+    id: "undefined-22",
     question: "Which of the following is a route of HIV transmission?",
     options: [
       "Unhygienic living conditions",
@@ -202,6 +224,7 @@ export const acellularLifeQuestions = [
     answer: 1,
   },
   {
+    id: "undefined-23",
     question:
       "Which group of viruses can cause diseases like influenza, measles and rabies?",
     options: [
@@ -213,11 +236,13 @@ export const acellularLifeQuestions = [
     answer: 1,
   },
   {
+    id: "undefined-24",
     question: "The best way to avoid AIDS is:",
     options: ["Preventive measures", "Vaccination", "Medication", "Shots"],
     answer: 0,
   },
   {
+    id: "undefined-25",
     question: "Proteins which cause disease in humans and animals are called:",
     options: [
       "Prions",
@@ -229,6 +254,7 @@ export const acellularLifeQuestions = [
     answer: 0,
   },
   {
+    id: "undefined-26",
     question: "Which virus kills cancer cells and aids immunity?",
     options: [
       "Saccharomyces",
@@ -240,22 +266,26 @@ export const acellularLifeQuestions = [
     answer: 4,
   },
   {
+    id: "undefined-27",
     question:
       "Which of the following is an example of a sub-viral particle that infects plants?",
     options: ["Prion", "Viroid", "Bacteriophage", "Infectious protein"],
     answer: 1,
   },
   {
+    id: "undefined-28",
     question: "Bacteriophages escape from host cells by the activity of:",
     options: ["Non-Ribosome", "Lysozyme", "Peroxisome", "Lysosome"],
     answer: 1,
   },
   {
+    id: "undefined-29",
     question: "Phage genome incorporated with host DNA is called:",
     options: ["Bacteriophage", "Viroids", "Prophage", "Prions"],
     answer: 2,
   },
   {
+    id: "undefined-30",
     question: "Which of the following accurately describes Helicobacter pylori?",
     options: [
       "Flagellated rod-shaped bacterium",
@@ -267,6 +297,7 @@ export const acellularLifeQuestions = [
     answer: 2,
   },
   {
+    id: "undefined-31",
     question: "All of the following are modes of transmission of AIDS, EXCEPT:",
     options: [
       "Transfusion of infected blood",
@@ -277,6 +308,7 @@ export const acellularLifeQuestions = [
     answer: 2,
   },
   {
+    id: "undefined-32",
     question: "Which disease is caused by an enveloped virus?",
     options: [
       "Leaf curl disease of cotton",
@@ -287,6 +319,7 @@ export const acellularLifeQuestions = [
     answer: 1,
   },
   {
+    id: "undefined-33",
     question:
       "On the basis of morphological classification, influenza virus is an example of:",
     options: [
@@ -298,6 +331,7 @@ export const acellularLifeQuestions = [
     answer: 2,
   },
   {
+    id: "undefined-34",
     question:
       "The genetic material of which virus is enclosed by a lipid membrane?",
     options: [
@@ -309,11 +343,13 @@ export const acellularLifeQuestions = [
     answer: 1,
   },
   {
+    id: "undefined-35",
     question: "Viruses CANNOT:",
     options: ["Crystallise", "Excrete", "Infect bacteria", "Mutate"],
     answer: 1,
   },
   {
+    id: "undefined-36",
     question:
       "Where are the enzymes required for the replication of HIV virus located?",
     options: [
@@ -325,6 +361,7 @@ export const acellularLifeQuestions = [
     answer: 2,
   },
   {
+    id: "undefined-37",
     question: "Which of the following is NOT true about viruses?",
     options: [
       "Contain DNA",
@@ -904,35 +941,38 @@ export const acellularLifeQuestions = [
       answer: 1
     },
     {
-        question: "HIV stands for:",
-        options: [
-          "Human Immunodeficiency Virus",
-          "Human Internal Virus",
-          "High Impact Virus",
-          "Human Immunogenic Vaccine",
-        ],
-        answer: 0,
-      },
-      {
-        question: "__________ is a repeated protein unit that makes the viral protein coat.",
-        options: [
-          "Nucleic acid",
-          "Capsomere",
-          "Core",
-          "Envelope",
-        ],
-        answer: 1,
-      },
-      {
-        question: "Viruses are classified on the basis of:",
-        options: [
-          "Color and size only",
-          "Structure and nucleic acid",
-          "Habitat only",
-          "Temperature tolerance",
-        ],
-        answer: 1,
-      },
+      id: "acell-undef-01",
+      question: "HIV stands for:",
+      options: [
+        "Human Immunodeficiency Virus",
+        "Human Internal Virus",
+        "High Impact Virus",
+        "Human Immunogenic Vaccine",
+      ],
+      answer: 0,
+    },
+    {
+      id: "acell-undef-02",
+      question: "__________ is a repeated protein unit that makes the viral protein coat.",
+      options: [
+        "Nucleic acid",
+        "Capsomere",
+        "Core",
+        "Envelope",
+      ],
+      answer: 1,
+    },
+    {
+      id: "acell-undef-03",
+      question: "Viruses are classified on the basis of:",
+      options: [
+        "Color and size only",
+        "Structure and nucleic acid",
+        "Habitat only",
+        "Temperature tolerance",
+      ],
+      answer: 1,
+    },
       {
         id: "szambu-2026-bio-022",
         question: "The shape of a bacteriophage is:",

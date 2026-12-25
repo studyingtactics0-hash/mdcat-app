@@ -9,6 +9,7 @@ type QuestionOption = {
 };
 
 type Question = {
+  id?: string;
   question: string;
   image?: string;
   options: (string | QuestionOption)[];
@@ -152,6 +153,7 @@ function prepareQuestions(
     );
 
     return {
+      id: question.id,
       question: question.question,
       image: question.image,
       options: shuffledOptions.map(
@@ -991,6 +993,55 @@ export default function TestEngine({
   ]);
 
   /* =========================================================
+     RECORD QUESTION-LEVEL PERFORMANCE
+
+     The database keeps one row per student + question ID.
+     This means repeated practice does not distort the
+     difficulty percentage for that student.
+     ========================================================= */
+
+     const recordQuestionAttempt = async (
+      questionToRecord: Question,
+      selectedAnswer: number,
+      correct: boolean
+    ) => {
+      if (!questionToRecord.id) {
+        console.warn(
+          "Question performance was not recorded because this question has no ID:",
+          questionToRecord.question
+        );
+        return;
+      }
+    
+      try {
+        const response = await fetch("/api/question-attempt", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            questionId: questionToRecord.id,
+            subject: subject,
+            selectedAnswer,
+            correctAnswer: questionToRecord.answer,
+            testTitle: title,
+          }),
+        });
+    
+        if (!response.ok) {
+          const result = await response.json().catch(() => null);
+    
+          console.error(
+            "Question tracking failed:",
+            result?.error || response.statusText
+          );
+        }
+      } catch (error) {
+        console.error("Question tracking error:", error);
+      }
+    };
+
+  /* =========================================================
      SELECT ANSWER
      ========================================================= */
 
@@ -1016,6 +1067,20 @@ export default function TestEngine({
 
     const isCorrect =
       optionIndex === current.answer;
+
+    // Save only the student's first-ever response to this
+    // question in this app. Later option changes still work
+    // exactly as before and do not change this record.
+    if (
+      firstAnswers[currentQuestion] === null ||
+      firstAnswers[currentQuestion] === undefined
+    ) {
+      void recordQuestionAttempt(
+        current,
+        optionIndex,
+        isCorrect
+      );
+    }
 
     /*
       FIRST ANSWER

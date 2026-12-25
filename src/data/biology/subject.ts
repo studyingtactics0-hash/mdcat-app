@@ -1,354 +1,375 @@
-export const biologyquestions = [
-    {
-      question: "The conversion of lysogenic cycle to lytic cycle is called:",
-      options: ["Conduction", "Production", "Induction", "None of these"],
-      answer: 2,
-    },
-    {
-      question: "Viruses can be classified on the basis of:",
-      options: ["Shape", "Nucleic acid", "Envelope", "All of these"],
-      answer: 3,
-    },
-    {
-      question: "Symptoms of Hepatitis are:",
-      options: [
-        "Loss of immunity",
-        "Loss of T helper cells",
-        "Blood cancer",
-        "None of the given options",
-      ],
-      answer: 3,
-    },
-    {
-      question: "Poliomyelitis mostly occurs in:",
-      options: [
-        "Childhood",
-        "Adulthood",
-        "In old age",
-        "Difficult to say about",
-      ],
-      answer: 0,
-    },
-    {
-      question: "The less common cause of HIV mode of transmission is:",
-      options: [
-        "Blood transfusion",
-        "Placenta of mother to baby",
-        "Mosquito bite",
-        "Lactation from HIV positive mother to baby",
-      ],
-      answer: 2,
-    },
-    {
-      question:
-        "Which of the following methods is used to prevent HIV transmission during blood transfusion?",
-      options: [
-        "By freezing blood before transfusion",
-        "By using blood from young donors only",
-        "By boiling blood before transfusion",
-        "By screening blood for HIV before its transfusion",
-      ],
-      answer: 3,
-    },
-    {
-      question:
-        "Example of viruses having a polyhedral capsid with 252 capsomeres is:",
-      options: [
-        "Adenovirus",
-        "Tobacco Mosaic Virus",
-        "Influenza virus",
-        "Bacteriophage",
-      ],
-      answer: 0,
-    },
-    {
-      question: "The complete, mature and infectious particle of a virus is known as:",
-      options: ["Viroid", "Genome", "Capsomere", "Virion"],
-      answer: 3,
-    },
-    {
-      question: "The causative organism of measles is:",
-      options: [
-        "Poxivirus",
-        "Papovivirus",
-        "Picornovirus",
-        "Paramyxovirus",
-      ],
-      answer: 3,
-    },
-    {
-      question:
-        "In the life cycle of a bacteriophage, lysozymes are required in which step of the infection process?",
-      options: ["Genome injection", "Penetration", "Replication", "Adsorption"],
-      answer: 1,
-    },
-    {
-      question:
-        "_____ is transmitted through infected blood and hypodermic syringes.",
-      options: [
-        "HIV",
-        "Influenza Virus",
-        "Morbilli Virus (Measles)",
-        "Vibrio Cholerae (Cholera)",
-      ],
-      answer: 0,
-    },
-    {
-      question:
-        "The bacterium Treponema pallidum is responsible for which sexually transmitted disease?",
-      options: ["Syphilis", "Chlamydia", "Gonorrhea", "Genital herpes"],
-      answer: 0,
-    },
-    {
-      question:
-        "Why are retroviruses placed in a separate class of RNA viruses?",
-      options: [
-        "They always infect animal cells only",
-        "Their RNA acts directly as mRNA",
-        "They lack protein coats",
-        "They use reverse transcriptase to make DNA from RNA",
-      ],
-      answer: 3,
-    },
-    {
-      question:
-        "When a person is exposed to HIV, becomes ill but survives, the immunity developed against the disease is called:",
-      options: [
-        "Artificial Active Immunity",
-        "Artificial Passive Immunity",
-        "Natural Active Immunity",
-        "Natural Passive Immunity",
-      ],
-      answer: 2,
-    },
-    {
-      question: "Who purified filterable agents for the first time?",
-      options: [
-        "Charles Chamberland",
-        "Ivanowski",
-        "Louis Pasteur",
-        "Stanley",
-      ],
-      answer: 1,
-    },
-    {
-      question:
-        "The side of sheath attached to the head region in bacteriophage is termed as:",
-      options: ["Capsid", "Collar", "Core", "End plate"],
-      answer: 1,
-    },
-    {
-      question: "During which stage of bacteriophage replication is lysozyme involved?",
-      options: ["Adsorption", "Attachment", "Multiplication", "Penetration"],
-      answer: 3,
-    },
-    {
-      question: "The envelope in a virus is derived from:",
-      options: [
-        "Host cell ribosomes",
-        "Host cell membrane",
-        "Viral capsid proteins",
-        "Viral genome replication",
-      ],
-      answer: 1,
-    },
-    {
-      question: "The shape of Adenovirus is:",
-      options: [
-        "Helical shape",
-        "Tadpole shape",
-        "Polyhedron shape",
-        "Circular shape",
-      ],
-      answer: 2,
-    },
-    {
-      question: "HIV belongs to which class of virus with respect to genome type?",
-      options: [
-        "Single stranded DNA viruses",
-        "Double stranded RNA viruses",
-        "ssRNA; template for DNA synthesis",
-        "ssRNA; template for mRNA synthesis",
-      ],
-      answer: 2,
-    },
-    {
-      question:
-        "A modified virus that infects birds only belongs to which category?",
-      options: [
-        "Algal virus",
-        "Fungal virus",
-        "Animal virus",
-        "Bacterial virus",
-      ],
-      answer: 2,
-    },
-    {
-      question: "Which of the following is a route of HIV transmission?",
-      options: [
-        "Unhygienic living conditions",
-        "Blood transfusion with contaminated blood",
-        "Hand shaking",
-        "Living together in the same room",
-      ],
-      answer: 1,
-    },
-    {
-      question:
-        "Which group of viruses can cause diseases like influenza, measles and rabies?",
-      options: [
-        "Plant viruses",
-        "Animal viruses",
-        "Fungal viruses",
-        "Bacterial viruses",
-      ],
-      answer: 1,
-    },
-    {
-      question: "The best way to avoid AIDS is:",
-      options: ["Preventive measures", "Vaccination", "Medication", "Shots"],
-      answer: 0,
-    },
-    {
-      question:
-        "A bacterium with a tuft of flagella present at each of two poles is called:",
-      options: [
-        "Amphitrichous",
-        "Atrichous",
-        "Lophotrichous",
-        "Peritrichous",
-        "Monotrichous",
-      ],
-      answer: 0,
-    },
-    {
-      question: "Proteins which cause disease in humans and animals are called:",
-      options: [
-        "Prions",
-        "Viroid",
-        "Prophage",
-        "Bacteriophage",
-        "Antigens",
-      ],
-      answer: 0,
-    },
-    {
-      question: "Which virus kills cancer cells and aids immunity?",
-      options: [
-        "Saccharomyces",
-        "Lactobacillus",
-        "Penicillium",
-        "Lymphobacterium",
-        "Oncolytic",
-      ],
-      answer: 4,
-    },
-    {
-      question:
-        "Which of the following is an example of a sub-viral particle that infects plants?",
-      options: ["Prion", "Viroid", "Bacteriophage", "Infectious protein"],
-      answer: 1,
-    },
-    {
-      question: "The type of bacteria which oxidize CO into CO2 is:",
-      options: [
-        "Bacillus oligocarphobillous",
-        "Hydrogenomonas",
-        "Pseudomonas",
-        "Thiobacillus",
-        "Azobacter",
-      ],
-      answer: 2,
-    },
-    {
-      question: "Bacteriophages escape from host cells by the activity of:",
-      options: ["Non-Ribosome", "Lysozyme", "Peroxisome", "Lysosome"],
-      answer: 1,
-    },
-    {
-      question: "Phage genome incorporated with host DNA is called:",
-      options: ["Bacteriophage", "Viroids", "Prophage", "Prions"],
-      answer: 2,
-    },
-    {
-      question: "Which of the following accurately describes Helicobacter pylori?",
-      options: [
-        "Flagellated rod-shaped bacterium",
-        "Flagellated chain bacterium",
-        "Flagellated spiral-shaped bacterium",
-        "Non-flagellated spiral-shaped bacterium",
-        "Non-flagellated rod-shaped bacterium",
-      ],
-      answer: 2,
-    },
-    {
-      question: "All of the following are modes of transmission of AIDS, EXCEPT:",
-      options: [
-        "Transfusion of infected blood",
-        "Sharing infected needles",
-        "Shaking hands with infected person",
-        "Sexual contact with infected person",
-      ],
-      answer: 2,
-    },
-    {
-      question: "Which disease is caused by an enveloped virus?",
-      options: [
-        "Leaf curl disease of cotton",
-        "Flu",
-        "Polio",
-        "Hepatitis A",
-      ],
-      answer: 1,
-    },
-    {
-      question:
-        "On the basis of morphological classification, influenza virus is an example of:",
-      options: [
-        "Helical capsid virus",
-        "Polyhedral capsid virus",
-        "Enveloped capsid virus",
-        "Non-enveloped capsid virus",
-      ],
-      answer: 2,
-    },
-    {
-      question:
-        "The genetic material of which virus is enclosed by a lipid membrane?",
-      options: [
-        "Enterovirus",
-        "Flu virus",
-        "Hepatitis A virus",
-        "Polio virus",
-      ],
-      answer: 1,
-    },
-    {
-      question: "Viruses CANNOT:",
-      options: ["Crystallise", "Excrete", "Infect bacteria", "Mutate"],
-      answer: 1,
-    },
-    {
-      question:
-        "Where are the enzymes required for the replication of HIV virus located?",
-      options: [
-        "In the protein spikes",
-        "Surrounding the viral core",
-        "Inside the capsid",
-        "Outside the capsid",
-      ],
-      answer: 2,
-    },
-    {
-      question: "Which of the following is NOT true about viruses?",
-      options: [
-        "Contain DNA",
-        "Can replicate on their own",
-        "Can infect bacteria",
-        "They have a sub-cellular structure",
-      ],
-      answer: 1,
-    },
+export type Question = {
+  id: string;
+  question: string;
+  options: string[];
+  answer: number;
+  explanation?: string;
+};
+export const biologyquestions: Question[] = [
+  {
+    id: "undefined-1",
+    question: "The conversion of lysogenic cycle to lytic cycle is called:",
+    options: ["Conduction", "Production", "Induction", "None of these"],
+    answer: 2,
+  },
+  {
+    id: "undefined-2",
+    question: "Viruses can be classified on the basis of:",
+    options: ["Shape", "Nucleic acid", "Envelope", "All of these"],
+    answer: 3,
+  },
+  {
+    id: "undefined-3",
+    question: "Symptoms of Hepatitis are:",
+    options: [
+      "Loss of immunity",
+      "Loss of T helper cells",
+      "Blood cancer",
+      "None of the given options",
+    ],
+    answer: 3,
+  },
+  {
+    id: "undefined-4",
+    question: "Poliomyelitis mostly occurs in:",
+    options: [
+      "Childhood",
+      "Adulthood",
+      "In old age",
+      "Difficult to say about",
+    ],
+    answer: 0,
+  },
+  {
+    id: "undefined-5",
+    question: "The less common cause of HIV mode of transmission is:",
+    options: [
+      "Blood transfusion",
+      "Placenta of mother to baby",
+      "Mosquito bite",
+      "Lactation from HIV positive mother to baby",
+    ],
+    answer: 2,
+  },
+  {
+    id: "undefined-6",
+    question:
+      "Which of the following methods is used to prevent HIV transmission during blood transfusion?",
+    options: [
+      "By freezing blood before transfusion",
+      "By using blood from young donors only",
+      "By boiling blood before transfusion",
+      "By screening blood for HIV before its transfusion",
+    ],
+    answer: 3,
+  },
+  {
+    id: "undefined-7",
+    question:
+      "Example of viruses having a polyhedral capsid with 252 capsomeres is:",
+    options: [
+      "Adenovirus",
+      "Tobacco Mosaic Virus",
+      "Influenza virus",
+      "Bacteriophage",
+    ],
+    answer: 0,
+  },
+  {
+    id: "undefined-8",
+    question: "The complete, mature and infectious particle of a virus is known as:",
+    options: ["Viroid", "Genome", "Capsomere", "Virion"],
+    answer: 3,
+  },
+  {
+    id: "undefined-9",
+    question: "The causative organism of measles is:",
+    options: [
+      "Poxivirus",
+      "Papovivirus",
+      "Picornovirus",
+      "Paramyxovirus",
+    ],
+    answer: 3,
+  },
+  {
+    id: "undefined-10",
+    question:
+      "In the life cycle of a bacteriophage, lysozymes are required in which step of the infection process?",
+    options: ["Genome injection", "Penetration", "Replication", "Adsorption"],
+    answer: 1,
+  },
+  {
+    id: "undefined-11",
+    question:
+      "_____ is transmitted through infected blood and hypodermic syringes.",
+    options: [
+      "HIV",
+      "Influenza Virus",
+      "Morbilli Virus (Measles)",
+      "Vibrio Cholerae (Cholera)",
+    ],
+    answer: 0,
+  },
+  {
+    id: "undefined-12",
+    question:
+      "The bacterium Treponema pallidum is responsible for which sexually transmitted disease?",
+    options: ["Syphilis", "Chlamydia", "Gonorrhea", "Genital herpes"],
+    answer: 0,
+  },
+  {
+    id: "undefined-13",
+    question:
+      "Why are retroviruses placed in a separate class of RNA viruses?",
+    options: [
+      "They always infect animal cells only",
+      "Their RNA acts directly as mRNA",
+      "They lack protein coats",
+      "They use reverse transcriptase to make DNA from RNA",
+    ],
+    answer: 3,
+  },
+  {
+    id: "undefined-14",
+    question:
+      "When a person is exposed to HIV, becomes ill but survives, the immunity developed against the disease is called:",
+    options: [
+      "Artificial Active Immunity",
+      "Artificial Passive Immunity",
+      "Natural Active Immunity",
+      "Natural Passive Immunity",
+    ],
+    answer: 2,
+  },
+  {
+    id: "undefined-15",
+    question: "Who purified filterable agents for the first time?",
+    options: [
+      "Charles Chamberland",
+      "Ivanowski",
+      "Louis Pasteur",
+      "Stanley",
+    ],
+    answer: 3,
+  },
+  {
+    id: "undefined-16",
+    question:
+      "The side of sheath attached to the head region in bacteriophage is termed as:",
+    options: ["Capsid", "Collar", "Core", "End plate"],
+    answer: 1,
+  },
+  {
+    id: "undefined-17",
+    question: "During which stage of bacteriophage replication is lysozyme involved?",
+    options: ["Adsorption", "Attachment", "Multiplication", "Penetration"],
+    answer: 3,
+  },
+  {
+    id: "undefined-18",
+    question: "The envelope in a virus is derived from:",
+    options: [
+      "Host cell ribosomes",
+      "Host cell membrane",
+      "Viral capsid proteins",
+      "Viral genome replication",
+    ],
+    answer: 1,
+  },
+  {
+    id: "undefined-19",
+    question: "The shape of Adenovirus is:",
+    options: [
+      "Helical shape",
+      "Tadpole shape",
+      "Polyhedron shape",
+      "Circular shape",
+    ],
+    answer: 2,
+  },
+  {
+    id: "undefined-20",
+    question: "HIV belongs to which class of virus with respect to genome type?",
+    options: [
+      "Single stranded DNA viruses",
+      "Double stranded RNA viruses",
+      "ssRNA; template for DNA synthesis",
+      "ssRNA; template for mRNA synthesis",
+    ],
+    answer: 2,
+  },
+  {
+    id: "undefined-21",
+    question:
+      "A modified virus that infects birds only belongs to which category?",
+    options: [
+      "Algal virus",
+      "Fungal virus",
+      "Animal virus",
+      "Bacterial virus",
+    ],
+    answer: 2,
+  },
+  {
+    id: "undefined-22",
+    question: "Which of the following is a route of HIV transmission?",
+    options: [
+      "Unhygienic living conditions",
+      "Blood transfusion with contaminated blood",
+      "Hand shaking",
+      "Living together in the same room",
+    ],
+    answer: 1,
+  },
+  {
+    id: "undefined-23",
+    question:
+      "Which group of viruses can cause diseases like influenza, measles and rabies?",
+    options: [
+      "Plant viruses",
+      "Animal viruses",
+      "Fungal viruses",
+      "Bacterial viruses",
+    ],
+    answer: 1,
+  },
+  {
+    id: "undefined-24",
+    question: "The best way to avoid AIDS is:",
+    options: ["Preventive measures", "Vaccination", "Medication", "Shots"],
+    answer: 0,
+  },
+  {
+    id: "undefined-25",
+    question: "Proteins which cause disease in humans and animals are called:",
+    options: [
+      "Prions",
+      "Viroid",
+      "Prophage",
+      "Bacteriophage",
+      "Antigens",
+    ],
+    answer: 0,
+  },
+  {
+    id: "undefined-26",
+    question: "Which virus kills cancer cells and aids immunity?",
+    options: [
+      "Saccharomyces",
+      "Lactobacillus",
+      "Penicillium",
+      "Lymphobacterium",
+      "Oncolytic",
+    ],
+    answer: 4,
+  },
+  {
+    id: "undefined-27",
+    question:
+      "Which of the following is an example of a sub-viral particle that infects plants?",
+    options: ["Prion", "Viroid", "Bacteriophage", "Infectious protein"],
+    answer: 1,
+  },
+  {
+    id: "undefined-28",
+    question: "Bacteriophages escape from host cells by the activity of:",
+    options: ["Non-Ribosome", "Lysozyme", "Peroxisome", "Lysosome"],
+    answer: 1,
+  },
+  {
+    id: "undefined-29",
+    question: "Phage genome incorporated with host DNA is called:",
+    options: ["Bacteriophage", "Viroids", "Prophage", "Prions"],
+    answer: 2,
+  },
+  {
+    id: "undefined-30",
+    question: "Which of the following accurately describes Helicobacter pylori?",
+    options: [
+      "Flagellated rod-shaped bacterium",
+      "Flagellated chain bacterium",
+      "Flagellated spiral-shaped bacterium",
+      "Non-flagellated spiral-shaped bacterium",
+      "Non-flagellated rod-shaped bacterium",
+    ],
+    answer: 2,
+  },
+  {
+    id: "undefined-31",
+    question: "All of the following are modes of transmission of AIDS, EXCEPT:",
+    options: [
+      "Transfusion of infected blood",
+      "Sharing infected needles",
+      "Shaking hands with infected person",
+      "Sexual contact with infected person",
+    ],
+    answer: 2,
+  },
+  {
+    id: "undefined-32",
+    question: "Which disease is caused by an enveloped virus?",
+    options: [
+      "Leaf curl disease of cotton",
+      "Flu",
+      "Polio",
+      "Hepatitis A",
+    ],
+    answer: 1,
+  },
+  {
+    id: "undefined-33",
+    question:
+      "On the basis of morphological classification, influenza virus is an example of:",
+    options: [
+      "Helical capsid virus",
+      "Polyhedral capsid virus",
+      "Enveloped capsid virus",
+      "Non-enveloped capsid virus",
+    ],
+    answer: 2,
+  },
+  {
+    id: "undefined-34",
+    question:
+      "The genetic material of which virus is enclosed by a lipid membrane?",
+    options: [
+      "Enterovirus",
+      "Flu virus",
+      "Hepatitis A virus",
+      "Polio virus",
+    ],
+    answer: 1,
+  },
+  {
+    id: "undefined-35",
+    question: "Viruses CANNOT:",
+    options: ["Crystallise", "Excrete", "Infect bacteria", "Mutate"],
+    answer: 1,
+  },
+  {
+    id: "undefined-36",
+    question:
+      "Where are the enzymes required for the replication of HIV virus located?",
+    options: [
+      "In the protein spikes",
+      "Surrounding the viral core",
+      "Inside the capsid",
+      "Outside the capsid",
+    ],
+    answer: 2,
+  },
+  {
+    id: "undefined-37",
+    question: "Which of the following is NOT true about viruses?",
+    options: [
+      "Contain DNA",
+      "Can replicate on their own",
+      "Can infect bacteria",
+      "They have a sub-cellular structure",
+    ],
+    answer: 1,
+  },
     // --- TESTMOZ ---
       {
         id: "testmoz-bio-1",
@@ -9298,540 +9319,540 @@ export const biologyquestions = [
               answer: 3
 },
 {
-      id: 1,
-      question:
-        "In human females, normally ovulation occurs at day _____ of the menstrual cycle.",
-      options: ["9", "11", "14", "15"],
-      answer: 2,
-    },
-    {
-      id: 2,
-      question:
-        "In human female normally ovulation occurs at day _____ of menstrual cycle.",
-      options: ["9", "11", "14", "15"],
-      answer: 2,
-    },
-    {
-      id: 3,
-      question:
-        "Decreased level of FSH hormone during menstrual cycle triggers the release of:",
-      options: ["hCG", "LH", "Oxytocin", "Progesterone"],
-      answer: 1,
-    },
-    {
-      id: 4,
-      question:
-        "If a colorblind lady marries a normal man, their children will be:",
-      options: [
-        "Normal daughters and normal sons",
-        "Normal sons and carrier daughters",
-        "Colorblind sons and carrier daughters",
-        "Colorblind sons and colorblind daughters",
-      ],
-      answer: 2,
-    },
-    {
-      id: 5,
-      question: "Which of the following hormones is not produced in older women?",
-      options: ["Estrogen", "Gastrin", "Secretin", "Renin"],
-      answer: 0,
-    },
-    {
-      id: 6,
-      question:
-        "The part of male reproductive system that maintains the temperature for sperm production is:",
-      options: ["Testes", "Scrotum", "Vas deferens", "Epididymis"],
-      answer: 1,
-    },
-    {
-      id: 7,
-      question:
-        "Receiving, retaining and nourishing a fertilized ovum is the main function of:",
-      options: ["Cervix", "Uterus", "Ovary", "Oviduct"],
-      answer: 1,
-    },
-    {
-      id: 8,
-      question:
-        "During menstrual cycle, luteinizing hormone (LH) is secreted due to:",
-      options: [
-        "Decrease in Estrogen",
-        "Decrease in FSH",
-        "Increase in estrogen",
-        "Environmental effect",
-      ],
-      answer: 2,
-    },
-    {
-      id: 9,
-      question:
-        "Self-fertilization in plants through successive generations can lead to the development of:",
-      options: [
-        "Hybrid breeds of plants",
-        "Variations in coming generation",
-        "True breeding plants",
-        "Adaptation with their environment",
-      ],
-      answer: 2,
-    },
-    {
-      id: 10,
-      question:
-        "A baby girl is born with hemophilia, which is an X-linked recessive disorder. What are the most likely genotypes of her parents?",
-      options: [
-        "The mother is a carrier and the father is normal.",
-        "The mother is hemophiliac and the father is normal.",
-        "The mother is carrier and the father is hemophiliac.",
-        "Both are normal.",
-      ],
-      answer: 2,
-    },
-    {
-      id: 11,
-      question:
-        "In a normal 28 days menstrual cycle when would you expect the LH surge to occur?",
-      options: ["Days 7–10", "Days 11–14", "Days 15–18", "Days 19–22"],
-      answer: 1,
-    },
-    {
-      id: 12,
-      question:
-        "The process of spermatogenesis occurs in which part of the male reproductive system?",
-      options: [
-        "Seminiferous tubules",
-        "Vas deferens",
-        "Scrotum",
-        "Epididymis",
-      ],
-      answer: 0,
-    },
-    {
-      id: 13,
-      question: "Which layer of uterus nourishes the embryo after implantation?",
-      options: [
-        "Cervical epithelium",
-        "Myometrium",
-        "Endometrium",
-        "Perimetrium",
-      ],
-      answer: 2,
-    },
-    {
-      id: 14,
-      question:
-        "If a normal person marries with colour blind female what will be the possibility of normal male child?",
-      options: ["0%", "25%", "50%", "75%"],
-      answer: 0,
-    },
-    {
-      id: 15,
-      question:
-        "Touching a sharp object stimulates pain receptors. This information is carried to the central nervous system by the:",
-      options: [
-        "Motor neuron",
-        "Sensory neuron",
-        "Associative neuron",
-        "Effector neuron",
-      ],
-      answer: 1,
-    },
-    {
-      id: 16,
-      question: "The number of chromosomes in a haploid cell are:",
-      options: [
-        "Half the chromosomes in a normal body cell",
-        "Double the chromosomes in a normal body cell",
-        "Quarter the chromosomes in a normal body cell",
-        "Equal to the chromosomes in a normal body cell",
-      ],
-      answer: 0,
-    },
-    {
-      id: 17,
-      question:
-        "Which of the following is a branched polysaccharide found in animals?",
-      options: ["Cellulose", "Glycogen", "Amylose", "Chitin"],
-      answer: 1,
-    },
-    {
-      id: 18,
-      question:
-        "A substance that binds to an enzyme, but NOT at the active site and reduces the enzyme activity is called a:",
-      options: [
-        "Competitive inhibitor",
-        "Substrate",
-        "Non-Competitive inhibitor",
-        "Cofactor",
-      ],
-      answer: 2,
-    },
-    {
-      id: 20,
-      question: "Which of the following is the sexually transmitted disease?",
-      options: [
-        "Syphilis",
-        "Lung Cancer",
-        "Tuberculosis",
-        "Autoimmune disorders",
-      ],
-      answer: 0,
-    },
-    {
-      id: 21,
-      question: "Beside fertilization, the function of fallopian tube is:",
-      options: [
-        "Nourishment of embryo",
-        "Transport of ovum towards uterus",
-        "Secretion of female hormones",
-        "Implantation of zygote",
-      ],
-      answer: 1,
-    },
-    {
-      id: 22,
-      question:
-        "Which changes occur in the endometrium during the proliferative phase of the menstrual cycle?",
-      options: [
-        "It begins to shed",
-        "It regenerates and thickens",
-        "It becomes secretory",
-        "No change occurs",
-      ],
-      answer: 1,
-    },
-    {
-      id: 23,
-      question: "In males, which of the following is considered a urogenital organ?",
-      options: ["Urethra", "Ureter", "Urinary bladder", "Vas deferens"],
-      answer: 0,
-    },
-    {
-      id: 24,
-      question:
-        "The other name for interstitial cells in male testes is:",
-      options: [
-        "Leydig cell",
-        "Spermatogonia cell",
-        "Sertoli cell",
-        "Spermatocyte",
-      ],
-      answer: 0,
-    },
-    {
-      id: 25,
-      question: "If fertilization does not occur, which part of uterus degenerates?",
-      options: ["Myometrium", "Endometrium", "Perimetrium", "Cervix"],
-      answer: 1,
-    },
-    {
-      id: 26,
-      question:
-        "The part of male reproductive system involved in the storage and maturation of sperms is:",
-      options: ["Scrotum", "Vas deferens", "Epididymis", "Testes"],
-      answer: 2,
-    },
-    {
-      id: 27,
-      question: "Which of the following is NOT a function of testes?",
-      options: [
-        "Spermatogenesis",
-        "Production of FSH",
-        "Secretion of inhibin",
-        "Secretion of testosterone",
-      ],
-      answer: 1,
-    },
-    {
-      id: 28,
-      question:
-        "Implantation of the embryo occurs in which part of the female reproductive system?",
-      options: ["Ovary", "Uterus", "Cervix", "Fallopian tube"],
-      answer: 1,
-    },
-    {
-      id: 29,
-      question: "Which of the following is the causative agent of Gonorrhea?",
-      options: [
-        "Herpes simplex virus",
-        "Treponema pallidum",
-        "Mycobacterium tuberculosis",
-        "Neisseria gonorrhoeae",
-      ],
-      answer: 3,
-    },
-    {
-      id: 30,
-      question:
-        "After ovulation, the ruptured follicle in ovary is transformed into:",
-      options: [
-        "Corpus luteum",
-        "Corpus callosum",
-        "Secondary follicle",
-        "Tertiary follicle",
-      ],
-      answer: 0,
-    },
-    {
-      id: 31,
-      question: "The _____ in semen facilitate the transport of sperms.",
-      options: ["Androgen", "Prostaglandins", "Oxytocin", "Testosterone"],
-      answer: 1,
-    },
-    {
-      id: 32,
-      question: "The acidity of urine is neutralized by:",
-      options: [
-        "Cowper's gland",
-        "Prostate gland",
-        "Seminal vesicle",
-        "Vas deferens",
-      ],
-      answer: 0,
-    },
-    {
-      id: 33,
-      question: "The corpus luteum is essentially formed from:",
-      options: [
-        "Graafian follicle",
-        "Ovum",
-        "Oogonium",
-        "Oocyte",
-      ],
-      answer: 0,
-    },
-    {
-      id: 34,
-      question: "The outer layer of uterus is called as:",
-      options: [
-        "Endometrium",
-        "Myometrium",
-        "Mesometrium",
-        "Perimetrium",
-      ],
-      answer: 3,
-    },
-    {
-      id: 35,
-      question: "_____ is spread through sexual contact.",
-      options: ["Gonorrhoea", "Influenza", "Tuberculosis", "Typhoid"],
-      answer: 0,
-    },
-    {
-      id: 36,
-      question:
-        "Which one of the following conditions produces a sterile female with Turner's syndrome in human but sterile male in Drosophila?",
-      options: ["XO", "XXO", "XXX", "XXY"],
-      answer: 0,
-    },
-    {
-      id: 37,
-      question:
-        "Which one of the following sexually transmitted diseases attacks T4 lymphocytes?",
-      options: ["AIDS", "Genital Herpes", "Gonorrhea", "Syphilis"],
-      answer: 0,
-    },
-    {
-      id: 38,
-      question:
-        "Which one of the following cells produces the first polar body during oogenesis in female reproductive system?",
-      options: ["Oogonia", "Ovum", "Primary oocytes", "Secondary oocytes"],
-      answer: 2,
-    },
-    {
-      id: 39,
-      question: "In human testes, spermatozoa are present in:",
-      options: [
-        "Epididymis",
-        "Interstitial cells",
-        "Seminiferous tubules",
-        "Sertoli cells",
-      ],
-      answer: 2,
-    },
-    {
-      id: 40,
-      question:
-        "When does ovulation occur during the uterine cycle in human female?",
-      options: [
-        "After 6 days of start of menstruation",
-        "After 10 days of start of menstruation",
-        "After 14 days of start of menstruation",
-        "After 27 days of start of menstruation",
-      ],
-      answer: 2,
-    },
-    {
-      id: 41,
-      question:
-        "Female reproductive system consists of all the following EXCEPT:",
-      options: ["Ovaries", "Oviduct", "Cervix", "Seminiferous tubules"],
-      answer: 3,
-    },
-    {
-      id: 42,
-      question:
-        "Which one of the following hormones is responsible for the labor pains in human female at the time of birth of baby?",
-      options: ["Estrogen", "Progesterone", "Oxytocin", "Corticosteroid"],
-      answer: 2,
-    },
-    {
-      id: 43,
-      question:
-        "Fluid secreted by Sertoli cells provides liquid medium, protection and nourishment to:",
-      options: ["Oocyte", "Sperms", "Polar body", "Spermatogonia"],
-      answer: 1,
-    },
-    {
-      id: 44,
-      question: "Corpus luteum during female reproductive cycle produces:",
-      options: [
-        "Testosterone",
-        "Follicle stimulating hormone",
-        "Luteinizing Hormone",
-        "Progesterone",
-      ],
-      answer: 3,
-    },
-    {
-      id: 45,
-      question: "Due to the process of follicle atresia:",
-      options: [
-        "Follicles reach maximum size",
-        "Follicle degenerates",
-        "Graafian follicle ovulates",
-        "Follicle starts to mature",
-      ],
-      answer: 1,
-    },
-    {
-      id: 46,
-      question: "Main function of the epididymis is to:",
-      options: [
-        "Transport sperms",
-        "Connect with urethra",
-        "Produce semen",
-        "Hold the process of spermatogenesis",
-      ],
-      answer: 0,
-    },
-    {
-      id: 47,
-      question: "Immediate next stage of spermatogonia differentiation is:",
-      options: [
-        "Secondary spermatocyte",
-        "Spermatids",
-        "Primary spermatocytes",
-        "Sperms",
-      ],
-      answer: 2,
-    },
-    {
-      id: 49,
-      question:
-        "In artificial selection, we develop desired characteristics in offspring to create:",
-      options: ["New males", "New females", "New breeds", "New organs"],
-      answer: 2,
-    },
-    {
-      id: 51,
-      question:
-        "What is/are the element(s) of nervous system which help in nervous coordination?",
-      options: ["Neurons", "Receptors", "Effectors", "All of these"],
-      answer: 3,
-    },
-    {
-      id: 52,
-      question: "A tetrad is also known as:",
-      options: [
-        "Bivalent",
-        "Duplicated chromosome",
-        "Paired homologous chromosome",
-        "Homologous and thickened chromosome",
-      ],
-      answer: 0,
-    },
-    {
-      id: 53,
-      question:
-        "What is the other name for resting membrane potential in neural membrane?",
-      options: [
-        "Polarized state",
-        "Depolarized state",
-        "Hyperpolarized state",
-        "All of the above",
-      ],
-      answer: 0,
-    },
-    {
-      id: 54,
-      question:
-        "Persons can bleed to death from small cuts or bruises in:",
-      options: [
-        "Typhoid",
-        "Dysentery",
-        "Haemophilia",
-        "Colour blindness",
-      ],
-      answer: 2,
-    },
-    {
-      id: 55,
-      question:
-        "A peptide hormone, released from Sertoli cells, inhibiting secretion of FSH is:",
-      options: [
-        "Testosterone",
-        "GnRH",
-        "FSH",
-        "Inhibin",
-        "Luteinizing hormone",
-      ],
-      answer: 3,
-    },
-    {
-      id: 56,
-      question: "The site of maturation and storage of sperms is:",
-      options: [
-        "Seminal vesicles",
-        "Scrotum",
-        "Testes",
-        "Epididymis",
-        "Vasa deferentia",
-      ],
-      answer: 3,
-    },
-    {
-      id: 57,
-      question:
-        "A disease resulting in complete lack of spermatozoa in ejaculate is:",
-      options: [
-        "Azoospermia",
-        "Obstruction",
-        "Oligospermia",
-        "Zoospermia",
-        "Ejaculation disorder",
-      ],
-      answer: 0,
-    },
-    {
-      id: 58,
-      question:
-        "The number of teeth in deciduous and permanent teeth is:",
-      options: [
-        "21 and 32 respectively",
-        "18 and 22 respectively",
-        "12 and 32 respectively",
-        "10 and 32 respectively",
-        "20 and 32 respectively",
-      ],
-      answer: 4,
-    },
-    {
-      id: 59,
-      question:
-        "Which hormone is responsible to convert the ruptured follicle into a yellowish glandular mass known as corpus luteum?",
-      options: ["FSH", "ACTH", "DHT", "LH", "TSH"],
-      answer: 3,
-    },
+  id: "sbj-undefined-01",
+  question:
+    "In human females, normally ovulation occurs at day _____ of the menstrual cycle.",
+  options: ["9", "11", "14", "15"],
+  answer: 2,
+},
+{
+  id: "sbj-undefined-02",
+  question:
+    "In human female normally ovulation occurs at day _____ of menstrual cycle.",
+  options: ["9", "11", "14", "15"],
+  answer: 2,
+},
+{
+  id: "sbj-undefined-03",
+  question:
+    "Decreased level of FSH hormone during menstrual cycle triggers the release of:",
+  options: ["hCG", "LH", "Oxytocin", "Progesterone"],
+  answer: 1,
+},
+{
+  id: "sbj-undefined-04",
+  question:
+    "If a colorblind lady marries a normal man, their children will be:",
+  options: [
+    "Normal daughters and normal sons",
+    "Normal sons and carrier daughters",
+    "Colorblind sons and carrier daughters",
+    "Colorblind sons and colorblind daughters",
+  ],
+  answer: 2,
+},
+{
+  id: "sbj-undefined-05",
+  question: "Which of the following hormones is not produced in older women?",
+  options: ["Estrogen", "Gastrin", "Secretin", "Renin"],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-06",
+  question:
+    "The part of male reproductive system that maintains the temperature for sperm production is:",
+  options: ["Testes", "Scrotum", "Vas deferens", "Epididymis"],
+  answer: 1,
+},
+{
+  id: "sbj-undefined-07",
+  question:
+    "Receiving, retaining and nourishing a fertilized ovum is the main function of:",
+  options: ["Cervix", "Uterus", "Ovary", "Oviduct"],
+  answer: 1,
+},
+{
+  id: "sbj-undefined-08",
+  question:
+    "During menstrual cycle, luteinizing hormone (LH) is secreted due to:",
+  options: [
+    "Decrease in Estrogen",
+    "Decrease in FSH",
+    "Increase in estrogen",
+    "Environmental effect",
+  ],
+  answer: 2,
+},
+{
+  id: "sbj-undefined-09",
+  question:
+    "Self-fertilization in plants through successive generations can lead to the development of:",
+  options: [
+    "Hybrid breeds of plants",
+    "Variations in coming generation",
+    "True breeding plants",
+    "Adaptation with their environment",
+  ],
+  answer: 2,
+},
+{
+  id: "sbj-undefined-10",
+  question:
+    "A baby girl is born with hemophilia, which is an X-linked recessive disorder. What are the most likely genotypes of her parents?",
+  options: [
+    "The mother is a carrier and the father is normal.",
+    "The mother is hemophiliac and the father is normal.",
+    "The mother is carrier and the father is hemophiliac.",
+    "Both are normal.",
+  ],
+  answer: 2,
+},
+{
+  id: "sbj-undefined-11",
+  question:
+    "In a normal 28 days menstrual cycle when would you expect the LH surge to occur?",
+  options: ["Days 7–10", "Days 11–14", "Days 15–18", "Days 19–22"],
+  answer: 1,
+},
+{
+  id: "sbj-undefined-12",
+  question:
+    "The process of spermatogenesis occurs in which part of the male reproductive system?",
+  options: [
+    "Seminiferous tubules",
+    "Vas deferens",
+    "Scrotum",
+    "Epididymis",
+  ],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-13",
+  question: "Which layer of uterus nourishes the embryo after implantation?",
+  options: [
+    "Cervical epithelium",
+    "Myometrium",
+    "Endometrium",
+    "Perimetrium",
+  ],
+  answer: 2,
+},
+{
+  id: "sbj-undefined-14",
+  question:
+    "If a normal person marries with colour blind female what will be the possibility of normal male child?",
+  options: ["0%", "25%", "50%", "75%"],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-15",
+  question:
+    "Touching a sharp object stimulates pain receptors. This information is carried to the central nervous system by the:",
+  options: [
+    "Motor neuron",
+    "Sensory neuron",
+    "Associative neuron",
+    "Effector neuron",
+  ],
+  answer: 1,
+},
+{
+  id: "sbj-undefined-16",
+  question: "The number of chromosomes in a haploid cell are:",
+  options: [
+    "Half the chromosomes in a normal body cell",
+    "Double the chromosomes in a normal body cell",
+    "Quarter the chromosomes in a normal body cell",
+    "Equal to the chromosomes in a normal body cell",
+  ],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-17",
+  question:
+    "Which of the following is a branched polysaccharide found in animals?",
+  options: ["Cellulose", "Glycogen", "Amylose", "Chitin"],
+  answer: 1,
+},
+{
+  id: "sbj-undefined-18",
+  question:
+    "A substance that binds to an enzyme, but NOT at the active site and reduces the enzyme activity is called a:",
+  options: [
+    "Competitive inhibitor",
+    "Substrate",
+    "Non-Competitive inhibitor",
+    "Cofactor",
+  ],
+  answer: 2,
+},
+{
+  id: "sbj-undefined-19",
+  question: "Which of the following is the sexually transmitted disease?",
+  options: [
+    "Syphilis",
+    "Lung Cancer",
+    "Tuberculosis",
+    "Autoimmune disorders",
+  ],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-20",
+  question: "Beside fertilization, the function of fallopian tube is:",
+  options: [
+    "Nourishment of embryo",
+    "Transport of ovum towards uterus",
+    "Secretion of female hormones",
+    "Implantation of zygote",
+  ],
+  answer: 1,
+},
+{
+  id: "sbj-undefined-21",
+  question:
+    "Which changes occur in the endometrium during the proliferative phase of the menstrual cycle?",
+  options: [
+    "It begins to shed",
+    "It regenerates and thickens",
+    "It becomes secretory",
+    "No change occurs",
+  ],
+  answer: 1,
+},
+{
+  id: "sbj-undefined-22",
+  question: "In males, which of the following is considered a urogenital organ?",
+  options: ["Urethra", "Ureter", "Urinary bladder", "Vas deferens"],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-23",
+  question:
+    "The other name for interstitial cells in male testes is:",
+  options: [
+    "Leydig cell",
+    "Spermatogonia cell",
+    "Sertoli cell",
+    "Spermatocyte",
+  ],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-24",
+  question: "If fertilization does not occur, which part of uterus degenerates?",
+  options: ["Myometrium", "Endometrium", "Perimetrium", "Cervix"],
+  answer: 1,
+},
+{
+  id: "sbj-undefined-25",
+  question:
+    "The part of male reproductive system involved in the storage and maturation of sperms is:",
+  options: ["Scrotum", "Vas deferens", "Epididymis", "Testes"],
+  answer: 2,
+},
+{
+  id: "sbj-undefined-26",
+  question: "Which of the following is NOT a function of testes?",
+  options: [
+    "Spermatogenesis",
+    "Production of FSH",
+    "Secretion of inhibin",
+    "Secretion of testosterone",
+  ],
+  answer: 1,
+},
+{
+  id: "sbj-undefined-27",
+  question:
+    "Implantation of the embryo occurs in which part of the female reproductive system?",
+  options: ["Ovary", "Uterus", "Cervix", "Fallopian tube"],
+  answer: 1,
+},
+{
+  id: "sbj-undefined-28",
+  question: "Which of the following is the causative agent of Gonorrhea?",
+  options: [
+    "Herpes simplex virus",
+    "Treponema pallidum",
+    "Mycobacterium tuberculosis",
+    "Neisseria gonorrhoeae",
+  ],
+  answer: 3,
+},
+{
+  id: "sbj-undefined-29",
+  question:
+    "After ovulation, the ruptured follicle in ovary is transformed into:",
+  options: [
+    "Corpus luteum",
+    "Corpus callosum",
+    "Secondary follicle",
+    "Tertiary follicle",
+  ],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-30",
+  question: "The _____ in semen facilitate the transport of sperms.",
+  options: ["Androgen", "Prostaglandins", "Oxytocin", "Testosterone"],
+  answer: 1,
+},
+{
+  id: "sbj-undefined-31",
+  question: "The acidity of urine is neutralized by:",
+  options: [
+    "Cowper's gland",
+    "Prostate gland",
+    "Seminal vesicle",
+    "Vas deferens",
+  ],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-32",
+  question: "The corpus luteum is essentially formed from:",
+  options: [
+    "Graafian follicle",
+    "Ovum",
+    "Oogonium",
+    "Oocyte",
+  ],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-33",
+  question: "The outer layer of uterus is called as:",
+  options: [
+    "Endometrium",
+    "Myometrium",
+    "Mesometrium",
+    "Perimetrium",
+  ],
+  answer: 3,
+},
+{
+  id: "sbj-undefined-34",
+  question: "_____ is spread through sexual contact.",
+  options: ["Gonorrhoea", "Influenza", "Tuberculosis", "Typhoid"],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-35",
+  question:
+    "Which one of the following conditions produces a sterile female with Turner's syndrome in human but sterile male in Drosophila?",
+  options: ["XO", "XXO", "XXX", "XXY"],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-36",
+  question:
+    "Which one of the following sexually transmitted diseases attacks T4 lymphocytes?",
+  options: ["AIDS", "Genital Herpes", "Gonorrhea", "Syphilis"],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-37",
+  question:
+    "Which one of the following cells produces the first polar body during oogenesis in female reproductive system?",
+  options: ["Oogonia", "Ovum", "Primary oocytes", "Secondary oocytes"],
+  answer: 2,
+},
+{
+  id: "sbj-undefined-38",
+  question: "In human testes, spermatozoa are present in:",
+  options: [
+    "Epididymis",
+    "Interstitial cells",
+    "Seminiferous tubules",
+    "Sertoli cells",
+  ],
+  answer: 2,
+},
+{
+  id: "sbj-undefined-39",
+  question:
+    "When does ovulation occur during the uterine cycle in human female?",
+  options: [
+    "After 6 days of start of menstruation",
+    "After 10 days of start of menstruation",
+    "After 14 days of start of menstruation",
+    "After 27 days of start of menstruation",
+  ],
+  answer: 2,
+},
+{
+  id: "sbj-undefined-40",
+  question:
+    "Female reproductive system consists of all the following EXCEPT:",
+  options: ["Ovaries", "Oviduct", "Cervix", "Seminiferous tubules"],
+  answer: 3,
+},
+{
+  id: "sbj-undefined-41",
+  question:
+    "Which one of the following hormones is responsible for the labor pains in human female at the time of birth of baby?",
+  options: ["Estrogen", "Progesterone", "Oxytocin", "Corticosteroid"],
+  answer: 2,
+},
+{
+  id: "sbj-undefined-42",
+  question:
+    "Fluid secreted by Sertoli cells provides liquid medium, protection and nourishment to:",
+  options: ["Oocyte", "Sperms", "Polar body", "Spermatogonia"],
+  answer: 1,
+},
+{
+  id: "sbj-undefined-43",
+  question: "Corpus luteum during female reproductive cycle produces:",
+  options: [
+    "Testosterone",
+    "Follicle stimulating hormone",
+    "Luteinizing Hormone",
+    "Progesterone",
+  ],
+  answer: 3,
+},
+{
+  id: "sbj-undefined-44",
+  question: "Due to the process of follicle atresia:",
+  options: [
+    "Follicles reach maximum size",
+    "Follicle degenerates",
+    "Graafian follicle ovulates",
+    "Follicle starts to mature",
+  ],
+  answer: 1,
+},
+{
+  id: "sbj-undefined-45",
+  question: "Main function of the epididymis is to:",
+  options: [
+    "Transport sperms",
+    "Connect with urethra",
+    "Produce semen",
+    "Hold the process of spermatogenesis",
+  ],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-46",
+  question: "Immediate next stage of spermatogonia differentiation is:",
+  options: [
+    "Secondary spermatocyte",
+    "Spermatids",
+    "Primary spermatocytes",
+    "Sperms",
+  ],
+  answer: 2,
+},
+{
+  id: "sbj-undefined-47",
+  question:
+    "In artificial selection, we develop desired characteristics in offspring to create:",
+  options: ["New males", "New females", "New breeds", "New organs"],
+  answer: 2,
+},
+{
+  id: "sbj-undefined-48",
+  question:
+    "What is/are the element(s) of nervous system which help in nervous coordination?",
+  options: ["Neurons", "Receptors", "Effectors", "All of these"],
+  answer: 3,
+},
+{
+  id: "sbj-undefined-49",
+  question: "A tetrad is also known as:",
+  options: [
+    "Bivalent",
+    "Duplicated chromosome",
+    "Paired homologous chromosome",
+    "Homologous and thickened chromosome",
+  ],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-50",
+  question:
+    "What is the other name for resting membrane potential in neural membrane?",
+  options: [
+    "Polarized state",
+    "Depolarized state",
+    "Hyperpolarized state",
+    "All of the above",
+  ],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-51",
+  question:
+    "Persons can bleed to death from small cuts or bruises in:",
+  options: [
+    "Typhoid",
+    "Dysentery",
+    "Haemophilia",
+    "Colour blindness",
+  ],
+  answer: 2,
+},
+{
+  id: "sbj-undefined-52",
+  question:
+    "A peptide hormone, released from Sertoli cells, inhibiting secretion of FSH is:",
+  options: [
+    "Testosterone",
+    "GnRH",
+    "FSH",
+    "Inhibin",
+    "Luteinizing hormone",
+  ],
+  answer: 3,
+},
+{
+  id: "sbj-undefined-53",
+  question: "The site of maturation and storage of sperms is:",
+  options: [
+    "Seminal vesicles",
+    "Scrotum",
+    "Testes",
+    "Epididymis",
+    "Vasa deferentia",
+  ],
+  answer: 3,
+},
+{
+  id: "sbj-undefined-54",
+  question:
+    "A disease resulting in complete lack of spermatozoa in ejaculate is:",
+  options: [
+    "Azoospermia",
+    "Obstruction",
+    "Oligospermia",
+    "Zoospermia",
+    "Ejaculation disorder",
+  ],
+  answer: 0,
+},
+{
+  id: "sbj-undefined-55",
+  question:
+    "The number of teeth in deciduous and permanent teeth is:",
+  options: [
+    "21 and 32 respectively",
+    "18 and 22 respectively",
+    "12 and 32 respectively",
+    "10 and 32 respectively",
+    "20 and 32 respectively",
+  ],
+  answer: 4,
+},
+{
+  id: "sbj-undefined-56",
+  question:
+    "Which hormone is responsible to convert the ruptured follicle into a yellowish glandular mass known as corpus luteum?",
+  options: ["FSH", "ACTH", "DHT", "LH", "TSH"],
+  answer: 3,
+},
     // --- TESTMOZ ---
       {
         id: "testmoz-bio-1",
@@ -12027,6 +12048,7 @@ export const biologyquestions = [
                 answer: 1,
               },
               {
+                id: "64_3",
                 question: "HIV stands for:",
                 options: [
                   "Human Immunodeficiency Virus",
@@ -12037,6 +12059,7 @@ export const biologyquestions = [
                 answer: 0,
               },
               {
+                id: "64_5",
                 question: "__________ is a repeated protein unit that makes the viral protein coat.",
                 options: [
                   "Nucleic acid",
@@ -12047,6 +12070,7 @@ export const biologyquestions = [
                 answer: 1,
               },
               {
+                id: "64_6",
                 question: "Viruses are classified on the basis of:",
                 options: [
                   "Color and size only",

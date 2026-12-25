@@ -6,44 +6,52 @@ export type Question = {
     explanation?: string;
   };
   
-export const formalAndWritingSkillQuestions = [
+export const formalAndWritingSkillQuestions: Question[] = [
     // SECTION 2: FORMAL AND LEXICAL ASPECT OF LANGUAGE
     {
+      id: "eng-und-01",
       question: "When I _______ him, Rauf _______ cricket.",
       options: ["was, playing", "saw, is playing", "saw, was playing", "saw, played"],
       answer: 2
     },
     {
+      id: "eng-und-02",
       question: "_______ Danube is Austria’s longest river.",
       options: ["A", "An", "The", "No change required"],
       answer: 2
     },
     {
+      id: "eng-und-03",
       question: "Choose the word which is similar in meaning to: REIGN",
       options: ["Damp", "Tussle", "Rule", "Prime"],
       answer: 2
     },
     {
+      id: "eng-und-04",
       question: "We are about _______ at the place where we can set up our tents.",
       options: ["to arrive", "arriving", "be arriving", "to have arriving"],
       answer: 0
     },
     {
+      id: "eng-und-05",
       question: "Under ethical guidelines recently adopted by the National Institutes of Health, human genes are to be manipulated only to correct diseases for which _______ treatments are unsatisfactory.",
       options: ["similar", "most", "dangerous", "alternative"],
       answer: 3
     },
     {
+      id: "eng-und-06",
       question: "We are committed to providing excellent customer service, _______ ensuring a positive experience for all our clients.",
       options: ["thereby", "therefore", "because", "since"],
       answer: 0
     },
     {
+      id: "eng-und-07",
       question: "If _______ the match, I will go to Lahore to meet the sports board chairman.",
       options: ["I win", "I will win", "I shall win", "I wins"],
       answer: 0
     },
     {
+      id: "eng-und-08",
       question: "To abscond means:",
       options: [
         "to create a secret hiding place",
@@ -54,16 +62,19 @@ export const formalAndWritingSkillQuestions = [
       answer: 2
     },
     {
+      id: "eng-und-09",
       question: "There was a surprising story in the newspaper about the _______ car was stolen.",
       options: ["man which his", "man whose his", "man that his", "man whose"],
       answer: 3
     },
     {
+      id: "eng-und-10",
       question: "He isn’t good _______ French.",
       options: ["at", "in", "to", "of"],
       answer: 0
     },
     {
+      id: "eng-und-11",
       question: "Antonym of HEGEMONY is:",
       options: [
         "lack of energy",
@@ -74,31 +85,37 @@ export const formalAndWritingSkillQuestions = [
       answer: 2
     },
     {
+      id: "eng-und-12",
       question: "Many modern architects insist on _______ materials native to the region that will blend into the surrounding landscape.",
       options: ["use", "to use", "the use", "using"],
       answer: 3
     },
     {
+      id: "eng-und-13",
       question: "Unless a student _______ with the university regulations, he can be removed from the university.",
       options: ["complies", "complied", "has complied", "will comply"],
       answer: 0
     },
     {
+      id: "eng-und-14",
       question: "What is the opposite of: CHAOTIC",
       options: ["Immersive", "orderly", "Hectic", "Steady"],
       answer: 1
     },
     {
+      id: "eng-und-15",
       question: "Romans _______ a unique system of the Roman alphabet.",
       options: ["improved", "developed", "persuaded", "exchanged"],
       answer: 1
     },
     {
+      id: "eng-und-16",
       question: "It is common knowledge to anyone who studies science, that the earth _______ on its own axis once every 24 hours.",
       options: ["revolves", "revolve", "has revolved", "has had revolved"],
       answer: 0
     },
     {
+      id: "eng-und-17",
       question: "Which sentence implies that it was unexpected that she took the test.",
       options: [
         "She even took the test.",
@@ -109,6 +126,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 2
     },
     {
+      id: "eng-und-18",
       question: "Which version improves tone and formality in the sentence: “You boys need to submit the paper ASAP.”",
       options: [
         "You should submit the paper as soon as you can.",
@@ -119,6 +137,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 2
     },
     {
+      id: "eng-und-19",
       question: "Pick out the sentence with appropriate use of transitional device.",
       options: [
         "She likes to read books but watch movies.",
@@ -129,16 +148,19 @@ export const formalAndWritingSkillQuestions = [
       answer: 2
     },
     {
+      id: "eng-und-20",
       question: "The students decided to meet the teacher and request him for a favour. The main verb in this sentence is:",
       options: ["meet", "request", "meet & request", "decided"],
       answer: 3
     },
     {
+      id: "eng-und-21",
       question: "“She remained stoic during the crisis, refusing to show fear or distress.” Deduce the meaning of underlined word from the given sentence.",
       options: ["Anxious", "Resilient", "Angry", "Confused"],
       answer: 1
     },
     {
+      id: "eng-und-22",
       question: "What is the correct reported speech for the given sentence? He said, “I am going to the store.”",
       options: [
         "He said that he was going to the store.",
@@ -149,6 +171,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 0
     },
     {
+      id: "eng-und-23",
       question: "Identify the sentence that uses inversion correctly:",
       options: [
         "Rarely I have seen such a beautiful scene.",
@@ -159,6 +182,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 1
     },
     {
+      id: "eng-und-24",
       question: "Choose the correct option: Although he very ill, he managed to write a letter to his son.",
       options: [
         "He managed to write a letter to his son",
@@ -169,36 +193,43 @@ export const formalAndWritingSkillQuestions = [
       answer: 3
     },
     {
+      id: "eng-und-25",
       question: "Choose the correct phrase for the sentence given below: The aero plane travelled 5,000 meters before it took on.",
       options: ["Take into", "Took off", "Take over", "Took away", "Take on"],
       answer: 1
     },
     {
+      id: "eng-und-26",
       question: "Choose the best possible option from the given homophones: How will they get across the river if the _______ is not running?",
       options: ["Furry", "Fairly", "Fairy", "Ferry", "Fury"],
       answer: 3
     },
     {
+      id: "eng-und-27",
       question: "Choose the best possible antonym for the underlined word: The general’s problem was to get 20,000 troops swiftly across this river.",
       options: ["Slowly", "Expeditiously", "Thoroughly", "Anxiously", "Strongly"],
       answer: 0
     },
     {
+      id: "eng-und-28",
       question: "The synonym of the word “Oblivion” is:",
       options: ["Forgetful", "Observant", "Shabby", "Daunted"],
       answer: 0
     },
     {
+      id: "eng-und-29",
       question: "Choose the best option: Some of the race teams were still looking for _______ equipment.",
       options: ["Its", "It’s", "There", "Their", "It"],
       answer: 3
     },
     {
+      id: "eng-und-30",
       question: "Choose the correct prepositional phrase for the sentence given below: In today’s session, he _______ the current situation of Pakistan.",
       options: ["Suffers from", "Belongs to", "Begs for", "Compares with", "Comments on"],
       answer: 4
     },
     {
+      id: "eng-und-31",
       question: "Complete the main clause of the following sentence: If I went to Paris, _______.",
       options: [
         "I can see the Eiffel Tower",
@@ -210,11 +241,13 @@ export const formalAndWritingSkillQuestions = [
       answer: 4
     },
     {
+      id: "eng-und-32",
       question: "Choose the correct form of the tense: I would gladly have helped him if he _______ me into confidence.",
       options: ["Took", "Has taken", "Had taken", "Have taken", "Takes"],
       answer: 2
     },
     {
+      id: "eng-und-33",
       question: "Choose the correct preposition: The thief made an escape by _______.",
       options: [
         "Climbing up the wall",
@@ -226,16 +259,19 @@ export const formalAndWritingSkillQuestions = [
       answer: 3
     },
     {
+      id: "eng-und-34",
       question: "Despite the complicated situation, she remained _______, calmly assessing her options before deciding.",
       options: ["Composed", "Erratic", "Frantic", "Hysterical"],
       answer: 0
     },
     {
+      id: "eng-und-35",
       question: "Find out synonym for “Elated”",
       options: ["Confused", "Disappointed", "Nervous", "Overjoyed"],
       answer: 3
     },
     {
+      id: "eng-und-36",
       question: "Choose the sentence with the correct tense and sentence structure:",
       options: [
         "He is going to the market yesterday.",
@@ -246,6 +282,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 3
     },
     {
+      id: "eng-und-37",
       question: "Choose the correct sentence.",
       options: [
         "My father was talking to his friend on mobile phone when I fall from the bicycle.",
@@ -256,6 +293,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 2
     },
     {
+      id: "eng-und-38",
       question: "Choose the correct sentence:",
       options: [
         "She didn’t know about the surprise party.",
@@ -266,51 +304,61 @@ export const formalAndWritingSkillQuestions = [
       answer: 0
     },
     {
+      id: "eng-und-39",
       question: "After she _______ the stairs, her heart almost gave out from exhaustion.",
       options: ["Has climbed", "Have climbed", "Had climbed", "Was climbing"],
       answer: 2
     },
     {
+      id: "eng-und-40",
       question: "Do you usually take a bus..................the market?",
       options: ["By", "For", "Of", "To"],
       answer: 3
     },
     {
+      id: "eng-und-41",
       question: "He has been working _______ this project for two weeks.",
       options: ["At", "By", "To", "On"],
       answer: 3
     },
     {
+      id: "eng-und-42",
       question: "Order is the law of civilization as chaos is the law of the ______.",
       options: ["City", "Metropolis", "Universe", "Wilderness"],
       answer: 3
     },
     {
+      id: "eng-und-43",
       question: "Blueprint is to architect as algorithm is to _______",
       options: ["Designer", "Engineer", "Physician", "Programmer"],
       answer: 3
     },
     {
+      id: "eng-und-44",
       question: "Which of the following words is a synonym for “meticulous”?",
       options: ["Abhorrent", "Heedless", "Incautious", "Precise"],
       answer: 3
     },
     {
+      id: "eng-und-45",
       question: "In the sentence “Jogging every morning improves my mood,” what role does the gerund phrase play?",
       options: ["Object of a verb", "Direct object", "Predicate noun", "Subject"],
       answer: 3
     },
     {
+      id: "eng-und-46",
       question: "The meeting has been scheduled _______ 3 p.m. sharp.",
       options: ["on", "at", "in", "to"],
       answer: 1
     },
     {
+      id: "eng-und-47",
       question: "“She studied hard; _______, she passed the exam with distinction.” Choose the CORRECT transitional device:",
       options: ["however", "for instance", "consequently", "in contrast"],
       answer: 2
     },
     {
+      id: "eng-und-48",
       question: "She completed the task with great difficulty. Identify the CORRECT usage of passive voice.",
       options: [
         "The task was completed with great difficulty by her.",
@@ -321,36 +369,43 @@ export const formalAndWritingSkillQuestions = [
       answer: 0
     },
     {
+      id: "eng-und-49",
       question: "Each of the boys _______ ambitious to lead the team.",
       options: ["have", "has", "is", "are"],
       answer: 2
     },
     {
+      id: "eng-und-50",
       question: "“Revenge is a kind of wild justice.” The sentence illustrates the use of:",
       options: ["Personification", "Pun", "Metaphor", "Hyperbole"],
       answer: 2
     },
     {
+      id: "eng-und-51",
       question: "The old man was feeble, barely able to walk. The word “feeble” means:",
       options: ["Healthy", "Weak", "Strong", "Fat"],
       answer: 1
     },
     {
+      id: "eng-und-52",
       question: "Which literary device involves using words or phrases that convey the opposite of their literal meaning?",
       options: ["Irony", "Parody", "Satire", "Sarcasm"],
       answer: 0
     },
     {
+      id: "eng-und-53",
       question: "All of the players forgot _______ jerseys.",
       options: ["his", "her", "there", "their"],
       answer: 3
     },
     {
+      id: "eng-und-54",
       question: "He does his work without any care. The underlined part of the sentence is:",
       options: ["Adverb phrase", "Adjective phrase", "Noun phrase", "Appositive phrase"],
       answer: 0
     },
     {
+      id: "eng-und-55",
       question: "The board will approve the budget only after the auditor verifies the accounts. The most appropriate passive voice for the given sentence is:",
       options: [
         "The budget will be approved by the board only after the accounts are verified by the auditor.",
@@ -361,6 +416,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 0
     },
     {
+      id: "eng-und-56",
       question: "Identify the simile:",
       options: [
         "She trembled like a leaf in the wind.",
@@ -371,11 +427,13 @@ export const formalAndWritingSkillQuestions = [
       answer: 0
     },
     {
+      id: "eng-und-57",
       question: "“His lachrymose speech at the funeral moved everyone to tears.” Choose the synonym for lachrymose:",
       options: ["Joyful", "Weepy", "Monotonous", "Humorous"],
       answer: 1
     },
     {
+      id: "eng-und-58",
       question: "He said, “Will you listen to such a man?” Choose the most appropriate indirect speech conversion from the given options:",
       options: [
         "He asked them that they would listen to such a man.",
@@ -386,6 +444,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 1
     },
     {
+      id: "eng-und-59",
       question: "Choose the sentence in which “only” indicates that Jamila was the only person who spoke about her tiredness.",
       options: [
         "Only Jamila said she was tired.",
@@ -396,6 +455,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 0
     },
     {
+      id: "eng-und-60",
       question: "Choose the correct sentence:",
       options: [
         "The new policy aims at reduce waste, to promote recycling, and creating awareness among citizens.",
@@ -406,6 +466,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 3
     },
     {
+      id: "eng-und-61",
       question: "The purpose of using exaggerated language in parody is:",
       options: [
         "To create a serious tone",
@@ -416,6 +477,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 2
     },
     {
+      id: "eng-und-62",
       question: "The book was written by Rashid Khan. Identify the correct usage of voice.",
       options: [
         "Rashid Khan writes the book.",
@@ -426,6 +488,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 1
     },
     {
+      id: "eng-und-63",
       question: "Identify the example of complex sentence.",
       options: [
         "I both thanked him and rewarded him.",
@@ -436,6 +499,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 1
     },
     {
+      id: "eng-und-64",
       question: "Pick out the sentence which illustrates the use of infinitive.",
       options: [
         "He refused to obey the orders.",
@@ -446,6 +510,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 0
     },
     {
+      id: "eng-und-65",
       question: "What is the effect of using synonyms with different shades of meaning in satire?",
       options: [
         "To create a serious tone",
@@ -456,21 +521,25 @@ export const formalAndWritingSkillQuestions = [
       answer: 1
     },
     {
+      id: "eng-und-66",
       question: "People approach the situation differently depending on who they are. The word ‘approach’ in this sentence means ............",
       options: ["relate", "coordinate", "comprehend", "verify"],
       answer: 2
     },
     {
+      id: "eng-und-67",
       question: "The team won the match. _______ they broke the school record.",
       options: ["Similarly", "Nevertheless", "Furthermore", "Instead"],
       answer: 2
     },
     {
+      id: "eng-und-68",
       question: "Travelling in a hot dusty train gives me no pleasure. The underlined part of the sentence is:",
       options: ["Adverb phrase", "Adjective phrase", "Noun phrase", "Infinitive phrase"],
       answer: 2
     },
     {
+      id: "eng-und-69",
       question: "What does “I’ve told you a million times” means?",
       options: [
         "To prove an exact count",
@@ -481,16 +550,19 @@ export const formalAndWritingSkillQuestions = [
       answer: 1
     },
     {
+      id: "eng-und-70",
       question: "Identify the type of sentence given below: The caliph noticed the merchant.",
       options: ["Complex", "Compound", "Compound-complex", "Simple"],
       answer: 3
     },
     {
+      id: "eng-und-71",
       question: "Supply the correct synonym for the capitalized word: An ORTHODOX is a _______ person.",
       options: ["clever", "confident", "confused", "conservative"],
       answer: 3
     },
     {
+      id: "eng-und-72",
       question: "Identify the correct indirect form for the sentence given below: The speaker said to the audience, “Will you listen to me?”",
       options: [
         "The speaker asked the audience if they had listened to him.",
@@ -501,6 +573,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 2
     },
     {
+      id: "eng-und-73",
       question: "Identify the correct passive form for the sentence given below: The guard did not open the gate.",
       options: [
         "The gate did not open by the guard.",
@@ -511,96 +584,115 @@ export const formalAndWritingSkillQuestions = [
       answer: 3
     },
     {
+      id: "eng-und-74",
       question: "Supply the correct preposition: I was almost back _______ my classroom door when I heard a strange noise.",
       options: ["at", "by", "in", "to"],
       answer: 0
     },
     {
+      id: "eng-und-75",
       question: "Supply the correct form of verb: Farah has planned _______ before the next term.",
       options: ["resign", "resignation", "resigning", "to resign"],
       answer: 3
     },
     {
+      id: "eng-und-76",
       question: "Supply the correct antonym for the capitalized word: Your RECKLESS behavior is not acceptable. You have to be more _______.",
       options: ["careful", "happy", "hardworking", "kind"],
       answer: 0
     },
     {
+      id: "eng-und-77",
       question: "Supply the correct preposition: Have you been in this company _______ six weeks?",
       options: ["during", "for", "just", "since"],
       answer: 1
     },
     {
+      id: "eng-und-78",
       question: "Supply the correct form of verb: Had I known the answer I _______ it.",
       options: ["got written", "have written", "would have written", "wrote"],
       answer: 2
     },
     {
+      id: "eng-und-79",
       question: "Supply the correct form of verb: We had taken our meal before we _______.",
       options: ["had left", "have left", "left", "were leaving"],
       answer: 2
     },
     {
+      id: "eng-und-80",
       question: "Supply the correct antonym for the capitalized word: What can be done to ALLEVIATE the situation?",
       options: ["Aggravate", "Anticipate", "Clear", "Manipulate"],
       answer: 0
     },
     {
+      id: "eng-und-81",
       question: "The underlined part in the sentence given below is an adverbial clause of _______: Although Mehran is hardworking, yet he failed.",
       options: ["Concession", "Condition", "Manner", "Reason"],
       answer: 0
     },
     {
+      id: "eng-und-82",
       question: "Complete the sentence using the appropriate punctuation mark: Punishment brings wisdom _______ it is the healing art of wickedness.",
       options: [",", "–", ";", ":"],
       answer: 2
     },
     {
+      id: "eng-und-83",
       question: "Supply the correct synonym for the capitalized word: The new government brought STUPENDOUS changes in the economy and _______ its critics.",
       options: ["destroyed", "fooled", "involved", "surprised"],
       answer: 3
     },
     {
+      id: "eng-und-84",
       question: "Identify the figure of speech in the following sentence: He is considered the black sheep of the family.",
       options: ["Alliteration", "Imagery", "Metaphor", "Simile"],
       answer: 2
     },
     {
+      id: "eng-und-85",
       question: "What does the word “SURPLUS” mean?",
       options: ["In excess", "A mathematical term", "Within reach", "Salutation"],
       answer: 0
     },
     {
+      id: "eng-und-86",
       question: "What does the word “ANCESTOR” mean?",
       options: ["Collection of stars", "Branch of astrology", "Forefathers", "Type of receptors"],
       answer: 2
     },
     {
+      id: "eng-und-87",
       question: "What does the word “SPILL” mean?",
       options: ["Coil", "Deliver", "Spoil", "Spread"],
       answer: 3
     },
     {
+      id: "eng-und-88",
       question: "The soup _______ good",
       options: ["Taste", "Tastes", "Is tasting", "Has taste"],
       answer: 1
     },
     {
+      id: "eng-und-89",
       question: "I _______ him for a long time.",
       options: ["Have never known", "Had never knew", "Had never been known", "Would never knew"],
       answer: 0
     },
     {
+      id: "eng-und-90",
       question: "_______ words spoken in earnest will convince him",
       options: ["A few", "The few", "Few", "Fewer"],
       answer: 0
     },
     {
+      id: "eng-und-91",
       question: "He takes _______ his father. Fill in the blank with appropriate preposition.",
       options: ["Up", "Down", "After", "In"],
       answer: 2
     },
     {
+      id: "eng-und-92",
       question: "Choose the CORRECT sentence",
       options: [
         "“The unexamined life”, said Socrates, “is unfit to be lived by man.”",
@@ -611,6 +703,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 0
     },
     {
+      id: "eng-und-93",
       question: "Which of the following sentences has correct subject verb agreement?",
       options: [
         "The teacher give the students homework.",
@@ -621,21 +714,25 @@ export const formalAndWritingSkillQuestions = [
       answer: 1
     },
     {
+      id: "eng-und-94",
       question: "The keys were found _______ the drawer where you left them last week.",
       options: ["under", "in", "on", "beside"],
       answer: 1
     },
     {
+      id: "eng-und-95",
       question: "The board of directors expressed _______ disappointment with the financial results.",
       options: ["their", "its", "his or her", "one’s"],
       answer: 1
     },
     {
+      id: "eng-und-96",
       question: "It rained all night; _______, the roads were flooded in the morning.",
       options: ["similarly", "instead", "as a result", "in contrast"],
       answer: 2
     },
     {
+      id: "eng-und-97",
       question: "The manager accepted the cashier’s _______ for coming late.",
       options: ["explanation", "explaination", "expolanation", "explannation"],
       answer: 0
@@ -643,21 +740,25 @@ export const formalAndWritingSkillQuestions = [
   
     // SECTION 3: WRITING SKILLS
     {
+      id: "eng-und-98",
       question: "Choose the word with incorrect spelling:",
       options: ["sagacious", "foremost", "berister", "pneumonia"],
       answer: 2
     },
     {
+      id: "eng-und-99",
       question: "Spot the error in the given sentence: The stories that she makes up for the children ought to be written down and published.",
       options: ["For", "Down", "Ought", "Stories", "And"],
       answer: 2
     },
     {
+      id: "eng-und-100",
       question: "Spot the error in the given sentence: The bushes on the corner make it difficult for the driver to see the traffic approaching from the write.",
       options: ["Write", "For", "Make", "Approaching", "Bushes"],
       answer: 0
     },
     {
+      id: "eng-und-101",
       question: "Punctuate the following sentence: He said will you have time to play regularly",
       options: [
         "He said, ‘Will you have time to play regularly?’",
@@ -669,6 +770,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 0
     },
     {
+      id: "eng-und-102",
       question: "Correct the spelling & capitalization errors in the paragraph below: It was in korea, june 1953...",
       options: [
         "Korea – June – Strapped – Roadside – Peg – Pretty – Fainted – Korean – Sitting – Blue – Plaits – Shoulders",
@@ -680,6 +782,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 0
     },
     {
+      id: "eng-und-103",
       question: "Punctuate the given sentence correctly. The teacher asked did you complete your homework",
       options: [
         "The teacher asked, did you complete your homework?",
@@ -690,6 +793,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 1
     },
     {
+      id: "eng-und-104",
       question: "Punctuate the following sentence correctly. Lets meet at Sarahs house after school",
       options: [
         "Let’s meet at Sarah’s house after school.",
@@ -700,6 +804,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 0
     },
     {
+      id: "eng-und-105",
       question: "Identify the sentence that contains an ERROR in word order, style, or vocabulary:",
       options: [
         "He has a talent for solving complex problems.",
@@ -710,16 +815,19 @@ export const formalAndWritingSkillQuestions = [
       answer: 1
     },
     {
+      id: "eng-und-106",
       question: "Identify the ERROR in the sentence: The chef quickly prepared, delicious and it served a meal.",
       options: ["Punctuation", "Style", "Vocabulary", "Word order"],
       answer: 3
     },
     {
+      id: "eng-und-107",
       question: "Choose the word with incorrect spelling:",
       options: ["Immigrant", "Ancestors", "Montessori", "Pregmetic"],
       answer: 3
     },
     {
+      id: "eng-und-108",
       question: "Identify the sentence with no spelling error:",
       options: [
         "Rabia completes homework assignments well in time.",
@@ -730,16 +838,19 @@ export const formalAndWritingSkillQuestions = [
       answer: 0
     },
     {
+      id: "eng-und-109",
       question: "Identify the correct spelling:",
       options: ["Discremination", "Discrimenation", "Discrimination", "Disscrimnation"],
       answer: 2
     },
     {
+      id: "eng-und-110",
       question: "Complete the sentence using the appropriate punctuation mark: Punishment brings wisdom _______ it is the healing art of wickedness.",
       options: [",", "–", ";", ":"],
       answer: 2
     },
     {
+      id: "eng-und-111",
       question: "Pick the CORRECT option:",
       options: [
         "The supervisor has nor will ever compromise.",
@@ -750,6 +861,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 2
     },
     {
+      id: "eng-und-112",
       question: "Choose the sentence that is punctuated correctly:",
       options: [
         "He said to his disciples \"Watch and pray.\"",
@@ -760,11 +872,13 @@ export const formalAndWritingSkillQuestions = [
       answer: 1
     },
     {
+      id: "eng-und-113",
       question: "Choose the CORRECT spellings.",
       options: ["Pharaoh", "Pharoah", "Pheroh", "Pheraoh"],
       answer: 0
     },
     {
+      id: "eng-und-114",
       question: "Choose the CORRECT sentence",
       options: [
         "She has beauty, brains and wealth-a rare combination.",
@@ -775,6 +889,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 0
     },
     {
+      id: "eng-und-115",
       question: "Choose the CORRECT sentence",
       options: [
         "In 1838 Schleiden suggested that all plants were made of cells",
@@ -785,6 +900,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 0
     },
     {
+      id: "eng-und-116",
       question: "Choose the CORRECT sentence",
       options: [
         "There's mr. hashim whome they say is the best portrait painter in the town.",
@@ -795,6 +911,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 1
     },
     {
+      id: "eng-und-117",
       question: "Choose the CORRECT sentence",
       options: [
         "Gulliver travels was written to Swift.",
@@ -805,6 +922,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 2
     },
     {
+      id: "eng-und-118",
       question: "Choose the CORRECT sentence",
       options: [
         "“The unexamined life”, said Socrates, “is unfit to be lived by man.”",
@@ -815,6 +933,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 0
     },
     {
+      id: "eng-und-119",
       question: "Choose the CORRECT sentence",
       options: [
         "You have often heard of me speaking of my friend Wahaj waheed a barrister here",
@@ -825,6 +944,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 1
     },
     {
+      id: "eng-und-120",
       question: "Choose the CORRECT sentence",
       options: [
         "The first space traveller was Dennis Tito from the United States.",
@@ -835,6 +955,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 0
     },
     {
+      id: "eng-und-121",
       question: "Choose the CORRECT sentence",
       options: [
         "It was greatly good by you to proposed day's picnic at murree",
@@ -845,6 +966,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 2
     },
     {
+      id: "eng-und-122",
       question: "Identify the sentence among of the following, which is punctuated correctly?",
       options: [
         "The teaching staff asked the principal what time the meeting would start.",
@@ -855,6 +977,7 @@ export const formalAndWritingSkillQuestions = [
       answer: 2
     },
     {
+      id: "eng-und-123",
       question: "Identify the sentence with no spelling error:",
       options: [
         "Imtiaz invited me on a dinner party at restaurant.",

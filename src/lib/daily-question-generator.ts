@@ -9,8 +9,8 @@ import {
 } from "@/lib/daily-question-bank";
 
 const TIME_ZONE = "Asia/Karachi";
+const MINIMUM_STUDENTS = 15;
 
-// Monday = Biology, Tuesday = Chemistry, etc.
 const WEEKDAY_SUBJECTS: Record<string, DailyQuestionSubject> = {
   Mon: "Biology",
   Tue: "Chemistry",
@@ -48,7 +48,7 @@ export async function getOrCreateDailyQuestion() {
   const supabase = createAdminClient();
   const today = getPakistanDate();
 
-  // Check whether today's question already exists
+  // Return today's question if it has already been generated.
   const { data: existing, error: existingError } = await supabase
     .from("daily_questions")
     .select("*")
@@ -59,7 +59,6 @@ export async function getOrCreateDailyQuestion() {
 
   if (existing) return existing;
 
-  // Determine today's subject
   const subject = getTodaySubject();
   const bank = questionBanks[subject];
 
@@ -67,53 +66,154 @@ export async function getOrCreateDailyQuestion() {
     throw new Error(`No questions found for ${subject}`);
   }
 
-  // Find previously selected questions for this subject
+  // Get the history of previously selected questions.
   const { data: previousQuestions, error: historyError } =
     await supabase
       .from("daily_questions")
-      .select("question_index")
+      .select("question_index, source_question_id")
       .eq("subject", subject);
 
   if (historyError) throw historyError;
 
-  const usedIndices = new Set(
-    (previousQuestions ?? []).map((item) => item.question_index)
+  const usedIds = new Set(
+    (previousQuestions ?? [])
+      .map((item) => item.source_question_id)
+      .filter((id): id is string => typeof id === "string")
   );
 
-  // Prefer questions that have never been selected before
-  const unusedIndices = bank
-    .map((_, index) => index)
-    .filter((index) => !usedIndices.has(index));
+  // Also account for older daily questions created before source_question_id.
+  const usedLegacyIndices = new Set(
+    (previousQuestions ?? [])
+      .filter((item) => !item.source_question_id)
+      .map((item) => item.question_index)
+  );
 
-  // Start allowing repeats only after the subject pool is exhausted
-  const availableIndices =
-    unusedIndices.length > 0
-      ? unusedIndices
-      : bank.map((_, index) => index);
+  // First, consider questions that have never been selected.
+  const unusedQuestions = bank
+    .map((question, index) => ({ question, index }))
+    .filter(
+      ({ question, index }) =>
+        !usedIds.has(question.id) &&
+        !usedLegacyIndices.has(index)
+    );
 
-  const questionIndex =
-    availableIndices[Math.floor(Math.random() * availableIndices.length)];
+  // Get student difficulty statistics for today's subject.
+  const { data: difficultyData, error: difficultyError } =
+    await supabase.rpc("get_question_difficulty", {
+      p_subject: subject,
+    });
 
-  const question = bank[questionIndex];
+  if (difficultyError) throw difficultyError;
 
-  // Save today's question
+  const difficultyMap = new Map<
+    string,
+    { totalStudents: number; incorrectPercentage: number }
+  >();
+
+  for (const item of difficultyData ?? []) {
+    difficultyMap.set(item.question_id, {
+      totalStudents: Number(item.total_students),
+      incorrectPercentage: Number(item.incorrect_percentage),
+    });
+  }
+
+  // Only questions attempted by at least 15 students qualify
+  // for difficulty-based selection.
+  const eligibleUnused = unusedQuestions
+    .map(({ question, index }) => {
+      const stats = difficultyMap.get(question.id);
+
+      return {
+        question,
+        index,
+        totalStudents: stats?.totalStudents ?? 0,
+        incorrectPercentage: stats?.incorrectPercentage ?? 0,
+      };
+    })
+    .filter(
+      (item) => item.totalStudents >= MINIMUM_STUDENTS
+    )
+    .sort(
+      (a, b) =>
+        b.incorrectPercentage - a.incorrectPercentage
+    );
+
+  let selectedQuestion: (typeof bank)[number];
+  let questionIndex: number;
+
+  if (eligibleUnused.length > 0) {
+    // Choose the unused question with the highest incorrect percentage.
+    const hardest = eligibleUnused[0];
+
+    selectedQuestion = hardest.question;
+    questionIndex = hardest.index;
+  } else if (unusedQuestions.length > 0) {
+    // If no unused question has enough student data,
+    // choose an unused question randomly.
+    const random =
+      unusedQuestions[
+        Math.floor(Math.random() * unusedQuestions.length)
+      ];
+
+    selectedQuestion = random.question;
+    questionIndex = random.index;
+  } else {
+    // The entire subject bank has been used.
+    // Repeats are now allowed. Prefer the hardest eligible question.
+    const eligibleAll = bank
+      .map((question, index) => {
+        const stats = difficultyMap.get(question.id);
+
+        return {
+          question,
+          index,
+          totalStudents: stats?.totalStudents ?? 0,
+          incorrectPercentage: stats?.incorrectPercentage ?? 0,
+        };
+      })
+      .filter(
+        (item) => item.totalStudents >= MINIMUM_STUDENTS
+      )
+      .sort(
+        (a, b) =>
+          b.incorrectPercentage - a.incorrectPercentage
+      );
+
+    if (eligibleAll.length > 0) {
+      selectedQuestion = eligibleAll[0].question;
+      questionIndex = eligibleAll[0].index;
+    } else {
+      const randomIndex = Math.floor(Math.random() * bank.length);
+
+      selectedQuestion = bank[randomIndex];
+      questionIndex = randomIndex;
+    }
+  }
+
+  if (!selectedQuestion.id) {
+    throw new Error(
+      `Question at index ${questionIndex} has no stable ID`
+    );
+  }
+
+  // Save today's question, including its original bank ID.
   const { data: created, error: insertError } = await supabase
     .from("daily_questions")
     .insert({
       question_date: today,
       subject,
       question_index: questionIndex,
-      question_text: question.question,
-      options: question.options,
-      correct_answer: question.answer,
-      explanation: question.explanation ?? null,
+      source_question_id: selectedQuestion.id,
+      question_text: selectedQuestion.question,
+      options: selectedQuestion.options,
+      correct_answer: selectedQuestion.answer,
+      explanation: selectedQuestion.explanation ?? null,
     })
     .select()
     .single();
 
   if (insertError) {
     // Another student may have generated today's question simultaneously.
-    // Retrieve the question already created for today.
     const { data: concurrentQuestion, error: retryError } =
       await supabase
         .from("daily_questions")

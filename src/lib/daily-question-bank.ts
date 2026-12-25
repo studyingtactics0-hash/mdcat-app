@@ -13,6 +13,7 @@ export type DailyQuestionSubject =
   | "Logical Reasoning";
 
 export type DailyQuestion = {
+  id: string;
   question: string;
   options: string[];
   answer: number;
