@@ -86,3 +86,84 @@ export async function POST(request: Request) {
     );
   }
 }
+
+// GET OPTION STATISTICS
+export async function GET(request: Request) {
+  try {
+    const supabase = await createClient();
+
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+
+    if (!user) {
+      return NextResponse.json(
+        { error: "Not logged in." },
+        { status: 401 }
+      );
+    }
+
+    const { searchParams } = new URL(request.url);
+
+    const questionId = searchParams.get("questionId");
+    const optionCount = Number(
+      searchParams.get("optionCount")
+    );
+
+    if (
+      !questionId ||
+      !Number.isInteger(optionCount) ||
+      optionCount < 2 ||
+      optionCount > 10
+    ) {
+      return NextResponse.json(
+        { error: "Invalid statistics request." },
+        { status: 400 }
+      );
+    }
+
+    const admin = createAdminClient();
+
+    const { data, error } = await admin
+      .from("question_attempts")
+      .select("selected_answer")
+      .eq("question_id", questionId);
+
+    if (error) throw error;
+
+    const totalStudents = data.length;
+
+    const counts = Array(optionCount).fill(0);
+
+    for (const attempt of data) {
+      const index = attempt.selected_answer;
+
+      if (
+        Number.isInteger(index) &&
+        index >= 0 &&
+        index < optionCount
+      ) {
+        counts[index]++;
+      }
+    }
+
+    const percentages = counts.map((count) =>
+      totalStudents > 0
+        ? Math.round((count / totalStudents) * 100)
+        : 0
+    );
+
+    return NextResponse.json({
+      totalStudents,
+      counts,
+      percentages,
+    });
+  } catch (error) {
+    console.error("Option statistics error:", error);
+
+    return NextResponse.json(
+      { error: "Unable to load option statistics." },
+      { status: 500 }
+    );
+  }
+}

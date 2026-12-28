@@ -14,6 +14,7 @@ type Question = {
   image?: string;
   options: (string | QuestionOption)[];
   answer: number;
+  optionOriginalIndexes?: number[];
 };
 
 type SavedTestProgress = {
@@ -144,6 +145,7 @@ function prepareQuestions(
     const optionsWithAnswers = question.options.map(
       (option, index) => ({
         option: normalizeOption(option),
+        originalIndex: index,
         isCorrect: index === question.answer,
       })
     );
@@ -161,6 +163,9 @@ function prepareQuestions(
       ),
       answer: shuffledOptions.findIndex(
         (item) => item.isCorrect
+      ),
+      optionOriginalIndexes: shuffledOptions.map(
+        (item) => item.originalIndex
       ),
     };
   });
@@ -259,6 +264,58 @@ export default function TestEngine({
 
   const [showFireworks, setShowFireworks] =
     useState(false);
+    type OptionStatistics = {
+      totalStudents: number;
+      counts: number[];
+      percentages: number[];
+    };
+    
+    const [optionStatistics, setOptionStatistics] =
+      useState<Record<string, OptionStatistics>>({});
+    
+    const [statisticsLoading, setStatisticsLoading] =
+      useState<Record<string, boolean>>({});
+
+const fetchOptionStatistics = async (
+  questionToFetch: Question
+) => {
+  if (!questionToFetch.id) return;
+
+  const questionId = questionToFetch.id;
+
+  setStatisticsLoading((previous) => ({
+    ...previous,
+    [questionId]: true,
+  }));
+
+  try {
+    const response = await fetch(
+      `/api/question-attempt?questionId=${encodeURIComponent(
+        questionId
+      )}&optionCount=${questionToFetch.options.length}`
+    );
+
+    if (!response.ok) {
+      throw new Error("Unable to fetch option statistics.");
+    }
+
+    const result: OptionStatistics =
+      await response.json();
+
+    setOptionStatistics((previous) => ({
+      ...previous,
+      [questionId]: result,
+    }));
+  } catch (error) {
+    console.error("Option statistics error:", error);
+  } finally {
+    setStatisticsLoading((previous) => ({
+      ...previous,
+      [questionId]: false,
+    }));
+  }
+};
+
 
   /* =========================================================
      PROGRESS KEY
@@ -1021,8 +1078,11 @@ export default function TestEngine({
           },
           body: JSON.stringify({
             questionId: questionToRecord.id,
-            subject: subject,
+            subject,
             selectedAnswer,
+            selectedOptionIndex:
+              questionToRecord.optionOriginalIndexes?.[selectedAnswer] ??
+              selectedAnswer,
             correctAnswer: questionToRecord.answer,
             testTitle: title,
           }),
@@ -1045,9 +1105,9 @@ export default function TestEngine({
      SELECT ANSWER
      ========================================================= */
 
-  const selectAnswer = (
-    optionIndex: number
-  ) => {
+     const selectAnswer = async (
+      optionIndex: number
+    ) => {
     if (submitted) return;
 
     const current =
@@ -1068,19 +1128,22 @@ export default function TestEngine({
     const isCorrect =
       optionIndex === current.answer;
 
-    // Save only the student's first-ever response to this
-    // question in this app. Later option changes still work
-    // exactly as before and do not change this record.
-    if (
-      firstAnswers[currentQuestion] === null ||
-      firstAnswers[currentQuestion] === undefined
-    ) {
-      void recordQuestionAttempt(
-        current,
-        optionIndex,
-        isCorrect
-      );
-    }
+    // Save the first attempt and fetch statistics in the background.
+const isFirstAttempt =
+firstAnswers[currentQuestion] === null ||
+firstAnswers[currentQuestion] === undefined;
+
+void (async () => {
+if (isFirstAttempt) {
+  await recordQuestionAttempt(
+    current,
+    optionIndex,
+    isCorrect
+  );
+}
+
+await fetchOptionStatistics(current);
+})();
 
     /*
       FIRST ANSWER
@@ -2112,134 +2175,139 @@ export default function TestEngine({
                 OPTIONS
                 ================================================= */}
 
-            <div className="mt-8 space-y-4">
-              {question.options.map(
-                (
-                  option,
-                  optionIndex
-                ) => {
-                  const normalizedOption =
-                    normalizeOption(
-                      option
-                    );
+            
+<div className="mt-8 space-y-4">
+  {question.options.map((option, optionIndex) => {
+    const normalizedOption = normalizeOption(option);
 
-                  const isSelected =
-                    selectedOption ===
-                    optionIndex;
+    const isSelected = selectedOption === optionIndex;
+    const isCorrect = question.answer === optionIndex;
 
-                  const isCorrect =
-                    question.answer ===
-                    optionIndex;
+    const wasWrong =
+      wrongAttempts[currentQuestion]?.includes(optionIndex) ??
+      false;
 
-                  const wasWrong =
-                    wrongAttempts[
-                      currentQuestion
-                    ]?.includes(
-                      optionIndex
-                    ) ?? false;
+    const stats = question.id
+      ? optionStatistics[question.id]
+      : undefined;
 
-                  /*
-                    Priority:
+    const showStats =
+      selectedOption !== null &&
+      stats !== undefined &&
+      stats.totalStudents > 0;
 
-                    1. Wrong attempt = RED
-                    2. Correct answer currently selected = GREEN
-                    3. Current selection = ORANGE
-                    4. Normal = white
-                  */
+    const percentage =
+      stats?.percentages[optionIndex] ?? 0;
 
-                  let optionClass =
-                    "border-zinc-200 hover:border-[#ff9800]";
+    let optionClass =
+      "border-zinc-200 hover:border-[#ff9800]";
 
-                  let letterClass =
-                    "bg-[#e9ecef] text-[#0b1e39]";
+    let letterClass =
+      "bg-[#e9ecef] text-[#0b1e39]";
 
-                  if (wasWrong) {
-                    optionClass =
-                      "border-red-500 bg-red-50";
+    if (wasWrong) {
+      optionClass = "border-red-500 bg-red-50";
+      letterClass = "bg-red-500 text-white";
+    } else if (isCorrect && isSelected) {
+      optionClass = "border-green-500 bg-green-50";
+      letterClass = "bg-green-500 text-white";
+    } else if (isSelected) {
+      optionClass = "border-[#ff9800] bg-[#fff3e0]";
+      letterClass = "bg-[#ff9800] text-[#0b1e39]";
+    }
 
-                    letterClass =
-                      "bg-red-500 text-white";
-                  } else if (
-                    isCorrect &&
-                    isSelected
-                  ) {
-                    optionClass =
-                      "border-green-500 bg-green-50";
+    return (
+      <button
+        type="button"
+        key={`question-${currentQuestion}-option-${optionIndex}`}
+        onClick={() => selectAnswer(optionIndex)}
+        aria-pressed={isSelected}
+        className={`relative overflow-hidden w-full text-left border-2 rounded-xl p-4 transition-all duration-300 flex items-start gap-3 ${optionClass}`}
+      >
+        {/* PERCENTAGE BACKGROUND FILL */}
+        {showStats && (
+          <div
+            className="absolute inset-y-0 left-0 pointer-events-none transition-all duration-700 ease-out"
+            style={{
+              width: `${percentage}%`,
+              backgroundColor: isCorrect
+  ? "rgba(34,197,94,0.33)"
+  : "rgba(239,68,68,0.42)",
+            }}
+          />
+        )}
 
-                    letterClass =
-                      "bg-green-500 text-white";
-                  } else if (isSelected) {
-                    optionClass =
-                      "border-[#ff9800] bg-[#fff3e0]";
+        {/* OPTION CONTENT */}
+        <span
+          className={`relative z-10 inline-flex items-center justify-center w-9 h-9 rounded-full mr-3 font-bold shrink-0 ${letterClass}`}
+        >
+          {String.fromCharCode(65 + optionIndex)}
+        </span>
 
-                    letterClass =
-                      "bg-[#ff9800] text-[#0b1e39]";
-                  }
+        <div className="relative z-10 flex-1 min-w-0 flex flex-col gap-3">
 
-                  return (
-                    <button
-                      type="button"
-                      key={`question-${currentQuestion}-option-${optionIndex}`}
-                      onClick={() =>
-                        selectAnswer(
-                          optionIndex
-                        )
-                      }
-                      aria-pressed={
-                        isSelected
-                      }
-                      className={`w-full text-left border-2 rounded-xl p-4 transition flex items-start gap-3 ${optionClass}`}
-                    >
-                      <span
-                        className={`inline-flex items-center justify-center w-9 h-9 rounded-full mr-3 font-bold shrink-0 ${letterClass}`}
-                      >
-                        {String.fromCharCode(
-                          65 +
-                            optionIndex
-                        )}
-                      </span>
+          <div className="flex items-start justify-between gap-3">
+            <div className="flex-1 min-w-0">
+              {normalizedOption.text && (
+                <span className="font-medium">
+                  {normalizedOption.text}
+                </span>
+              )}
 
-                      <div className="flex-1 flex flex-col gap-3">
-                        {normalizedOption.image && (
-                          <img
-                            src={
-                              normalizedOption.image
-                            }
-                            alt={`Option ${String.fromCharCode(
-                              65 +
-                                optionIndex
-                            )}`}
-                            className="max-w-full max-h-64 object-contain rounded-lg"
-                          />
-                        )}
-
-                        {normalizedOption.text && (
-                          <span className="font-medium">
-                            {
-                              normalizedOption.text
-                            }
-                          </span>
-                        )}
-
-                        {wasWrong && (
-                          <span className="text-red-700 font-bold">
-                            ✗ Wrong
-                          </span>
-                        )}
-
-                        {isCorrect &&
-                          isSelected &&
-                          !wasWrong && (
-                            <span className="text-green-700 font-bold">
-                              ✓ Correct
-                            </span>
-                          )}
-                      </div>
-                    </button>
-                  );
-                }
+              {normalizedOption.image && (
+                <img
+                  src={normalizedOption.image}
+                  alt={`Option ${String.fromCharCode(
+                    65 + optionIndex
+                  )}`}
+                  className="max-w-full max-h-64 object-contain rounded-lg"
+                />
               )}
             </div>
+
+            {showStats && (
+              <div className="flex flex-col items-end shrink-0">
+                <span className="font-black text-sm tabular-nums">
+                  {percentage}%
+                </span>
+              </div>
+            )}
+          </div>
+
+          {wasWrong && (
+            <span className="text-red-700 font-bold">
+              ✗ Wrong
+            </span>
+          )}
+
+          {isCorrect && isSelected && !wasWrong && (
+            <span className="text-green-700 font-bold">
+              ✓ Correct
+            </span>
+          )}
+
+        </div>
+      </button>
+    );
+  })}
+</div>
+
+{selectedOption !== null &&
+  question.id &&
+  statisticsLoading[question.id] && (
+    <p className="mt-3 text-xs text-zinc-400 text-center">
+      Loading student response statistics...
+    </p>
+  )}
+
+{selectedOption !== null &&
+  question.id &&
+  optionStatistics[question.id]?.totalStudents === 0 && (
+    <p className="mt-3 text-xs text-zinc-400 text-center">
+      Be the first student to answer this question!
+    </p>
+  )}
+
 
             {/* =================================================
                 FIRST ANSWER NOTICE
